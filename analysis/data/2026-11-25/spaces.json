@@ -1,0 +1,2147 @@
+[
+ {
+  "spaceIri": "https://w3id.org/fair/3pff",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAYJCoDtVca-fB1fon-MIzhrmn1_cr_L-fgZWZopHQDXo_1d4e89f7da72366fa391e3bba306dccb06906e692be661defc15cc3bfa953ab5",
+  "rootNanopub": "https://w3id.org/np/RAYJCoDtVca-fB1fon-MIzhrmn1_cr_L-fgZWZopHQDXo"
+ },
+ {
+  "spaceIri": "https://w3id.org/fair/3pff",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAhI4JdU5k-C2qmbMiI-GOwaCVFRBw6VJBoIL7iEsJIT8_1d4e89f7da72366fa391e3bba306dccb06906e692be661defc15cc3bfa953ab5",
+  "rootNanopub": "https://w3id.org/np/RAhI4JdU5k-C2qmbMiI-GOwaCVFRBw6VJBoIL7iEsJIT8"
+ },
+ {
+  "spaceIri": "https://w3id.org/fair/3pff",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAhwlJGxPchL7ESQKXudanpYT7EO2YsqLkTngo7aKdDBw_1d4e89f7da72366fa391e3bba306dccb06906e692be661defc15cc3bfa953ab5",
+  "rootNanopub": "https://w3id.org/np/RAhwlJGxPchL7ESQKXudanpYT7EO2YsqLkTngo7aKdDBw"
+ },
+ {
+  "spaceIri": "https://w3id.org/fair/3pff",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAltci00CeV_7DZ8WQZGiAudIqauM3xfcr-_aDk6vZIMY_1d4e89f7da72366fa391e3bba306dccb06906e692be661defc15cc3bfa953ab5",
+  "rootNanopub": "https://w3id.org/np/RAltci00CeV_7DZ8WQZGiAudIqauM3xfcr-_aDk6vZIMY"
+ },
+ {
+  "spaceIri": "https://w3id.org/fair/3pff/FA.10.T.1",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAy16Ue8I1w_i6PapmD06Viu4MrvwhV4rcEGpxcYYmRpI_d1cde4c0d38026b737f680c6483a9722f91a4850211c4036f4a0655f8ecbc6c3",
+  "rootNanopub": "https://w3id.org/np/RAy16Ue8I1w_i6PapmD06Viu4MrvwhV4rcEGpxcYYmRpI"
+ },
+ {
+  "spaceIri": "https://w3id.org/fair/3pff/FA.10.T.2",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAhkP5FNPU91yfhmRuN5ogfTC9MJOv5AizmwzhxJR5O38_9a10bbf7d8d857438de846a38c23b936e12856cbccf9124544686531d6400c41",
+  "rootNanopub": "https://w3id.org/np/RAhkP5FNPU91yfhmRuN5ogfTC9MJOv5AizmwzhxJR5O38"
+ },
+ {
+  "spaceIri": "https://w3id.org/fair/3pff/FA.10.T.3",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAHp7Yz0c4IgCtTJelLeLODUveMNnwrNglHNYeq1hVKmE_ffc6dbbb5dee1cb92f6bd1c288be6013295df714df5e359de64ec8dfb84b321e",
+  "rootNanopub": "https://w3id.org/np/RAHp7Yz0c4IgCtTJelLeLODUveMNnwrNglHNYeq1hVKmE"
+ },
+ {
+  "spaceIri": "https://w3id.org/fair/3pff/FA.10.T.4",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAei6Sudu4N4oPn76O56_uKKb0HUBF8hBeQ8uQafK9Fq8_5ff3ce5f4400272a428507edc2e539e47b0713557586d610f57e051f6e53595a",
+  "rootNanopub": "https://w3id.org/np/RAei6Sudu4N4oPn76O56_uKKb0HUBF8hBeQ8uQafK9Fq8"
+ },
+ {
+  "spaceIri": "https://w3id.org/fair/3pff/FA.T.9.1",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RATB5Ot2Q7BKZvKR-JUBI8dffmRedKTvyyYUMIKEpq4cc_f9725789ccd36de63d0b125e6ebd135501b1a09827f5f5ecbb2a54e71ca37ad8",
+  "rootNanopub": "https://w3id.org/np/RATB5Ot2Q7BKZvKR-JUBI8dffmRedKTvyyYUMIKEpq4cc"
+ },
+ {
+  "spaceIri": "https://w3id.org/fair/3pff/FIP.38.T.6",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAdb6AHGiTEPlsn_ZraPP-ZiZ0HzfpELiTCRVQua2dA4U_bedc986a941785517c10e3b2de018677c7490cd34b53a2e4fa951bdd54a75e6d",
+  "rootNanopub": "https://w3id.org/np/RAdb6AHGiTEPlsn_ZraPP-ZiZ0HzfpELiTCRVQua2dA4U"
+ },
+ {
+  "spaceIri": "https://w3id.org/fair/3pff/FIP.38.T.8",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAPmspTdXxJRsBKhd83MxQbw_AREqpaIf6VB5UTPup59w_71b8202ba22aa45ce03072ec13dc26c6618b2b8127d551120705c924f97e8528",
+  "rootNanopub": "https://w3id.org/np/RAPmspTdXxJRsBKhd83MxQbw_AREqpaIf6VB5UTPup59w"
+ },
+ {
+  "spaceIri": "https://w3id.org/fair/3pff/FIP.40.T.1",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAZRoCqgZFK8ysB7n9TvF4EPor-er6hm13weZpa3jJ_dM_3fe102355f7b2dcbc3701575de0d74075388c0d9cc9afb70d974a284ffb1c115",
+  "rootNanopub": "https://w3id.org/np/RAZRoCqgZFK8ysB7n9TvF4EPor-er6hm13weZpa3jJ_dM"
+ },
+ {
+  "spaceIri": "https://w3id.org/fair/3pff/M4M.44.T.5",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RABv4bM0jDqrbl-VzghePRghCNgirkmccffLrVru2tXr4_e28d3533328cac0ce2fcaee12b6a3ad595aad00fc468ac81a2290bda31dcaee1",
+  "rootNanopub": "https://w3id.org/np/RABv4bM0jDqrbl-VzghePRghCNgirkmccffLrVru2tXr4"
+ },
+ {
+  "spaceIri": "https://w3id.org/fair/3pff/M4M.44.T.5",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAewWZUKRnUn3hLBAMZyKk54ORjpWQ5Ba-5nASmHIfffs_e28d3533328cac0ce2fcaee12b6a3ad595aad00fc468ac81a2290bda31dcaee1",
+  "rootNanopub": "https://w3id.org/np/RAewWZUKRnUn3hLBAMZyKk54ORjpWQ5Ba-5nASmHIfffs"
+ },
+ {
+  "spaceIri": "https://w3id.org/fair/3pff/M4M.44.T.7",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA0bytycrIGx1EbYpjBCkF_lxI6t6BOTfI89GnZEHfLxw_f26ff76bff8dbdc64d8e529cc1a2f1bf5bf98d784295b22ad858a6cd4642c8a1",
+  "rootNanopub": "https://w3id.org/np/RA0bytycrIGx1EbYpjBCkF_lxI6t6BOTfI89GnZEHfLxw"
+ },
+ {
+  "spaceIri": "https://w3id.org/fair/3pff/M4M.44.T.8",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAEk8A71BCM1SMKsFdKar0IAnn1nYakAy5mClvaTJaL0w_940ee1fb49dc30c5c477160f2323807ea023e59ff47e334d9c009d1d48b410da",
+  "rootNanopub": "https://w3id.org/np/RAEk8A71BCM1SMKsFdKar0IAnn1nYakAy5mClvaTJaL0w"
+ },
+ {
+  "spaceIri": "https://w3id.org/fair/3pff/M4M.44.T.8",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAvs3KuPNQm3xnAKeGbo-8viNUOn9WaAjkb28zR7T18cA_940ee1fb49dc30c5c477160f2323807ea023e59ff47e334d9c009d1d48b410da",
+  "rootNanopub": "https://w3id.org/np/RAvs3KuPNQm3xnAKeGbo-8viNUOn9WaAjkb28zR7T18cA"
+ },
+ {
+  "spaceIri": "https://w3id.org/fair/3pff/test",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA6AmHpjFFBWra6FaX-dTPnYAyaanIYl-AnmffSjCqFqw_4e3eb6ecf62dd2d1213f64ebf6aa9cff1b806220b10d0f96a118f0ac1caf4499",
+  "rootNanopub": "https://w3id.org/np/RA6AmHpjFFBWra6FaX-dTPnYAyaanIYl-AnmffSjCqFqw"
+ },
+ {
+  "spaceIri": "https://w3id.org/fair/3pff/test2",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RADcJs5J5c_pOV72fqQxGHc_m8YY8J1t_4oz6VCigHw-E_b5bdf31efb0cdfb322e87a7d2a1036d7d34330f7c54a1ebcf17cf8dfdaa5b547",
+  "rootNanopub": "https://w3id.org/np/RADcJs5J5c_pOV72fqQxGHc_m8YY8J1t_4oz6VCigHw-E"
+ },
+ {
+  "spaceIri": "https://w3id.org/kpxl/custom/project/terms/nanopub-tutorial-eswc2025",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAW7GNcrpHSj-v0LPxIvfI21u_tKEf_jpLgTbO9q6F93M_c5797e10e40d151ccf76ae75fb245cc905275925324305a508b86090bd6b4949",
+  "rootNanopub": "https://w3id.org/np/RAW7GNcrpHSj-v0LPxIvfI21u_tKEf_jpLgTbO9q6F93M"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/AI-in-education",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAr_XcG1DlohyVXCB7ctOyXRWfHS1iah_vP8N4rGJrHv4_50d22ebb05d56601e0f9194d8e3f7c756cb64d68c5ce92f3b5bd7e23cad3584f",
+  "rootNanopub": "https://w3id.org/np/RAr_XcG1DlohyVXCB7ctOyXRWfHS1iah_vP8N4rGJrHv4"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/BeilsteinDialogues2026",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA97vmRAqzUy5HQLR4Yh558m4JXYKkxszzBhptiQa8t_A_54651a718f2f82502a6a3373042037ac2418dff254b574cb6fab027d7a9f7663",
+  "rootNanopub": "https://w3id.org/np/RA97vmRAqzUy5HQLR4Yh558m4JXYKkxszzBhptiQa8t_A"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/BiblioCon2026",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA8Vre7n_ceSDY7t1Xd1_tuZztiA68lhu8dhlPhIprWpk_0d6e20c3a03a5c371d4bd67a720e2b126e64038e030ee3709506890ec2a2be97",
+  "rootNanopub": "https://w3id.org/np/RA8Vre7n_ceSDY7t1Xd1_tuZztiA68lhu8dhlPhIprWpk"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/BiblioCon2026",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAMzJMj3Z2S_r_UKMadZnXxzFlgQAfRvS4HHtaC8JXtPE_0d6e20c3a03a5c371d4bd67a720e2b126e64038e030ee3709506890ec2a2be97",
+  "rootNanopub": "https://w3id.org/np/RAMzJMj3Z2S_r_UKMadZnXxzFlgQAfRvS4HHtaC8JXtPE"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/BiblioCon2026",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAmGvzPi7yLhGw04fuRpYb4nEnpYROPtFB8puKfz4zY54_0d6e20c3a03a5c371d4bd67a720e2b126e64038e030ee3709506890ec2a2be97",
+  "rootNanopub": "https://w3id.org/np/RAmGvzPi7yLhGw04fuRpYb4nEnpYROPtFB8puKfz4zY54"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/BiblioCon2026/SeDOA-Innovation-Lab",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAIChWh6hxxrHFghgn72ECd7RINwsdO6AxOWIyo4fGCo0_d33ef909a6f6ec7d9eb08b56547e3330b64426787707ce15c6bdd945f8c878dd",
+  "rootNanopub": "https://w3id.org/np/RAIChWh6hxxrHFghgn72ECd7RINwsdO6AxOWIyo4fGCo0"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/BiblioCon2026/SeDOA-Innovation-Lab",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RALQpHAskYmbm6RlH4pC9azaxdVzZifO3ARB2bDGCbRXM_d33ef909a6f6ec7d9eb08b56547e3330b64426787707ce15c6bdd945f8c878dd",
+  "rootNanopub": "https://w3id.org/np/RALQpHAskYmbm6RlH4pC9azaxdVzZifO3ARB2bDGCbRXM"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/BiblioCon2026/SeDOA-Innovation-Lab",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAMqD_V1o9XtB_Aa7r-KuYGLvSxYBGtXqTXdXxJW9he6A_d33ef909a6f6ec7d9eb08b56547e3330b64426787707ce15c6bdd945f8c878dd",
+  "rootNanopub": "https://w3id.org/np/RAMqD_V1o9XtB_Aa7r-KuYGLvSxYBGtXqTXdXxJW9he6A"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/BiblioCon2026/SeDOA-Innovation-Lab",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAr5N5zSlwOQ3VaJxepvEHF2dMKvUA7bhS7SgznJmkCR4_d33ef909a6f6ec7d9eb08b56547e3330b64426787707ce15c6bdd945f8c878dd",
+  "rootNanopub": "https://w3id.org/np/RAr5N5zSlwOQ3VaJxepvEHF2dMKvUA7bhS7SgznJmkCR4"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/BiblioCon2026/SeDOA-Innovation-Lab",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAyIijux9kEeCg9W2EbwzHGoBI3m3PW1RLrdoWF6_WBGw_d33ef909a6f6ec7d9eb08b56547e3330b64426787707ce15c6bdd945f8c878dd",
+  "rootNanopub": "https://w3id.org/np/RAyIijux9kEeCg9W2EbwzHGoBI3m3PW1RLrdoWF6_WBGw"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/Biolinguistics",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA-fOrlMmGOVcZvIkPv7a4aeVX4RKeuPrTq2CM645UNdc_5ae2b60dc299d434e51f349865cfaa3ed6c5dfd383f993b7ad795d48b58fffac",
+  "rootNanopub": "https://w3id.org/np/RA-fOrlMmGOVcZvIkPv7a4aeVX4RKeuPrTq2CM645UNdc"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/Biolinguistics",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAzHFkSA0zM7zyzWfEJkNgsteVToIH_DeJWOx1BoyPSmI_5ae2b60dc299d434e51f349865cfaa3ed6c5dfd383f993b7ad795d48b58fffac",
+  "rootNanopub": "https://w3id.org/np/RAzHFkSA0zM7zyzWfEJkNgsteVToIH_DeJWOx1BoyPSmI"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/DataSciNP",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAGxX_3s5jHJEYw60itzh2VEcXC1hE-yJ3Ltca_fCoJyA_672951bd62eb3fd2c1a331b0ff5500cce29186302029cd7483adaaf5794a2db7",
+  "rootNanopub": "https://w3id.org/np/RAGxX_3s5jHJEYw60itzh2VEcXC1hE-yJ3Ltca_fCoJyA"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/FAIR-Implementation-Space",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA41_bLIoJeSd_97C8PzUgtKop431O28YJ0lfJ42mp5Nc_11ec19250c16dce79f2ad0605ce8ce0cc2fd9fe2ff15b631f42beca03c3c3b9b",
+  "rootNanopub": "https://w3id.org/np/RA41_bLIoJeSd_97C8PzUgtKop431O28YJ0lfJ42mp5Nc"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/FAIR2Adapt",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RATXFO3Y6wkKZwwIKISGONuKBwdNYdLdNTYbhVWRYVdpQ_9f7b863f31a6bf7aa7f208309049999fe46b1654113b48a4f8e6f0cee70315ee",
+  "rootNanopub": "https://w3id.org/np/RATXFO3Y6wkKZwwIKISGONuKBwdNYdLdNTYbhVWRYVdpQ"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/FAIR2Adapt",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAkcKdzxhw5vYuZfewwic4O94CmCRHc-4ZkomyyGTzXlM_9f7b863f31a6bf7aa7f208309049999fe46b1654113b48a4f8e6f0cee70315ee",
+  "rootNanopub": "https://w3id.org/np/RAkcKdzxhw5vYuZfewwic4O94CmCRHc-4ZkomyyGTzXlM"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/FAQ",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAqvxzgL6ZWaqeVwf1soGckj29zBTgLqiKV94gDpKU5pY_c8f98a87432fb0b010ab470d8a49491bd23ecb32ba07ffd8e798e2d2fa26e7a1",
+  "rootNanopub": "https://w3id.org/np/RAqvxzgL6ZWaqeVwf1soGckj29zBTgLqiKV94gDpKU5pY"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/GRADE-Edit-a-thon-2026",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAjeLokCASI_yt_M7frkgw1hdpxxNk6Hc3dTcNIPUJGF0_1f2378c33c7b9df17e9a03e0843ecd49e8b67a99b29db6f2b12b1d9c77379140",
+  "rootNanopub": "https://w3id.org/np/RAjeLokCASI_yt_M7frkgw1hdpxxNk6Hc3dTcNIPUJGF0"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/I-ADOPT",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA7BYzJ98GM13F6_ls8i8bDKJu9TISUNEAzIBjRs2kZpA_0b66cfec9ed8b8c0006d958c22c28e6009ad20f2307b5b87b0f65cd417847864",
+  "rootNanopub": "https://w3id.org/np/RA7BYzJ98GM13F6_ls8i8bDKJu9TISUNEAzIBjRs2kZpA"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/I-ADOPT",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAR1uIclcTloZ3ApXsJ4EN7NLBV7RXc7AQk1REX9N9njk_0b66cfec9ed8b8c0006d958c22c28e6009ad20f2307b5b87b0f65cd417847864",
+  "rootNanopub": "https://w3id.org/np/RAR1uIclcTloZ3ApXsJ4EN7NLBV7RXc7AQk1REX9N9njk"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/ICMS2026",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RADZuXKMQLvAd3vPv9wVzBFvtkiXuwZfoEK0DAOpglrq4_15a387cbbccb2713f724673532e6db2cd45422a1c5de7c36c36fa05c885eb71a",
+  "rootNanopub": "https://w3id.org/np/RADZuXKMQLvAd3vPv9wVzBFvtkiXuwZfoEK0DAOpglrq4"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/LEIbits",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RANbCXuLb35c07FUFe901CWCUa_5hgWIqWYocBAweu4Ec_0900c4727779f8cbba8a7f81a1a729f941141a800f4579907c69f8b2722a330e",
+  "rootNanopub": "https://w3id.org/np/RANbCXuLb35c07FUFe901CWCUa_5hgWIqWYocBAweu4Ec"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/NFDIBB2026",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAQry_a1D5aazqerJAYI-OIyMLBQVVSTHBl_pcvb9lqRs_97ae656f1ac860e962d29c69e190b1c4a02248caaf10b5c7b46b7510c179e5f0",
+  "rootNanopub": "https://w3id.org/np/RAQry_a1D5aazqerJAYI-OIyMLBQVVSTHBl_pcvb9lqRs"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/NFDIBB2026",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAq-RSiECLNG6LS-HEJxXnzdVXHrmmFMdRvK3SJFIFyYI_97ae656f1ac860e962d29c69e190b1c4a02248caaf10b5c7b46b7510c179e5f0",
+  "rootNanopub": "https://w3id.org/np/RAq-RSiECLNG6LS-HEJxXnzdVXHrmmFMdRvK3SJFIFyYI"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/Nanoquotes",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAkE6sqCUoM0wW7ndqrYQeJyrEVlNkwFieZ5UpSO1tU-4_f20b7e11f13d4d571106daf20e21f39b1d28886a0eab352550d8b5ebacdb181a",
+  "rootNanopub": "https://w3id.org/np/RAkE6sqCUoM0wW7ndqrYQeJyrEVlNkwFieZ5UpSO1tU-4"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/PSE8",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA6DCylP-WGwv_nh7LpIZs8sCnllyVOnyzBSQWrmbghd8_e55e28fe59108a2873695978167c0b8ede2ac3a89d1edb85128c2daa95fcaffa",
+  "rootNanopub": "https://w3id.org/np/RA6DCylP-WGwv_nh7LpIZs8sCnllyVOnyzBSQWrmbghd8"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/PSE8",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAZFfPM_d-lofh07YAdJO5FWVzGWxV_NL3sK4we-Q_ALc_e55e28fe59108a2873695978167c0b8ede2ac3a89d1edb85128c2daa95fcaffa",
+  "rootNanopub": "https://w3id.org/np/RAZFfPM_d-lofh07YAdJO5FWVzGWxV_NL3sK4we-Q_ALc"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/PSE8",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAd8nhGbLhxHzhPPmZ33FL5EoRLpenUgObQyS5jGmJW_4_e55e28fe59108a2873695978167c0b8ede2ac3a89d1edb85128c2daa95fcaffa",
+  "rootNanopub": "https://w3id.org/np/RAd8nhGbLhxHzhPPmZ33FL5EoRLpenUgObQyS5jGmJW_4"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/PSE8/Nanopublications-Hackathon",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA2uqDOyv8sv6rbzw6AG1AXUuMMZbKOm_flkDyDspjR8w_0fc0b3ca2c5e465c88e6fa6848b9e3cf592dcbcaa7090ac62400d3550d8c3d03",
+  "rootNanopub": "https://w3id.org/np/RA2uqDOyv8sv6rbzw6AG1AXUuMMZbKOm_flkDyDspjR8w"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/PSE8/Nanopublications-Hackathon",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA3hiqj-UtNgiZ2m9b_zwVMQaH6oKld5iXm6aJfIPmzds_0fc0b3ca2c5e465c88e6fa6848b9e3cf592dcbcaa7090ac62400d3550d8c3d03",
+  "rootNanopub": "https://w3id.org/np/RA3hiqj-UtNgiZ2m9b_zwVMQaH6oKld5iXm6aJfIPmzds"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/PSE8/Nanopublications-Hackathon",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RACiYnMvICEY_HxZW_3rJ6DAsAqXUiafUublwO6jsqqpM_0fc0b3ca2c5e465c88e6fa6848b9e3cf592dcbcaa7090ac62400d3550d8c3d03",
+  "rootNanopub": "https://w3id.org/np/RACiYnMvICEY_HxZW_3rJ6DAsAqXUiafUublwO6jsqqpM"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/PSE8/Nanopublications-Hackathon",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAQpguKrbf5eWjU6MhpM9PmWWKYZK6jE16J-1Bt2EfOB8_0fc0b3ca2c5e465c88e6fa6848b9e3cf592dcbcaa7090ac62400d3550d8c3d03",
+  "rootNanopub": "https://w3id.org/np/RAQpguKrbf5eWjU6MhpM9PmWWKYZK6jE16J-1Bt2EfOB8"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/PSE8/Nanopublications-Hackathon",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAeU618K0ANYos8zczO2j9JQJThUYtfTZSkbSqneViMcs_0fc0b3ca2c5e465c88e6fa6848b9e3cf592dcbcaa7090ac62400d3550d8c3d03",
+  "rootNanopub": "https://w3id.org/np/RAeU618K0ANYos8zczO2j9JQJThUYtfTZSkbSqneViMcs"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/ReproNanopub",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAi1L8Uxhn6094ysetRESL4mZt_ZxEB22qiresOWBzxUs_bd082d9d03eb6c930d1604703858f0e63944140441f629c2196c3476796a9730",
+  "rootNanopub": "https://w3id.org/np/RAi1L8Uxhn6094ysetRESL4mZt_ZxEB22qiresOWBzxUs"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/ReproNanopub",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAyosSz9bJVpzYcIlYWCu_f6hblXoeX4bCQ09D1q4RNp8_bd082d9d03eb6c930d1604703858f0e63944140441f629c2196c3476796a9730",
+  "rootNanopub": "https://w3id.org/np/RAyosSz9bJVpzYcIlYWCu_f6hblXoeX4bCQ09D1q4RNp8"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/Snakemake_Community",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RALk4GUQEFCUszDbulElOwBRwcWqOYwNbU7x_1jL3sidc_ea80936a09b1b8b7832a9c737e00fa7fdb2d58f9422ddde4e0bb96c3c0608769",
+  "rootNanopub": "https://w3id.org/np/RALk4GUQEFCUszDbulElOwBRwcWqOYwNbU7x_1jL3sidc"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/TDWG",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAjko122RneQ0HJjqVs5c0XO-XhohC3wRlVX07b-7JPbU_f718607a81e5ab03dfb306fd115df261f00c795f60bffe2f43234cb23e279858",
+  "rootNanopub": "https://w3id.org/np/RAjko122RneQ0HJjqVs5c0XO-XhohC3wRlVX07b-7JPbU"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/TDWG2026",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA-w4hFgKdzpD_DU6knsLtSLntGTtxLTkkhJvOTbwrFkw_a679751632efaaac93553cf73f4cf7ce166092d67467faa88df786a40117412b",
+  "rootNanopub": "https://w3id.org/np/RA-w4hFgKdzpD_DU6knsLtSLntGTtxLTkkhJvOTbwrFkw"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/TheNanoPub",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAbtYjp_Ql-P97r_I6fq3kpsLlQ9PrEv17g258NId0WFU_560e6491f7032ada344d1a01c87d4696f4625d1992f107bb5ccb5587cd1d1756",
+  "rootNanopub": "https://w3id.org/np/RAbtYjp_Ql-P97r_I6fq3kpsLlQ9PrEv17g258NId0WFU"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/TidBits",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAQC_0frq-o4uL1l_GCEqWZjg4wd3EPG8WW-uAAxc9kBE_5db232d2bbab665807ec45292357c32d89b1c67f2201192a1f7a9cf58d79d151",
+  "rootNanopub": "https://w3id.org/np/RAQC_0frq-o4uL1l_GCEqWZjg4wd3EPG8WW-uAAxc9kBE"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/WorldBiodiversityForum2026",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RABHAw3AeV62jBWdnX3JNKXSUEVXKLGXCB-xttV9zwgUI_bdc5587d3f5f1acb2808be0725a03b303c3fb7caa5a63e44b946ab01de9271b2",
+  "rootNanopub": "https://w3id.org/np/RABHAw3AeV62jBWdnX3JNKXSUEVXKLGXCB-xttV9zwgUI"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/aaa-group",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAGEkEuzmwCHeCkNeu2wn5ApRNK71d3T8IEL3ZHPZ4EKo_d1282577429629be860b2cf8511528e0d2f7fa9971419974ed8f6d15d446fc16",
+  "rootNanopub": "https://w3id.org/np/RAGEkEuzmwCHeCkNeu2wn5ApRNK71d3T8IEL3ZHPZ4EKo"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/aaa-group/test",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAWBNkHSKwEbTFLmfFeEuTmczWjS-5Y7e0N368If4dAhs_30a35f26491484bb1ed5b0fdea2811be00bbaa81143aa6373590bda0b3a69df8",
+  "rootNanopub": "https://w3id.org/np/RAWBNkHSKwEbTFLmfFeEuTmczWjS-5Y7e0N368If4dAhs"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/aaa-group/test-group2",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAv3E2YeZ6Tw-LQW-g_fQJEjP7zhNjQvF0fvJ9BtEHmdk_3f6212cddd21a99b5b09ebe8ee852049bc20fb38552d808636f3d084d9a0d2a4",
+  "rootNanopub": "https://w3id.org/np/RAv3E2YeZ6Tw-LQW-g_fQJEjP7zhNjQvF0fvJ9BtEHmdk"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/aaa-test-group",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RACx9TTjisUIYv9BpJMDa34Wreee-KjY3a2ej3j9a-VtE_3df3c304b7bedc73f54ae38e447c219104358712b98f087afb7950ac6c1cb127",
+  "rootNanopub": "https://w3id.org/np/RACx9TTjisUIYv9BpJMDa34Wreee-KjY3a2ej3j9a-VtE"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/another-test-group",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAiMjUHum1yZ0et3GpcW7BCvewTLDqhCiL4ayqmdnHdPA_e75219e59d7d33983659468e196d51c6e466aacd1a0e5b0bd72f3a610b9348f1",
+  "rootNanopub": "https://w3id.org/np/RAiMjUHum1yZ0et3GpcW7BCvewTLDqhCiL4ayqmdnHdPA"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/beetles",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAx2nKxn6u10MlBLaYVK7Ew-i9iu40T7DVwtJtB9jt68o_cc6cf959c5c179e29f4adc6a4996126b1989a451d816a7e8702d2f8e88b2a2f0",
+  "rootNanopub": "https://w3id.org/np/RAx2nKxn6u10MlBLaYVK7Ew-i9iu40T7DVwtJtB9jt68o"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/biochementity",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAfldXyar-OhYePUAyA7_vFqPwIrsLbApXibMsw5J0yw4_5744b51184c1889ace19b20ace3036b143a7456cb0f5839ab51ea32140a695dc",
+  "rootNanopub": "https://w3id.org/np/RAfldXyar-OhYePUAyA7_vFqPwIrsLbApXibMsw5J0yw4"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/biodiversity",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAv1hXoMyMyOodMuQDkkRIegyQ8AZ3uBUfpXETPLvfPi0_5a1b0088c20117fab12c7246425e730b5cc6e57f719db2a29b3b365c7043b129",
+  "rootNanopub": "https://w3id.org/np/RAv1hXoMyMyOodMuQDkkRIegyQ8AZ3uBUfpXETPLvfPi0"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/biohackathon-europe/2026",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA5Sr3jcej8sBNnQ9ZZUailIRkscn0w8U4lqOpHU0C3cc_4e85605c43f95f59539db8f07acc6efc05b78af5f79aed65bd8a370db2c5239c",
+  "rootNanopub": "https://w3id.org/np/RA5Sr3jcej8sBNnQ9ZZUailIRkscn0w8U4lqOpHU0C3cc"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/biohackathon-europe/2026/project3",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA_ooJhqAe-BOj41w5UWNlCXBd4OtKFcEV-gSXsr7KkBQ_885a3acd9e9e3f400b9d0975b3eda3acaf228fb9d684cdb06a8d7b76e804e0d7",
+  "rootNanopub": "https://w3id.org/np/RA_ooJhqAe-BOj41w5UWNlCXBd4OtKFcEV-gSXsr7KkBQ"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/carabid-beetles",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA96rLeRjINYJ-dyM7ua91GvbaRfTKagfWMFv-JPQr7uU_0f39075ca13f843db7064586b32d620175c25340595656e7be0ca79fcde399fc",
+  "rootNanopub": "https://w3id.org/np/RA96rLeRjINYJ-dyM7ua91GvbaRfTKagfWMFv-JPQr7uU"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/cdl/2025",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAwcFxE_nZxRUXsqTghBiTCULCUoLuuLu41nOpYBeV2D0_2119367e625f5bdaece2a1fc432942a10c16a2b80e99ebca9125396b99d467b7",
+  "rootNanopub": "https://w3id.org/np/RAwcFxE_nZxRUXsqTghBiTCULCUoLuuLu41nOpYBeV2D0"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/cdl/2025",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAz0jgpgRZ6uHAZCqR6bG6tJpkO_ewIC9pWV5M2SoLIlU_2119367e625f5bdaece2a1fc432942a10c16a2b80e99ebca9125396b99d467b7",
+  "rootNanopub": "https://w3id.org/np/RAz0jgpgRZ6uHAZCqR6bG6tJpkO_ewIC9pWV5M2SoLIlU"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/cdl/2026",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA4H_QPOolTl9Gy1Xsn4wUoRhrg6zEF_Ao-H9yqtqwYRU_185c2f8d52161dedcded512ea3552930ac62ff7dd2b5df5209abc9d06604da2a",
+  "rootNanopub": "https://w3id.org/np/RA4H_QPOolTl9Gy1Xsn4wUoRhrg6zEF_Ao-H9yqtqwYRU"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/cdl/2026",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAJpYMtaEE3DX7hGMDBtxIHf3T8hbjocUns8Aj_HN4LsU_185c2f8d52161dedcded512ea3552930ac62ff7dd2b5df5209abc9d06604da2a",
+  "rootNanopub": "https://w3id.org/np/RAJpYMtaEE3DX7hGMDBtxIHf3T8hbjocUns8Aj_HN4LsU"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/cdl/2026",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAgyLdnptXBiIvsIG62AvSnSv7OfO9538Cz4VxJEwJMTA_185c2f8d52161dedcded512ea3552930ac62ff7dd2b5df5209abc9d06604da2a",
+  "rootNanopub": "https://w3id.org/np/RAgyLdnptXBiIvsIG62AvSnSv7OfO9538Cz4VxJEwJMTA"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/chemical-exposome-indicator",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAVDtQe5QKTlDmv3KYlqvoEB98V9YsWPvIl7yN1s0buDc_da8d9f9d1c61f91cfdf82047d88959a39049aaf184fdfa96549a6c62ad257c7d",
+  "rootNanopub": "https://w3id.org/np/RAVDtQe5QKTlDmv3KYlqvoEB98V9YsWPvIl7yN1s0buDc"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/chemical-exposome-matrix",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAXpyMX_mEF9BqYOP_BBVSsiuWfhSRFissjvE1r_az_AY_720805885d5a827364da68f82b5fe34afb94daf8bfc34807a392a28883e64411",
+  "rootNanopub": "https://w3id.org/np/RAXpyMX_mEF9BqYOP_BBVSsiuWfhSRFissjvE1r_az_AY"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/citex/2026",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RArnDJoHVHWsbw4Jgkxh5K2JM1G-2GtJIxO8QZGMi_Uu4_833bb4e84c1033eee286f5f60e826a2d205bc85e5ea7817dde78e4b076d3825c",
+  "rootNanopub": "https://w3id.org/np/RArnDJoHVHWsbw4Jgkxh5K2JM1G-2GtJIxO8QZGMi_Uu4"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/climatechangeadapt",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAOjL5baxAOFyNyV78KssDhd4UNDvysot0kRfnTuKRdwc_c984c39fc36f9b75360bf263da0db1bbababf19205011dfbcf74261e22e77c38",
+  "rootNanopub": "https://w3id.org/np/RAOjL5baxAOFyNyV78KssDhd4UNDvysot0kRfnTuKRdwc"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/cnl/2012",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RANlddDczsdsy_H11vVr6NfXngAOhg4ofCe4sLnfVMFrA_d1bb892d46cea6c1aefcfd8ab4779845f822cc527325a040fcd16f94667427ee",
+  "rootNanopub": "https://w3id.org/np/RANlddDczsdsy_H11vVr6NfXngAOhg4ofCe4sLnfVMFrA"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/cnl/2014",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAQcmukmI1ZcOMk-qVpvHXqfRBPqQLBql2L3V75m-A3U8_fa201b56e44ad498d81d1664e78b7b411fe5e2e2ce8e5e0f7d01f0dbab4c0e19",
+  "rootNanopub": "https://w3id.org/np/RAQcmukmI1ZcOMk-qVpvHXqfRBPqQLBql2L3V75m-A3U8"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/colonialcollections",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA_kPBi6C-LYSw1H-EKe9U07fscPABtZBiHnhtWbGe13w_c07c849512dd99f57d69f53d175f7ef65d6f03879f649c22e28ba82775268c57",
+  "rootNanopub": "https://w3id.org/np/RA_kPBi6C-LYSw1H-EKe9U07fscPABtZBiHnhtWbGe13w"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/consilience",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA68tsg7V2avtbKOJXfRbkM28yg7VWk4zhqa8yLw3CwAc_496fb90e86608dc5dd6c6ce4c5fdf8646c942143de2de82b1452967ddd067c72",
+  "rootNanopub": "https://w3id.org/np/RA68tsg7V2avtbKOJXfRbkM28yg7VWk4zhqa8yLw3CwAc"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/cra-vocs",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAVYdBpctqG8cME3POY4jJ1unRReE2NYFZ1XaqmCAmOlQ_45dc701d971f720e54cecfe7b52f5c0485bc4bb02cc2625010b26566a98d6099",
+  "rootNanopub": "https://w3id.org/np/RAVYdBpctqG8cME3POY4jJ1unRReE2NYFZ1XaqmCAmOlQ"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/cui/digital-innovators",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAe7Z0eQr3AaKdhQPFUm1GDy8o2XxdW8vtYyCQ4XS2H4o_ad5a074e0e5b12ad69e5ddc524a4c88545a3e2a6cead6df77fdc756503c568dc",
+  "rootNanopub": "https://w3id.org/np/RAe7Z0eQr3AaKdhQPFUm1GDy8o2XxdW8vtYyCQ4XS2H4o"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/delphi",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RACaQYGtOJnFqiFKJX5ZBfpm037plLWGDbJm8f4ys5wZE_588a2b86d34a9974d4e10768b79149e8ef73f3cf5b1b50f67aae1e6beb4e2e43",
+  "rootNanopub": "https://w3id.org/np/RACaQYGtOJnFqiFKJX5ZBfpm037plLWGDbJm8f4ys5wZE"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/demotest",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA7Od7tpi2Vo2ZcAf1mESFnfsxtE01KOn4MHmgSr4Xgog_783ebc497a74d3b83f81344d2353d1a7b426bad4d8cbb85381cf66aa353c3c0d",
+  "rootNanopub": "https://w3id.org/np/RA7Od7tpi2Vo2ZcAf1mESFnfsxtE01KOn4MHmgSr4Xgog"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/desemweb/2017",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RATAxKfcgSALLViDCKCVZ3ZuyJTJHZpTJ7n9O6MxvnWP0_b02e7d87ff5dfc811ae5dad3af4a256b6981ead3a1f69256aebd834ff0eaa894",
+  "rootNanopub": "https://w3id.org/np/RATAxKfcgSALLViDCKCVZ3ZuyJTJHZpTJ7n9O6MxvnWP0"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/desemweb/2018",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAjtOsRwyrSkryP3Lpg8GzalvUWgNZdVe04JvEC5OyU1c_5ad35f14d84cfd11df19e75851a669e2a7b9ee336e6c930ecece5af14381eda0",
+  "rootNanopub": "https://w3id.org/np/RAjtOsRwyrSkryP3Lpg8GzalvUWgNZdVe04JvEC5OyU1c"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/discoursegraphs",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAYCobhT_d0-ccP_D63j6A5hRtmQXemzlZFzeGksMgjNc_9d262f51abf649a183bf0ac9a7edba088848bcccb142396d0a5c06685bb2120b",
+  "rootNanopub": "https://w3id.org/np/RAYCobhT_d0-ccP_D63j6A5hRtmQXemzlZFzeGksMgjNc"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/discoursegraphs",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAoRxaHtG1GTAjqV5LZAv4lzIuCLnowJe-3GeTFjLcq5Y_9d262f51abf649a183bf0ac9a7edba088848bcccb142396d0a5c06685bb2120b",
+  "rootNanopub": "https://w3id.org/np/RAoRxaHtG1GTAjqV5LZAv4lzIuCLnowJe-3GeTFjLcq5Y"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/dissco",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAVnW6SYajbkUY60Qd0SNgAYYCw2PSkSxojRIZCr1_yFY_ff445a9798e3b994e3b91e11a29f691167905a0643afce5e7863ef2ee8270c67",
+  "rootNanopub": "https://w3id.org/np/RAVnW6SYajbkUY60Qd0SNgAYYCw2PSkSxojRIZCr1_yFY"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/eccb/2026/communities-day/fair",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA1grz92SqfJqWacjkl_Q-m7rhuVWNUrE7LRL_I8Cblsg_cfdac6b3904e2b2d79b89b44f28599e0f5e792b0180fe28e5e47d0090c69a4c6",
+  "rootNanopub": "https://w3id.org/np/RA1grz92SqfJqWacjkl_Q-m7rhuVWNUrE7LRL_I8Cblsg"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/ekaw/2026",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAZJq_LawQmeOjpAu_0PAFUqReTj3FcQKoI3OYZK3CyWI_fb6cdbadda7a8fa66dc435baf81275901dd1bc834619dea76a5631bc62bae8a6",
+  "rootNanopub": "https://w3id.org/np/RAZJq_LawQmeOjpAu_0PAFUqReTj3FcQKoI3OYZK3CyWI"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/ekaw/2026/km4law",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAis-zGzgG5arFQMWl_sYhZdlUoUOCOcpshpsaZ4U6HHA_b388914234e1e0ab6b6844a30403766e270bccdf9259864f2d69848c6310a5ff",
+  "rootNanopub": "https://w3id.org/np/RAis-zGzgG5arFQMWl_sYhZdlUoUOCOcpshpsaZ4U6HHA"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/ekaw/2026/neural-networks-meet-explicit-knowledge-representation",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA9yD3X3X9MDBytG88d-TuyyMhXfwJjSaN2OUYubP78WQ_f95ee63b9b794ed0eb450b0e6048423107efd5fd2e921bf9d6cd11c7ed39376b",
+  "rootNanopub": "https://w3id.org/np/RA9yD3X3X9MDBytG88d-TuyyMhXfwJjSaN2OUYubP78WQ"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/ekaw/2026/pwm3",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAITldpj1tSLszXgj_HmPg6miJ9xpcXJ7ZcTacK1Ir8kU_7e3cd44afce8e7519eadcc85fd1b3056f8567db68c2455764f172a61504bb9aa",
+  "rootNanopub": "https://w3id.org/np/RAITldpj1tSLszXgj_HmPg6miJ9xpcXJ7ZcTacK1Ir8kU"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/ekaw/2026/ula-swet",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAuXPxvBxMD-k9xhilPwaViv85fG7WUSzCYqVRIplGQMs_e13c82b10fe73445dcbc7bbbc700261043b56f02abad6c89385524e95c289ace",
+  "rootNanopub": "https://w3id.org/np/RAuXPxvBxMD-k9xhilPwaViv85fG7WUSzCYqVRIplGQMs"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/ekaw/2026/x-tail",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAvFb3IcaWYMDj1sEnAomKvFBwIkUJzJTRrXsW-DSrNac_81139e4aeca132d65b0d38b6be00cd9b6624795794256d430441b0fd15326230",
+  "rootNanopub": "https://w3id.org/np/RAvFb3IcaWYMDj1sEnAomKvFBwIkUJzJTRrXsW-DSrNac"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/endorse/2025",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA_VsRncO5Lw51Duu8qTVTsDXlaim8ykAbb5WHOgvvht0_229da6376eac2e4d9560771071d06e6a7588e97b4e85c9afb4e7f2b9fa96098b",
+  "rootNanopub": "https://w3id.org/np/RA_VsRncO5Lw51Duu8qTVTsDXlaim8ykAbb5WHOgvvht0"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/eswc/2025",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAaOQWY0m6FZvdqx1pELp-fDnGnjd6mJi8clynXT4kqPI_429d1ff2b4910238ae1022cf556b72e379eadbba7d514149e219f2c580481981",
+  "rootNanopub": "https://w3id.org/np/RAaOQWY0m6FZvdqx1pELp-fDnGnjd6mJi8clynXT4kqPI"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/eswc/2026",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAe5KTRELz9Sd7cxiEuEADgT5zxaSuc9WTKQI96vCaJ_g_5a12e797fc9771b7095924a9dedbb98b0c496b41baae42d60e4135150b306877",
+  "rootNanopub": "https://w3id.org/np/RAe5KTRELz9Sd7cxiEuEADgT5zxaSuc9WTKQI96vCaJ_g"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/eswc/2027",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAjiF-y1s9kx72hAMHIaptRMH3ltp0H29hFyLtLOzNQZ8_7a6b5fdcc7ceb4f1d448bec941d1d841d1b2a581933dda5af0cf1d6a11ebdd9e",
+  "rootNanopub": "https://w3id.org/np/RAjiF-y1s9kx72hAMHIaptRMH3ltp0H29hFyLtLOzNQZ8"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/example/bar",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAMVfH7NHhyXFkvbdYYBtimoivyFpQl6CrXgoKgmjGE6I_bc75bfb720d023b2ac7f40c6761a21a9e7928af8a5e998375459bb94e4dc1f45",
+  "rootNanopub": "https://w3id.org/np/RAMVfH7NHhyXFkvbdYYBtimoivyFpQl6CrXgoKgmjGE6I"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/example/foo",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA7Pzh9SdhVu1LGHqSr4wFSUK7qpmYsM4GQtMegWUfuN4_339a00c7b15a9e42973148619fba32bfb2fb153d0d661dc2d788fa35fa2559a3",
+  "rootNanopub": "https://w3id.org/np/RA7Pzh9SdhVu1LGHqSr4wFSUK7qpmYsM4GQtMegWUfuN4"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/exploring-provenance-nanopublications",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAvw32N7suvVeN1pvTe3Q_gaZg9w_sTBTLmfzU2DTJDbU_703eb197d7c19ec176ef78f544ca634ccc6e434bae8bcf063d0f4bdc2ff13455",
+  "rootNanopub": "https://w3id.org/np/RAvw32N7suvVeN1pvTe3Q_gaZg9w_sTBTLmfzU2DTJDbU"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/fair",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAHoGhzpnyUX_DVNnl2tQUMxw4d_Ri_LVpXdz5Q0gFpRo_27388f1679952d0cd209c47bec6b3899ae3b746933b9d2f7a3fb54162235a55b",
+  "rootNanopub": "https://w3id.org/np/RAHoGhzpnyUX_DVNnl2tQUMxw4d_Ri_LVpXdz5Q0gFpRo"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/fair2adapt-cs4",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAZwUNGiEB9BK_h8rI2zt2jtvQ5mPIH3waJDh97pBjcc8_ea67125ca203f7ae86d190f073cc69366c3073be8131ce135ad43a43458fd7c2",
+  "rootNanopub": "https://w3id.org/np/RAZwUNGiEB9BK_h8rI2zt2jtvQ5mPIH3waJDh97pBjcc8"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/fairclimatematchmaker",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA96EABAcblgE1iub3hIC1-LcWY5H1qO6xHGp8X3eK9W8_7da5619ee80574c317cbcae47ec09467aad6d007f5c5b865deb635702f49c340",
+  "rootNanopub": "https://w3id.org/np/RA96EABAcblgE1iub3hIC1-LcWY5H1qO6xHGp8X3eK9W8"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/fairconnect",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAodKpT5ZBDuXh0EE4wpXj3oWguemR4ESYsaxJx7eMpIk_65d805dc373e857f1dd3d1f50696101a11a0787cd3751656ee96764903fad43c",
+  "rootNanopub": "https://w3id.org/np/RAodKpT5ZBDuXh0EE4wpXj3oWguemR4ESYsaxJx7eMpIk"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/fairff-group",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAzljk5hT7D79EbTgnLo26iPHB9jAdfgkl2-tsSk1Lhwg_307f20d552d6cf0a24e4fee4b2ca1a1f77aec4825bf0443a6f759efd871f907f",
+  "rootNanopub": "https://w3id.org/np/RAzljk5hT7D79EbTgnLo26iPHB9jAdfgkl2-tsSk1Lhwg"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/fairplus",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAKVeqIoMxZ8nEPOgzg2rthCtIJAfG44ltZQe1IPmzgdY_26dea266b1a5719c06030ddcbdbac0c4b798d1cfeb18d64debeb2db917d206d9",
+  "rootNanopub": "https://w3id.org/np/RAKVeqIoMxZ8nEPOgzg2rthCtIJAfG44ltZQe1IPmzgdY"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/fdo-conference-2026",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAP7XcC77cVufqGhRF3imWAfToS7JWvUVfNK3oNAx7pKc_ea3d4e25eb8345d5b90ae17c998edf09bc0ea98c3b737096a22a5875b8cac2ac",
+  "rootNanopub": "https://w3id.org/np/RAP7XcC77cVufqGhRF3imWAfToS7JWvUVfNK3oNAx7pKc"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/fdo-conference-2026/training-day",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RABCVYeY5UXTQo34sxZNJC2ISwUE75O1qB8b2ald-RDHw_b949155b258bdf5eca95297ca1727d92d41e8082f32bf6b9b0cf8c90075a48bb",
+  "rootNanopub": "https://w3id.org/np/RABCVYeY5UXTQo34sxZNJC2ISwUE75O1qB8b2ald-RDHw"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/fdo-connect",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAu9PesvbNMtXcWOWZEltAMlyaL2W3x5zoUZI1-XVW2vc_b4af76a557bc748dcb0ba2d9d347b88e8b31039e27eb3cefc7e6b9b38568971c",
+  "rootNanopub": "https://w3id.org/np/RAu9PesvbNMtXcWOWZEltAMlyaL2W3x5zoUZI1-XVW2vc"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/fenac",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAbvKKL_hLtvcazC69F4CahYfRuQZpUivDtfN0peodKUQ_83b7c7816064fb2ab9d5a1d37c24ffea69548fae584712beb4f328212a51ce47",
+  "rootNanopub": "https://w3id.org/np/RAbvKKL_hLtvcazC69F4CahYfRuQZpUivDtfN0peodKUQ"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/fenac",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAqrFxCCrWA3ub1jFgZhwKfUtWromA3CaLjqnvXaLG3Os_83b7c7816064fb2ab9d5a1d37c24ffea69548fae584712beb4f328212a51ce47",
+  "rootNanopub": "https://w3id.org/np/RAqrFxCCrWA3ub1jFgZhwKfUtWromA3CaLjqnvXaLG3Os"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/fff",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA9KetlY8mZ117gqAYcr-CEFcSGDBFjBpdHKWtzXBEvmU_db76ec2bf4b3ecc0c971a99d7ca183ac90dbbc11d0c9bba422f9163d75459d3d",
+  "rootNanopub": "https://w3id.org/np/RA9KetlY8mZ117gqAYcr-CEFcSGDBFjBpdHKWtzXBEvmU"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/fff",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAoFXT8d3VLn78X4csOxcYXfP8NPG5nrVadXVctddroHQ_db76ec2bf4b3ecc0c971a99d7ca183ac90dbbc11d0c9bba422f9163d75459d3d",
+  "rootNanopub": "https://w3id.org/np/RAoFXT8d3VLn78X4csOxcYXfP8NPG5nrVadXVctddroHQ"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/fip-group",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA0NRCNltOFscCOtIW7muOWhkLabNqu0_ibimLSE9waq4_0d03693221798b0594a64a191bef4ef7192074c9f7ebea38dbba6cb07f518361",
+  "rootNanopub": "https://w3id.org/np/RA0NRCNltOFscCOtIW7muOWhkLabNqu0_ibimLSE9waq4"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/fip-group",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAg1Fv_Ll13RSUbBAq7NbxIvZyksge-3N87e1-0QxuNb4_0d03693221798b0594a64a191bef4ef7192074c9f7ebea38dbba6cb07f518361",
+  "rootNanopub": "https://w3id.org/np/RAg1Fv_Ll13RSUbBAq7NbxIvZyksge-3N87e1-0QxuNb4"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/fois/2026",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAbW10vChmatbXJs5_32w3bW6tVhzdeykeEPtc_bYYoDE_d84b295aa017a6dcc0de4e541b9366b0a740e7ea7a4c03c77a92ed30e098b462",
+  "rootNanopub": "https://w3id.org/np/RAbW10vChmatbXJs5_32w3bW6tVhzdeykeEPtc_bYYoDE"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/genaikg",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAx2F3WtWXnlLugTx7TKSj2cBewSYrdNCR8jUCH60m3UU_162f444ae0727ad4548615075d1ad1f37231fa8589406493f7b2486901a0ac8a",
+  "rootNanopub": "https://w3id.org/np/RAx2F3WtWXnlLugTx7TKSj2cBewSYrdNCR8jUCH60m3UU"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/gofair",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RALIfcuHjVDEK9FAt3ssR3X3M-vLMcWDQ4xQjULJEWHDU_1641708c42cd07e39479ed427d7477f7f458dc9d33499a5641c4a14826a5b521",
+  "rootNanopub": "https://w3id.org/np/RALIfcuHjVDEK9FAt3ssR3X3M-vLMcWDQ4xQjULJEWHDU"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/gofair/3pff",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA34ao-7i7aTK8M5egSa8g5wMkhLgcqH4wD4uCzMQ-RGQ_1a6901553794a6c94266c339cab27ac575b025d5b64acd4a3a91b363a97090f5",
+  "rootNanopub": "https://w3id.org/np/RA34ao-7i7aTK8M5egSa8g5wMkhLgcqH4wD4uCzMQ-RGQ"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/gofair/3pff",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAVDYgZesV0IPtpUqftZQV5_LUwCTTo8rXGM1Dhtja6jQ_1a6901553794a6c94266c339cab27ac575b025d5b64acd4a3a91b363a97090f5",
+  "rootNanopub": "https://w3id.org/np/RAVDYgZesV0IPtpUqftZQV5_LUwCTTo8rXGM1Dhtja6jQ"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/gofair/3pff",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAeh4KeKV977y7ysAeRD2YrFmzuI-gI6fh0p0F-d3Z_o4_1a6901553794a6c94266c339cab27ac575b025d5b64acd4a3a91b363a97090f5",
+  "rootNanopub": "https://w3id.org/np/RAeh4KeKV977y7ysAeRD2YrFmzuI-gI6fh0p0F-d3Z_o4"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/incubator/project2",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAv2cZybMl0LYyAOQcKPT_Fvdy3O3EUX_otS1WDHgB7rw_00800f7a13addaaa6d34526fca23f7388905ed50bd37fa6bed71650e2d0493a1",
+  "rootNanopub": "https://w3id.org/np/RAv2cZybMl0LYyAOQcKPT_Fvdy3O3EUX_otS1WDHgB7rw"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/ios/ds",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAVtZzI0rrCwNXvE31mKoOZGp6pRhEJyheUHqO2mZ1vzs_4004e1d77043cbe4f5fb7be5f33a04d8997a52e878b325ed74c519975df0a286",
+  "rootNanopub": "https://w3id.org/np/RAVtZzI0rrCwNXvE31mKoOZGp6pRhEJyheUHqO2mZ1vzs"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/ios/ds",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAhSvHDQM3XESpuplIk6r7F_d1x-jdQpGXFca9KfG-mBk_4004e1d77043cbe4f5fb7be5f33a04d8997a52e878b325ed74c519975df0a286",
+  "rootNanopub": "https://w3id.org/np/RAhSvHDQM3XESpuplIk6r7F_d1x-jdQpGXFca9KfG-mBk"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/iosp/2026",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAmCPH5_TmaWFMmKvxxQDSPkOkiwHvTy1_tRPzDrCZjmM_acd2401b228b71803d9f5916124dd0315d84918b51d47555975fe51607222396",
+  "rootNanopub": "https://w3id.org/np/RAmCPH5_TmaWFMmKvxxQDSPkOkiwHvTy1_tRPzDrCZjmM"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/iswc/2026",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA3spJDWRhvIr9LSTu6o3GwPN4H768Mtyfz--uVXAf2hA_0404b9928a53f308dc73e3dab85bc763ec2c152ed9ff7ba10df0478d910d5fc1",
+  "rootNanopub": "https://w3id.org/np/RA3spJDWRhvIr9LSTu6o3GwPN4H768Mtyfz--uVXAf2hA"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/iswc/2026",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAEgbe7XY18kaYP3iVy04jZApxXnG18kxD2L2dsHeVnxA_0404b9928a53f308dc73e3dab85bc763ec2c152ed9ff7ba10df0478d910d5fc1",
+  "rootNanopub": "https://w3id.org/np/RAEgbe7XY18kaYP3iVy04jZApxXnG18kxD2L2dsHeVnxA"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/iswc/2026",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAGkyVxL01tfwh0uX6cA8K_GTPpCwtZRPzlKfJr0sSRsA_0404b9928a53f308dc73e3dab85bc763ec2c152ed9ff7ba10df0478d910d5fc1",
+  "rootNanopub": "https://w3id.org/np/RAGkyVxL01tfwh0uX6cA8K_GTPpCwtZRPzlKfJr0sSRsA"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/iswc/2026/aiaa4ke",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAGQa-jFnuqXuKvoPUNTP8urvve-7BbtxNCEfs4CaZ_Yc_c65a4e5557901b934b1c6394d5308a919d32893da3bd1500c92e124ce72580ed",
+  "rootNanopub": "https://w3id.org/np/RAGQa-jFnuqXuKvoPUNTP8urvve-7BbtxNCEfs4CaZ_Yc"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/iswc/2026/argo",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAaEtR4-Llb_fq8bE2ltZbSPvWukGAxuKnJ42WTbJBDlw_2a4c19ae8c83cf7c6e5201b350b92126e3e0842e8917b247212014f867a54a02",
+  "rootNanopub": "https://w3id.org/np/RAaEtR4-Llb_fq8bE2ltZbSPvWukGAxuKnJ42WTbJBDlw"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/iswc/2026/charged",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAd0HEPValsLl98YeEFS0kkAfww9PItq5GMHtS7CemPlE_9718748983421e0801279d9c8084f01979f89febd47c60842f38e21868f3718b",
+  "rootNanopub": "https://w3id.org/np/RAd0HEPValsLl98YeEFS0kkAfww9PItq5GMHtS7CemPlE"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/iswc/2026/ckge",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAN6B1NnPhzjKf7fuxGPO6tNfACs3bXLw-WaNzRd6J5R4_0fb0d966ac9f1eaad11b896c49ee49b38d4622f2bd85cf128cc207234afa1fb1",
+  "rootNanopub": "https://w3id.org/np/RAN6B1NnPhzjKf7fuxGPO6tNfACs3bXLw-WaNzRd6J5R4"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/iswc/2026/dds",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA5v3a5W3ciW1rARB4XhlPcZAv8rwwzSbVwNQjWNeDFzg_6d00a9a735e833474a327e676230b350ad422509320c99c9bec2422ae4f87748",
+  "rootNanopub": "https://w3id.org/np/RA5v3a5W3ciW1rARB4XhlPcZAv8rwwzSbVwNQjWNeDFzg"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/iswc/2026/dmkg",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA-fIvFbEJpYxzQxUGQegGTy1Ns4yhQfPWNBKLlJEZBAc_f2e362c7c829ea2cd66b7dc12196631878d52110d52af774795ac83800369dcd",
+  "rootNanopub": "https://w3id.org/np/RA-fIvFbEJpYxzQxUGQegGTy1Ns4yhQfPWNBKLlJEZBAc"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/iswc/2026/doctoral-consortium",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAqmdVQDKQP_cvhKs8TKQn65oAm45WHcl_lxnHISvMyHw_055e22481925d0573151d1e39f5f55f1efb678469d3959bf345f164914b66b3f",
+  "rootNanopub": "https://w3id.org/np/RAqmdVQDKQP_cvhKs8TKQn65oAm45WHcl_lxnHISvMyHw"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/iswc/2026/elmke",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAaDsHd6GcC9vn77X8S1g2Zw9lkIhf1Wge_WHt0FwZ6Wo_0da7c9207df72ef32a8957d8d25bb577f93bfadabd89f0eeeda0e63f6ea7ea72",
+  "rootNanopub": "https://w3id.org/np/RAaDsHd6GcC9vn77X8S1g2Zw9lkIhf1Wge_WHt0FwZ6Wo"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/iswc/2026/facade-x",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAcPniiM2qu7wpT5UMbhJNh0XRk1m42p40nLTN_oJ1LDg_1715a293abf5f756edb68e2eb316308c7f57bcada1d0c056b7e2e33071f35c0a",
+  "rootNanopub": "https://w3id.org/np/RAcPniiM2qu7wpT5UMbhJNh0XRk1m42p40nLTN_oJ1LDg"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/iswc/2026/glow",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAIauGh4iJOeww6u-EK0BzJiT9tr9SqnCzvLqBeBi2rZI_d71e76675d7d8b7e0d9f14cef77b848f4df3833b7eaac3ed975e34561eb5f365",
+  "rootNanopub": "https://w3id.org/np/RAIauGh4iJOeww6u-EK0BzJiT9tr9SqnCzvLqBeBi2rZI"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/iswc/2026/good",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAxjplZnUUDo_DBJZ0l9Gx8fWH6GaSIGcaROgF_MEHj-I_38bea2c2a8fc146c22bbdbf7b9cb9a2079720ec6b8e8b65bea9e3cf78f926ccb",
+  "rootNanopub": "https://w3id.org/np/RAxjplZnUUDo_DBJZ0l9Gx8fWH6GaSIGcaROgF_MEHj-I"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/iswc/2026/kg-nesy",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA0vrf7LNKkIs3ccb_KfyeHjFLcYOxSEHsWf5wEoqzDvo_c5885399f2cfd9eeb5b475b3c1259bc6991fda175dac8952d7c33729606c60b6",
+  "rootNanopub": "https://w3id.org/np/RA0vrf7LNKkIs3ccb_KfyeHjFLcYOxSEHsWf5wEoqzDvo"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/iswc/2026/kg4di",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAVxjIYkQvhOncMS11pH-xK7Yls_Wc__4kAQXlxGgBu4E_92865bc966b20d9b64164e14adcc7a65cb547129febea4ef8fe7d860e0e306c3",
+  "rootNanopub": "https://w3id.org/np/RAVxjIYkQvhOncMS11pH-xK7Yls_Wc__4kAQXlxGgBu4E"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/iswc/2026/kgmdse",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAXanNZKJPTD7mQBge2Xg7Czq5r1HNGjnQtwtnYsQlm0o_6c442a47193027f36434e290c6ce49a3785e833c9a6cdf62a30f0f6c3340609c",
+  "rootNanopub": "https://w3id.org/np/RAXanNZKJPTD7mQBge2Xg7Czq5r1HNGjnQtwtnYsQlm0o"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/iswc/2026/llms4ol",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAaeW9ytvhGt3fT_8oqHBaQyeZwuXcvh_rxXvLS8Tymbs_24fc82256a50333eaa234e47a9bc9d7845758004ba9d91af9d103c18940e0a90",
+  "rootNanopub": "https://w3id.org/np/RAaeW9ytvhGt3fT_8oqHBaQyeZwuXcvh_rxXvLS8Tymbs"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/iswc/2026/mechanistic-interpretability",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAxh9yhRnZUqHTFb5iglkfanINtyzog4EeXfjM__W14rM_a48b422a44975426841e37a3e3fa36fe99e8724096703ba6c57a15716723501e",
+  "rootNanopub": "https://w3id.org/np/RAxh9yhRnZUqHTFb5iglkfanINtyzog4EeXfjM__W14rM"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/iswc/2026/mkg",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAhPTb7yG0gBzmcRUF9uXYhIYp3OttVKfkWt8GCte6VBE_ea184f8e3ae5756236b67121d6e41b46622d4ead111970353f91ccecc5d80890",
+  "rootNanopub": "https://w3id.org/np/RAhPTb7yG0gBzmcRUF9uXYhIYp3OttVKfkWt8GCte6VBE"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/iswc/2026/nlp4kgc",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA1QOrwBwBF8LgDNxireg63GeVHUtChpPqV27rRTmxTNc_d24b11f587db0e45bb8bb67307b0543e7f33d5655e6a06ddddc10541bceb8e92",
+  "rootNanopub": "https://w3id.org/np/RA1QOrwBwBF8LgDNxireg63GeVHUtChpPqV27rRTmxTNc"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/iswc/2026/om",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RADP1nyjK6SGaMsfAfHp28d-7dMVvNaARqcT7ABWHEwg8_a5d2d2ed8b9afb6f55f3245e6ed558fa21d95b489595954913f7a9562cee38ef",
+  "rootNanopub": "https://w3id.org/np/RADP1nyjK6SGaMsfAfHp28d-7dMVvNaARqcT7ABWHEwg8"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/iswc/2026/ontolm",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAh0-DHcFWz2xV7lz9xl2D7xdCI2MvT0IA-tzl7pPTen4_10d60d8ca345a3436858d3167abf8333c860e90c2a11ee8b6a6b3ac62c6f70a8",
+  "rootNanopub": "https://w3id.org/np/RAh0-DHcFWz2xV7lz9xl2D7xdCI2MvT0IA-tzl7pPTen4"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/iswc/2026/owl-reasoning-protege",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RATRhmNIEiyVg4DtalMbiszjbdQH9sHEURqHu9eEdlvl4_80bdcf08d1a91d12be4fe180f681e69f6e7c599f9b9dd0bda8e07589cef213ac",
+  "rootNanopub": "https://w3id.org/np/RATRhmNIEiyVg4DtalMbiszjbdQH9sHEURqHu9eEdlvl4"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/iswc/2026/personal-kgs",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA67YGEa7SMgk_UOmHFhdMjGp5eHcWMsHp-Uq_rGvm5o8_66ca460411eb7e121621e87eb73b30af0e9a474e96e9ff3d2c3fa1966e7f285d",
+  "rootNanopub": "https://w3id.org/np/RA67YGEa7SMgk_UOmHFhdMjGp5eHcWMsHp-Uq_rGvm5o8"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/iswc/2026/property-graph-partitioning",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAtP0Aua-KN2nho-UPm8jOEVH2KuwKPXKqYDm0oMcxry0_ae745b9d824c275602eda6c5e16f163b0bbfbd22ffc075f382740b272670983a",
+  "rootNanopub": "https://w3id.org/np/RAtP0Aua-KN2nho-UPm8jOEVH2KuwKPXKqYDm0oMcxry0"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/iswc/2026/rage-kg",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA9XCq3hLViTumWKeAkj1FheofZqcg9aC09BIyFyZpvJg_6ac47bfd72c078230a1ad8bd0e321445545730ea00e84adbafbb0a3a09b3f940",
+  "rootNanopub": "https://w3id.org/np/RA9XCq3hLViTumWKeAkj1FheofZqcg9aC09BIyFyZpvJg"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/iswc/2026/redq",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA9611dS8o3FpZIZKggAyHZmfDY70GvGSFH3rmjtOTzCI_a8a2ff7b787f06318e4569353cea2f51694b36caf3e75897ea64f7fc7baff739",
+  "rootNanopub": "https://w3id.org/np/RA9611dS8o3FpZIZKggAyHZmfDY70GvGSFH3rmjtOTzCI"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/iswc/2026/sawa",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA7oA_orMvP-N9VrgBz3FCnC8jz_JgwrEP211f5XrTxTU_639c692cef6ffc89bd26f5ec953cd02b0e836028e7d08f5bed286ea7f6fe609a",
+  "rootNanopub": "https://w3id.org/np/RA7oA_orMvP-N9VrgBz3FCnC8jz_JgwrEP211f5XrTxTU"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/iswc/2026/sci-k",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA3349bK8m3_vTufwj0yWQKqR0Wt3sp43VeUJKwJa7--E_15c45acff10cdbbfef69f2a59c3f6224c6f452d670e905ce82e2ec6969f38f1b",
+  "rootNanopub": "https://w3id.org/np/RA3349bK8m3_vTufwj0yWQKqR0Wt3sp43VeUJKwJa7--E"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/iswc/2026/scope",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAt4ygl_XRTG3Hz8-5RliZ3LYoDKXJiIPV_gDTKcNAQfc_bb0d9c114b7ada453544874299607a6b34819ad5ff326d2effc81b629d8b96fb",
+  "rootNanopub": "https://w3id.org/np/RAt4ygl_XRTG3Hz8-5RliZ3LYoDKXJiIPV_gDTKcNAQfc"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/iswc/2026/semats",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA7mrZ2Yunr9zu2byRPm8A0fXUUA6KGbgRK7rUFyX9YoA_42979144f6a2022b78a4958a2fbe6ff9ad0a80f012676a8ddf7dc6ce6b3fbc08",
+  "rootNanopub": "https://w3id.org/np/RA7mrZ2Yunr9zu2byRPm8A0fXUUA6KGbgRK7rUFyX9YoA"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/iswc/2026/semiim",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAfhJ_uLGatYSKikwyiEt6R1fzLZMy6Eworrruulb0ENI_0b5e827d17603626d7cb12d92ac112426f61c971e40de3b1ec4c4370fab79c3f",
+  "rootNanopub": "https://w3id.org/np/RAfhJ_uLGatYSKikwyiEt6R1fzLZMy6Eworrruulb0ENI"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/iswc/2026/shapes-for-kgs",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAQSg3sWYyaFCK7MeVkj0qaHWzwm80tD66xrTge06ardc_2bbac330fe4e217685935f40e46f8a6a8fab27ec5d8c3080a374b2769690f8fd",
+  "rootNanopub": "https://w3id.org/np/RAQSg3sWYyaFCK7MeVkj0qaHWzwm80tD66xrTge06ardc"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/iswc/2026/spark",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAOtcnTNP9DSFLmvLT_7vMKyWe1ccWAx35zaU9kAqtqI0_21a3270e07be2961f47681f0315e7568c433463c55579e19c5133f887a46025e",
+  "rootNanopub": "https://w3id.org/np/RAOtcnTNP9DSFLmvLT_7vMKyWe1ccWAx35zaU9kAqtqI0"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/iswc/2026/swodch",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA7VBRBLPZ8pWW7qiRFWGqoEawZhx4EJUHJkMQ4Jqw1bY_d2d0de48c5100e25174538e2d8a42315fc61871415854059acf695d8e6999cdf",
+  "rootNanopub": "https://w3id.org/np/RA7VBRBLPZ8pWW7qiRFWGqoEawZhx4EJUHJkMQ4Jqw1bY"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/iswc/2026/taapaai",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAU-S-Oz0ztiPCW0uJCtuHaYlTzUtqV9w6qg1BU44kqiw_8080505ebda9fa87415181adffd6914ec3befd024b5beab3804063b19416b273",
+  "rootNanopub": "https://w3id.org/np/RAU-S-Oz0ztiPCW0uJCtuHaYlTzUtqV9w6qg1BU44kqiw"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/iswc/2026/ula-swet",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA4cCGsw8zPgGMboknIIFxXMwpsGKXXcZdU1BlWZMW-W0_ce69d79c96ecb4bae01f04099504be0bce080ffaf26c0c7b00303a2e89807ee9",
+  "rootNanopub": "https://w3id.org/np/RA4cCGsw8zPgGMboknIIFxXMwpsGKXXcZdU1BlWZMW-W0"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/iswc/2026/vocbench",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RALQ5CvzoL30qt54bKUjeD6SinqGWA08p-ygs3V3BqJII_04926304d8715c48512673ab55dd3d8cab7e1b515b6fd2175526b041186b198e",
+  "rootNanopub": "https://w3id.org/np/RALQ5CvzoL30qt54bKUjeD6SinqGWA08p-ygs3V3BqJII"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/iswc/2026/wikidata",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAA_YgzeX4dsXXFg8WGSZhKo4Xy4QXoawkjITEa5sTr_A_e4f173c18f333978ec08cf874ef96eb003ee2cc98b2f818f6d6073511ad865d6",
+  "rootNanopub": "https://w3id.org/np/RAA_YgzeX4dsXXFg8WGSZhKo4Xy4QXoawkjITEa5sTr_A"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/iswc/2026/wikikgqa",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA1x3DYRsnz-J7rd999cjH4-At0_HRZuos38oPPAMkTHk_871058ec0718872e17c1abcf18aecce3443b8bf4ff9e74f022ca5b8d36a39eab",
+  "rootNanopub": "https://w3id.org/np/RA1x3DYRsnz-J7rd999cjH4-At0_HRZuos38oPPAMkTHk"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/iswc/2026/wop",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAGFeCZbpHYxSsZp8sgFIWFQe8yaTrfMusXrmYn33xdmU_17d15774fe994a0ef570e6b611ec72366478f0fb6bac8e10b23cf2fb22589e54",
+  "rootNanopub": "https://w3id.org/np/RAGFeCZbpHYxSsZp8sgFIWFQe8yaTrfMusXrmYn33xdmU"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/iswc/2026/xai-kg",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RApF5Zwx6E4cx1IrKSpgAkA6IqQsX7zW4HsCCiO6gqadg_84fc40cb06d45006aa697e0820938e6894c84212fe79012f09c5ed04e798f9e0",
+  "rootNanopub": "https://w3id.org/np/RApF5Zwx6E4cx1IrKSpgAkA6IqQsX7zW4HsCCiO6gqadg"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/isws/2025",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAkqrsNg6g32t8aV5P59gOP9ftI1gZVA8aQsYN02BIIS0_bdb461ae1b2fd631455cb2f979317f05f52ae6a4f5a7da2227ec4b9f6e4b2c22",
+  "rootNanopub": "https://w3id.org/np/RAkqrsNg6g32t8aV5P59gOP9ftI1gZVA8aQsYN02BIIS0"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/italian-tech-forum/2026",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAGdcmGaz4Qa3t1Z2meysZQIrcTafMLLu0Unp6uBv3pcs_89a4c2db98e77e2e5f877c4d262aa391acd88b7cff803da878593c9dec04b127",
+  "rootNanopub": "https://w3id.org/np/RAGdcmGaz4Qa3t1Z2meysZQIrcTafMLLu0Unp6uBv3pcs"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/kgc/2024",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RABXGET15tSHBqhI6-Fu2aW_jfz7o7YvnWZt5ELhT-C0M_eafa84f5720c050dbb7c179fd692ebcb2d1c796bb3ffc58fd6a85e77e82a9121",
+  "rootNanopub": "https://w3id.org/np/RABXGET15tSHBqhI6-Fu2aW_jfz7o7YvnWZt5ELhT-C0M"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/kgc/2026",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAVvdh_IHRE9D1gur3vGl7rDA9YDHQ1b-NCZhGpnJl544_1eae411276a171b618e909e2aef742b7debdffd982e730fe827982d13188eae7",
+  "rootNanopub": "https://w3id.org/np/RAVvdh_IHRE9D1gur3vGl7rDA9YDHQ1b-NCZhGpnJl544"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/kgc/2026",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAxcLKEJkJXC3UoaYbyikRSvjV_QUx_NQFMAHLAafX1wc_1eae411276a171b618e909e2aef742b7debdffd982e730fe827982d13188eae7",
+  "rootNanopub": "https://w3id.org/np/RAxcLKEJkJXC3UoaYbyikRSvjV_QUx_NQFMAHLAafX1wc"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/kgc/2027",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RALBenNZxZDvCOePSnMZTRSLike0gO3LGKFevroi4z5GA_3237804c0d50d4be11084fca4096f1387525d670b9af447d8e38933dbe2be6ab",
+  "rootNanopub": "https://w3id.org/np/RALBenNZxZDvCOePSnMZTRSLike0gO3LGKFevroi4z5GA"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/kmworld/europe/2026",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAWJP_41xp1uVchF651KuxHit7hGRJYre9lqNnqnmkutk_eec284ca48089499b270a64deded7cf432fb29c97f363a490131ad6045b07e75",
+  "rootNanopub": "https://w3id.org/np/RAWJP_41xp1uVchF651KuxHit7hGRJYre9lqNnqnmkutk"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledge-graph-forum/2022",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAk7NXzfsjOu9H8_F_ZH6Vxq1j3w2Z4w0P01lwG1AIeEU_aeab7f5d9fb44dadfd141355135bddfe46126e8c31200b715bba4bc75f6eeb19",
+  "rootNanopub": "https://w3id.org/np/RAk7NXzfsjOu9H8_F_ZH6Vxq1j3w2Z4w0P01lwG1AIeEU"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledge-graph-forum/2024",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAXTx0Y0cyaEgBrUG8t2grBOeyJ1uAYppe2Wvsou7pyss_cbe8bfb371300abf864830c501f51c6600ce1973eee693c329ab2b680e6637fb",
+  "rootNanopub": "https://w3id.org/np/RAXTx0Y0cyaEgBrUG8t2grBOeyJ1uAYppe2Wvsou7pyss"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAOOz-8E-dbdPvZ-yvWkIcOHRfgRIOWA0vajbVhzAybLw_7fd86bb666e3b808c82ac519e47cf5a513e839f5b7c4bd0cbaa46da56059f2a1",
+  "rootNanopub": "https://w3id.org/np/RAOOz-8E-dbdPvZ-yvWkIcOHRfgRIOWA0vajbVhzAybLw"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAWWBD49NKryVEpUVZjnFYCYftSICS8g2V4G2f5bYiz_U_7fd86bb666e3b808c82ac519e47cf5a513e839f5b7c4bd0cbaa46da56059f2a1",
+  "rootNanopub": "https://w3id.org/np/RAWWBD49NKryVEpUVZjnFYCYftSICS8g2V4G2f5bYiz_U"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAfzz10F9N-HukHqNzxzE7Ww8bO7htLrDZoaR7UHk7fMA_7fd86bb666e3b808c82ac519e47cf5a513e839f5b7c4bd0cbaa46da56059f2a1",
+  "rootNanopub": "https://w3id.org/np/RAfzz10F9N-HukHqNzxzE7Ww8bO7htLrDZoaR7UHk7fMA"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAgi4VPqRu4LjJ6KE6iSYkhmZkwX6FK_Srd_523BupeNc_7fd86bb666e3b808c82ac519e47cf5a513e839f5b7c4bd0cbaa46da56059f2a1",
+  "rootNanopub": "https://w3id.org/np/RAgi4VPqRu4LjJ6KE6iSYkhmZkwX6FK_Srd_523BupeNc"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAjA34Lpt2H-ok41I5voRDejbSqqS7Q6s6jUm3HoXM8Ck_7fd86bb666e3b808c82ac519e47cf5a513e839f5b7c4bd0cbaa46da56059f2a1",
+  "rootNanopub": "https://w3id.org/np/RAjA34Lpt2H-ok41I5voRDejbSqqS7Q6s6jUm3HoXM8Ck"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels-incubator",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAfAibUUTayX1CVxQ7Y2zIQmggaq8tYGKAumrBkGDwtLU_52334908444a2d69b5feebad946eed6bad98be3af9f8e7f2ed3d4a15eacdc0b1",
+  "rootNanopub": "https://w3id.org/np/RAfAibUUTayX1CVxQ7Y2zIQmggaq8tYGKAumrBkGDwtLU"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels/fairagro-talk-20260601",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA0ZsvPhKDN-Ak_k6UNw5Cjfo_nZ2nhY4ash3LO39IUZ4_fcd7b1e2fba48a922713cd1aef0ebb09bcc7c00784f3c95221800308a66add69",
+  "rootNanopub": "https://w3id.org/np/RA0ZsvPhKDN-Ak_k6UNw5Cjfo_nZ2nhY4ash3LO39IUZ4"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels/fairagro-talk-20260601",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAnYqZs8_TO0f9qxAhIgn16zArDrJbXfujaVIkxXsRN1w_fcd7b1e2fba48a922713cd1aef0ebb09bcc7c00784f3c95221800308a66add69",
+  "rootNanopub": "https://w3id.org/np/RAnYqZs8_TO0f9qxAhIgn16zArDrJbXfujaVIkxXsRN1w"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels/incubator",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA6pZ3A5LQ8piqzcYgBT--4f9CyPyjlkTMlEKqU_dzneI_11e7be4b07a14f3b1fdf0afb76aa3b701b294429ad2f837f51ab0aa0123b8439",
+  "rootNanopub": "https://w3id.org/np/RA6pZ3A5LQ8piqzcYgBT--4f9CyPyjlkTMlEKqU_dzneI"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels/incubator",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAs9Q6ixqz7LXPzKpEx40h4WAEkvtId3o4rjDTXUzWw44_11e7be4b07a14f3b1fdf0afb76aa3b701b294429ad2f837f51ab0aa0123b8439",
+  "rootNanopub": "https://w3id.org/np/RAs9Q6ixqz7LXPzKpEx40h4WAEkvtId3o4rjDTXUzWw44"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels/incubator/officehours",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAfMknLsA56YJS5JD5Bch2GBR8wUyaiCxttlEr1VxV4oc_66207666abaa1d42ca11a4ab9d9435081306d849c4f8a3fab9d0e3fa59742baf",
+  "rootNanopub": "https://w3id.org/np/RAfMknLsA56YJS5JD5Bch2GBR8wUyaiCxttlEr1VxV4oc"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels/incubator/officehours/20260520",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAAljkccIuUYvbWfASic_kBCXklzn0Cw7OAIj3tjJQPNY_13d79feaade6d14176423bc02d39b091e0f5c12ce4f4e1252bb908cd3d9f90e0",
+  "rootNanopub": "https://w3id.org/np/RAAljkccIuUYvbWfASic_kBCXklzn0Cw7OAIj3tjJQPNY"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels/incubator/officehours/20260520",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAxPNKAKpmQVdnlMHV-7Ti6c6t4zfaKOOS1tV8Yo7ER3A_13d79feaade6d14176423bc02d39b091e0f5c12ce4f4e1252bb908cd3d9f90e0",
+  "rootNanopub": "https://w3id.org/np/RAxPNKAKpmQVdnlMHV-7Ti6c6t4zfaKOOS1tV8Yo7ER3A"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels/incubator/officehours/20260527",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA_qtYuS1aeLDynkKAFEe8MaN0BsSGHh_NtZY3XpJevpw_1933aa2056bddedc24833f8ce4b1235b9dbab5cae1997f99d9b44c258c28be48",
+  "rootNanopub": "https://w3id.org/np/RA_qtYuS1aeLDynkKAFEe8MaN0BsSGHh_NtZY3XpJevpw"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels/incubator/officehours/20260527",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAaa5Yf3yhSgHhIdpKQXiCnXqwfSe6lv1hDCMLz1-arcE_1933aa2056bddedc24833f8ce4b1235b9dbab5cae1997f99d9b44c258c28be48",
+  "rootNanopub": "https://w3id.org/np/RAaa5Yf3yhSgHhIdpKQXiCnXqwfSe6lv1hDCMLz1-arcE"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels/incubator/officehours/20260603",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAoPoDR5xJyqbZVdfyJwbwgapNpAJjRIeZ5YffAqLxXKc_82e4eb3e153f5a8994ed7d0781da6c86e82d77f9cd39cfd520868f6bfacce1d1",
+  "rootNanopub": "https://w3id.org/np/RAoPoDR5xJyqbZVdfyJwbwgapNpAJjRIeZ5YffAqLxXKc"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels/incubator/officehours/20260610",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RApbOyMwr5Gx1R1Ny8F_1TvFZ7XXw63DDbIXEhB5M7i9E_9cdf8ebd0f758b33943f224d3d07b69281523a4722d80b8c906035fa76a11318",
+  "rootNanopub": "https://w3id.org/np/RApbOyMwr5Gx1R1Ny8F_1TvFZ7XXw63DDbIXEhB5M7i9E"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels/incubator/officehours/20260617",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA291Qbp5JTPqCGktf8u_dGutUiCm1DBqQO3qk9H5zK3E_bc3bcd95669c4a85984772603e3375956377a1a6a3ec953adcb354fce1ff84ba",
+  "rootNanopub": "https://w3id.org/np/RA291Qbp5JTPqCGktf8u_dGutUiCm1DBqQO3qk9H5zK3E"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels/incubator/officehours/20260624",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA5yz6skFKy5DvfICYOctMQ1Sm4BlDop5yI8Nz-nSU3Hg_0a3b6cd3bd8443e892305601079b45f3219f70e9a2f141e2fdee48b4f0c84a84",
+  "rootNanopub": "https://w3id.org/np/RA5yz6skFKy5DvfICYOctMQ1Sm4BlDop5yI8Nz-nSU3Hg"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels/incubator/officehours/20260701",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAq4aIii50wz_gFm_VLaksF7OoWMUjGLbQXYydXW86bbA_93f454627ad61218f8b81cfc7b06747897f3ced16114093fdff43cbe9403dace",
+  "rootNanopub": "https://w3id.org/np/RAq4aIii50wz_gFm_VLaksF7OoWMUjGLbQXYydXW86bbA"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels/incubator/officehours/20260708",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA62Z0qkHJeh90vGNCTqhHJ87gH-jJ0IJw9Pce3UcM4Xw_189d84d10fa6385564b1b5056f7f6687f1f894d8bbf5ebada5677dc6a7fde6b7",
+  "rootNanopub": "https://w3id.org/np/RA62Z0qkHJeh90vGNCTqhHJ87gH-jJ0IJw9Pce3UcM4Xw"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels/incubator/officehours/20260715",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAcsgThyhFGolWeTZo_Soi-U9WLbAHN5mk3zwbCPZBSI8_a9d369b040556f4ffe2a35486bc6e3d7c83e98c2001d821e7db1cf44fee05830",
+  "rootNanopub": "https://w3id.org/np/RAcsgThyhFGolWeTZo_Soi-U9WLbAHN5mk3zwbCPZBSI8"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels/incubator/officehours/20260729",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAw6RaeukLGIXbwtFv4g8rRii0yzdOYA4FlEGuD6roikg_adeef06e33b2cae4bb97ffed81bfbad91dfe644c3eadf02c783c3fffcac80908",
+  "rootNanopub": "https://w3id.org/np/RAw6RaeukLGIXbwtFv4g8rRii0yzdOYA4FlEGuD6roikg"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels/incubator/officehours/20260805",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RASd_L2DonQPYnERkFX4Nvm4JvdPnj6hQYZRR60-w62Rg_10723915f52752e63dca5f848d3c8aef5031e6e4b8b9bbd376584921e43e9b94",
+  "rootNanopub": "https://w3id.org/np/RASd_L2DonQPYnERkFX4Nvm4JvdPnj6hQYZRR60-w62Rg"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels/incubator/officehours/20260812",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA7kONUqnVCvyIiiKwCgYIeFKIw1PBNsZx2Bo1eaa3XjU_ca8765a8a35924a22bf390f51fe0471c1ccc7c491c523e87dc80b21c4e0a2b2d",
+  "rootNanopub": "https://w3id.org/np/RA7kONUqnVCvyIiiKwCgYIeFKIw1PBNsZx2Bo1eaa3XjU"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels/incubator/officehours/20260819",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA5P4Ne5RTzKyfO39SxWkchzmsApSSZGTocO_vVRKbYyQ_d34dda98b96346ca51655366770ab6d4f2c56aa89d44395326c4d9afec3f1237",
+  "rootNanopub": "https://w3id.org/np/RA5P4Ne5RTzKyfO39SxWkchzmsApSSZGTocO_vVRKbYyQ"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels/incubator/officehours/20260819",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA6vTSetz88oc5E7hKgj9XSWzZYWO3qY_upSzc9T9vz6E_d34dda98b96346ca51655366770ab6d4f2c56aa89d44395326c4d9afec3f1237",
+  "rootNanopub": "https://w3id.org/np/RA6vTSetz88oc5E7hKgj9XSWzZYWO3qY_upSzc9T9vz6E"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels/incubator/officehours/20260819",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA_vs2emUSl64JHWZlr2EreaskGD2tJ8F1jlZm0Vj76Bc_d34dda98b96346ca51655366770ab6d4f2c56aa89d44395326c4d9afec3f1237",
+  "rootNanopub": "https://w3id.org/np/RA_vs2emUSl64JHWZlr2EreaskGD2tJ8F1jlZm0Vj76Bc"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels/incubator/officehours/20260826",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAfUqGFniQeTCwmIKcGyUTYeb-oNEG7P7cgGuVbohvQd0_495dc09f73cb887d4b8ed5db358504a3a2d79ef07fc106b776f271e91c6dd2e9",
+  "rootNanopub": "https://w3id.org/np/RAfUqGFniQeTCwmIKcGyUTYeb-oNEG7P7cgGuVbohvQd0"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels/incubator/officehours/20260902",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAjMFBfsML9_dkFfolJEKk15IYqjkoBgFT6RgsuzOZsZs_1bdd8b96da716b429c47639cf0d4c442edce7db29fa4979ac77a2c5793a069a6",
+  "rootNanopub": "https://w3id.org/np/RAjMFBfsML9_dkFfolJEKk15IYqjkoBgFT6RgsuzOZsZs"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels/incubator/officehours/20260907",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAN1_VZak5yc1yVbjfTCOZLdOdHMv1UIwcylV0-ZrBFuk_d806cbf46068ed465ea73d038741d72fd4a0b368404eb9eaea5eb8ac9ecdcc89",
+  "rootNanopub": "https://w3id.org/np/RAN1_VZak5yc1yVbjfTCOZLdOdHMv1UIwcylV0-ZrBFuk"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels/incubator/officehours/20260909",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAJ-blktSFCbTy6lvaUNFI8zpZYjEoK3DMbBf4YJNtVDc_2258ab4f317242e6ccdb3f95f003c497dd28b502f9aeb00aacf27eea5e921bf9",
+  "rootNanopub": "https://w3id.org/np/RAJ-blktSFCbTy6lvaUNFI8zpZYjEoK3DMbBf4YJNtVDc"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels/incubator/officehours/20260916",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAr5Fl8XmDgQRtZr2Lkholr4WjBq92beXYdBJfig46WAc_5391aacb2e26f1b978617efd85a3baf572f93eb51441876f5751ffc1beafa354",
+  "rootNanopub": "https://w3id.org/np/RAr5Fl8XmDgQRtZr2Lkholr4WjBq92beXYdBJfig46WAc"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels/incubator/officehours/20260923",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA3_RFcluCoSdoONYhE8kG-1IisYnKk2iRCZofvr9urFA_58a9a3b286641176bef549f1161404a903ef897b22b306e58a41ec4d852caf06",
+  "rootNanopub": "https://w3id.org/np/RA3_RFcluCoSdoONYhE8kG-1IisYnKk2iRCZofvr9urFA"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels/incubator/officehours/20260930",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAB0RWnEFeecTOI-iZUyjlaLd8u1B4bFZuBh4FY2S2FVU_d4e83fd77b7b2a85cbb6b3a2620a9e7cdad4913de907cbd0da082bdc49d1db73",
+  "rootNanopub": "https://w3id.org/np/RAB0RWnEFeecTOI-iZUyjlaLd8u1B4bFZuBh4FY2S2FVU"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels/incubator/officehours/20261007",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAtdHWm6q4JgddZoD4npIzucAVeJfuBn1bjHwShGQV3vM_2378ded0364de7cbe6883207c90a2b11f8a95832ea4377bae889350a5c0c2204",
+  "rootNanopub": "https://w3id.org/np/RAtdHWm6q4JgddZoD4npIzucAVeJfuBn1bjHwShGQV3vM"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels/incubator/officehours/20261014",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA55AssyqsWepGBeysbKgmG-Y1l7ckk3N4Sa7yR71uobI_b232974039fb8376e2b96e73e55f71a8bac16bb29665b1cacfdc35f87c3ed497",
+  "rootNanopub": "https://w3id.org/np/RA55AssyqsWepGBeysbKgmG-Y1l7ckk3N4Sa7yR71uobI"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels/incubator/officehours/20261021",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAnV_0Ovjnoyy-wsLGRwP-DNyGg2Hqm4e5cSNfa3SPtD0_671fcced3d769af219b1670d53e7a3369cc6b1daae2c65c45356bf52a6fcf6df",
+  "rootNanopub": "https://w3id.org/np/RAnV_0Ovjnoyy-wsLGRwP-DNyGg2Hqm4e5cSNfa3SPtD0"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels/incubator/officehours/20261028",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA4KJcOLOUeTfwa1UoqIb73uB7u05Za_tWt9ClHQwrse0_0fcf86e540e8a7582ab2c960dc163e5d7926363361e67173bba603330fa014ba",
+  "rootNanopub": "https://w3id.org/np/RA4KJcOLOUeTfwa1UoqIb73uB7u05Za_tWt9ClHQwrse0"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels/incubator/officehours/20261104",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAwc_t8y_IZZ7Zd9q3LEO_RLAlzXP9xk9GQOznf5p4sd8_e15a5f667b9f0b133b9d6db076cce3574779c6df61cf61b6f32b8c7cf7bc0ad8",
+  "rootNanopub": "https://w3id.org/np/RAwc_t8y_IZZ7Zd9q3LEO_RLAlzXP9xk9GQOznf5p4sd8"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels/incubator/officehours/20261111",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAnkuFk1fRphHuhOe58FW8TD8lfeumGNAR90_WMrMdM0M_57c23bcc0909f4d8c620d62562e6c383a2bd487fc5997baf7e9618418d818ae0",
+  "rootNanopub": "https://w3id.org/np/RAnkuFk1fRphHuhOe58FW8TD8lfeumGNAR90_WMrMdM0M"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels/incubator/officehours/20261118",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA0rj45BJ0AZ5fq_dzRyBZjDjlVfV0Aa8_-dxSzj0e3WM_18f4925200827e746065dc3feb48363df0bfbc9e33ddfc69572d5b50a6cc642e",
+  "rootNanopub": "https://w3id.org/np/RA0rj45BJ0AZ5fq_dzRyBZjDjlVfV0Aa8_-dxSzj0e3WM"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels/incubator/officehours/20261125",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAXuHixtJs1V64-Q7WvXomSmYSLGZxDhhFMmMMZNrByA8_0d2af75cc0427bcb7ac959529c09352d17c58065cd70891384523d38139ab8d6",
+  "rootNanopub": "https://w3id.org/np/RAXuHixtJs1V64-Q7WvXomSmYSLGZxDhhFMmMMZNrByA8"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels/incubator/officehours/20261202",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAJbh4RCRrMYTfIpa-U6VIURaoQ8_Y4x226OCqYuZAV0A_573d571fb5f3f3108b99ab06d59a830474e20c639fe6592b5c2b1f97bc2fc709",
+  "rootNanopub": "https://w3id.org/np/RAJbh4RCRrMYTfIpa-U6VIURaoQ8_Y4x226OCqYuZAV0A"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels/incubator/project1",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA3nEFOOu7RBl1Ljv8t9Wb2XIuqxiaoATBCg3ghxZ4QDI_4754fba4bde7eda0d5a7de0237ce18e9b174240ab2bbfbacb972697a293e7452",
+  "rootNanopub": "https://w3id.org/np/RA3nEFOOu7RBl1Ljv8t9Wb2XIuqxiaoATBCg3ghxZ4QDI"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels/incubator/project1",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA8XYdcN5GzBt8b9oBRZs2FZidTHjklCFHocSX-1YKWr4_4754fba4bde7eda0d5a7de0237ce18e9b174240ab2bbfbacb972697a293e7452",
+  "rootNanopub": "https://w3id.org/np/RA8XYdcN5GzBt8b9oBRZs2FZidTHjklCFHocSX-1YKWr4"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels/incubator/project1",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RADs9NmbbqeliOFv4vkllHFSC2RwHrIIXHKzIWKjdpyzE_4754fba4bde7eda0d5a7de0237ce18e9b174240ab2bbfbacb972697a293e7452",
+  "rootNanopub": "https://w3id.org/np/RADs9NmbbqeliOFv4vkllHFSC2RwHrIIXHKzIWKjdpyzE"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels/incubator/project1",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAaxD_OKF7QiUeTgzS7YcWgZz6Tfz6Q0wU8_p59HhU8ns_4754fba4bde7eda0d5a7de0237ce18e9b174240ab2bbfbacb972697a293e7452",
+  "rootNanopub": "https://w3id.org/np/RAaxD_OKF7QiUeTgzS7YcWgZz6Tfz6Q0wU8_p59HhU8ns"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels/incubator/project2",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAY5Axpq-MW1y10YwDSrl-YdH9_VXt3m8_rxqn21BQPvg_26b5f0b5a1cf4fcf1d1434a2f81f9dd2705b5588ba1e40ee1e4ee461c1fb5369",
+  "rootNanopub": "https://w3id.org/np/RAY5Axpq-MW1y10YwDSrl-YdH9_VXt3m8_rxqn21BQPvg"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels/incubator/project2",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAv1aQNrfyr0oH1iilclg49G0lCawOpO-UHSD7mjmeJ6A_26b5f0b5a1cf4fcf1d1434a2f81f9dd2705b5588ba1e40ee1e4ee461c1fb5369",
+  "rootNanopub": "https://w3id.org/np/RAv1aQNrfyr0oH1iilclg49G0lCawOpO-UHSD7mjmeJ6A"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels/incubator/project2",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAxHP0Xkbkw3GGgLEm7JZwGJVUQfe9jxSlE2XKGCGUVp8_26b5f0b5a1cf4fcf1d1434a2f81f9dd2705b5588ba1e40ee1e4ee461c1fb5369",
+  "rootNanopub": "https://w3id.org/np/RAxHP0Xkbkw3GGgLEm7JZwGJVUQfe9jxSlE2XKGCGUVp8"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels/incubator/project2",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAxM5gwUA4d83E7DtlOW3pEvtcjYgRypNB3KhKFp3k5NE_26b5f0b5a1cf4fcf1d1434a2f81f9dd2705b5588ba1e40ee1e4ee461c1fb5369",
+  "rootNanopub": "https://w3id.org/np/RAxM5gwUA4d83E7DtlOW3pEvtcjYgRypNB3KhKFp3k5NE"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels/incubator/project3",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA1M_URn7174QQckebYCtzFC5ADzdHsotPat18T5F2Y78_4186a8a9b6041076d538cc189965493e851ab823ac5c9110000c732441231ab2",
+  "rootNanopub": "https://w3id.org/np/RA1M_URn7174QQckebYCtzFC5ADzdHsotPat18T5F2Y78"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels/incubator/project3",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAFIrwpeTosXfAulpA3tD43BPzrxmTjHMoTCVVd7VfKis_4186a8a9b6041076d538cc189965493e851ab823ac5c9110000c732441231ab2",
+  "rootNanopub": "https://w3id.org/np/RAFIrwpeTosXfAulpA3tD43BPzrxmTjHMoTCVVd7VfKis"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels/incubator/project3",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAb46AsaD7G8ZFLOdSxdeZMKmsCXCysZ_jo85E_C7WcO8_4186a8a9b6041076d538cc189965493e851ab823ac5c9110000c732441231ab2",
+  "rootNanopub": "https://w3id.org/np/RAb46AsaD7G8ZFLOdSxdeZMKmsCXCysZ_jo85E_C7WcO8"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels/incubator/project3",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAyiSOSY62RS6Z7-iSfzAPPOVI4nuTFIRT0EhXve4hZqA_4186a8a9b6041076d538cc189965493e851ab823ac5c9110000c732441231ab2",
+  "rootNanopub": "https://w3id.org/np/RAyiSOSY62RS6Z7-iSfzAPPOVI4nuTFIRT0EhXve4hZqA"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels/incubator/project4",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA8ww_wRcQDKXPMPPTxlbeEuO5rAcpZt1-ibelsx4pc54_71bfaafb7442c5eed14fa3a77dccaab20f5dda80598304392f34c6e9bc5b1947",
+  "rootNanopub": "https://w3id.org/np/RA8ww_wRcQDKXPMPPTxlbeEuO5rAcpZt1-ibelsx4pc54"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels/incubator/project4",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAjPBo1TpR0TlIQlFsR_X_OZGoOxZp_xukVFGrn24h4dA_71bfaafb7442c5eed14fa3a77dccaab20f5dda80598304392f34c6e9bc5b1947",
+  "rootNanopub": "https://w3id.org/np/RAjPBo1TpR0TlIQlFsR_X_OZGoOxZp_xukVFGrn24h4dA"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels/incubator/project4",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAt56IwhMGuw9qds4FZgN4FjEpQwGttq-7wrVkxtnaDhY_71bfaafb7442c5eed14fa3a77dccaab20f5dda80598304392f34c6e9bc5b1947",
+  "rootNanopub": "https://w3id.org/np/RAt56IwhMGuw9qds4FZgN4FjEpQwGttq-7wrVkxtnaDhY"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels/incubator/project4",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAtRPcmAQF_GPXTJyaW6d8HoXd5borjpg_RLnuKqHNqa0_71bfaafb7442c5eed14fa3a77dccaab20f5dda80598304392f34c6e9bc5b1947",
+  "rootNanopub": "https://w3id.org/np/RAtRPcmAQF_GPXTJyaW6d8HoXd5borjpg_RLnuKqHNqa0"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels/incubator/project4",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAuHVN25piF5glKPaICVQKj5CZLxQl0jLtvNL3TyWlXOk_71bfaafb7442c5eed14fa3a77dccaab20f5dda80598304392f34c6e9bc5b1947",
+  "rootNanopub": "https://w3id.org/np/RAuHVN25piF5glKPaICVQKj5CZLxQl0jLtvNL3TyWlXOk"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels/incubator/project5",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA2DdAdoSLtJtva3QiPPlhdyVuxzMBZznKdyxN3ukelZw_cb3e9261fe06543c39bf73c9b9ec22f5c3272b4e945e622ea4481cf969ad64ec",
+  "rootNanopub": "https://w3id.org/np/RA2DdAdoSLtJtva3QiPPlhdyVuxzMBZznKdyxN3ukelZw"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels/incubator/project5",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAfAPCpm2A1SmLbuokeoCjJxGEP5iEVVTHcJfQWtwC4v0_cb3e9261fe06543c39bf73c9b9ec22f5c3272b4e945e622ea4481cf969ad64ec",
+  "rootNanopub": "https://w3id.org/np/RAfAPCpm2A1SmLbuokeoCjJxGEP5iEVVTHcJfQWtwC4v0"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels/incubator/project6",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAQEm3uHgvcb7XrAGHS4Av5dss_WkjaoJTJGQdFpb_h0E_d3bf5fd45deb58e2c58c0a716225abbb1bf37d8652d30e519b61753001575d79",
+  "rootNanopub": "https://w3id.org/np/RAQEm3uHgvcb7XrAGHS4Av5dss_WkjaoJTJGQdFpb_h0E"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels/incubator/project7",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAOIzHuYm7eFq7WqJjiQlDD3JLm9Zw-al2HhOzfndwqy4_ed07acfcdfdae39b7af4bd1a69048a39fef1f4b3f71b1967b9b10166ca9f0c99",
+  "rootNanopub": "https://w3id.org/np/RAOIzHuYm7eFq7WqJjiQlDD3JLm9Zw-al2HhOzfndwqy4"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels/ko2025guestlecture",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RASWEfnRLdsDeQ3cCelxNUK_ngZyJebr5hpIJEWq-QcKA_1a4c51e9f062d33d59097e549df9c6a9f8b98f0357d31885223d83a63699de97",
+  "rootNanopub": "https://w3id.org/np/RASWEfnRLdsDeQ3cCelxNUK_ngZyJebr5hpIJEWq-QcKA"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels/ko2025lecture9",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RANhBSW3SVbQmTHH5Eg-KclXGWKx2P7hxJinfzPOEJtLU_e6dc163bc4b1003901fd24b68ec11916da715af3e032380b34c71887b9438c51",
+  "rootNanopub": "https://w3id.org/np/RANhBSW3SVbQmTHH5Eg-KclXGWKx2P7hxJinfzPOEJtLU"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels/nanoarguments",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAUq4wUTUxN-4XWAo5-m_F0OESnyGl740806dXgoB0pHQ_e8362c9502b423f17e184737e4c015dfdc07a6bbd0575a3db950777880ef7be8",
+  "rootNanopub": "https://w3id.org/np/RAUq4wUTUxN-4XWAo5-m_F0OESnyGl740806dXgoB0pHQ"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels/nanoarguments",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAs2LsC60TPCz-hrWXbmoS0F9nt_dgWF7hyPOZWyHer60_e8362c9502b423f17e184737e4c015dfdc07a6bbd0575a3db950777880ef7be8",
+  "rootNanopub": "https://w3id.org/np/RAs2LsC60TPCz-hrWXbmoS0F9nt_dgWF7hyPOZWyHer60"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels/nanoarguments/pilot",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAuUeLGAbfOk1ZXG4FEt0EzGlYBw-tmfE4MKYdesR0Wb0_f72a2bb1bb367a1869db221f1e7df66f12ef57303d592918ad552079e3932207",
+  "rootNanopub": "https://w3id.org/np/RAuUeLGAbfOk1ZXG4FEt0EzGlYBw-tmfE4MKYdesR0Wb0"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels/nanodash",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAjQAT9PGfqv-YlzUMYAK79xx_LH48BZuOYLJYGdJlLbI_7918859685a77dffb48a5a44ed2e923de10ae412b326830de6701738ff8a2d5d",
+  "rootNanopub": "https://w3id.org/np/RAjQAT9PGfqv-YlzUMYAK79xx_LH48BZuOYLJYGdJlLbI"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels/news",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAj4_GdUKvhShKmYBKDoivP93oWuvUFR7TLHQTvvCgaCQ_628c160b65bdfe77dbbaf7d5213b94040ac81378f3046ab86548f7eddc4fc07c",
+  "rootNanopub": "https://w3id.org/np/RAj4_GdUKvhShKmYBKDoivP93oWuvUFR7TLHQTvvCgaCQ"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/knowledgepixels/sdsc-demo-20260528",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAoVM91LtmP42OKUYTEVamcZghSS-7poDTuWYFhqw1fSM_f966c691de0c2ea0ea5b1136708af2777958a1bbe8503c878dcdf7fd30ff6237",
+  "rootNanopub": "https://w3id.org/np/RAoVM91LtmP42OKUYTEVamcZghSS-7poDTuWYFhqw1fSM"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/mac",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAvDDiPLlO8TDZyr18QtIZMx3dc6n1_UK4C9l5KbDX2-w_d9652ddda23ed8260fe9583f8d6cde5942e8b1695de4d686dc42466dc39f5feb",
+  "rootNanopub": "https://w3id.org/np/RAvDDiPLlO8TDZyr18QtIZMx3dc6n1_UK4C9l5KbDX2-w"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/marine-biodiversity",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAjJ5v8KE5X6i_uDq3fwzaP-4N5qeZ1UoJKdDEqsad08E_65ae67531b3009f310493a2ebdd9fe14ad7440732ccf7fab633d5af2256819e1",
+  "rootNanopub": "https://w3id.org/np/RAjJ5v8KE5X6i_uDq3fwzaP-4N5qeZ1UoJKdDEqsad08E"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/metabolomics",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RATnt9dfjx7E9rHmhnS-_nYHWiBNnqO9lej-keR5EndyU_a61a5175fc69e8c3d3459f9542207059f00476e85ed7189eac5e03715c130fda",
+  "rootNanopub": "https://w3id.org/np/RATnt9dfjx7E9rHmhnS-_nYHWiBNnqO9lej-keR5EndyU"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/mira",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAvVVGtR3EJUAbQsYHTl1HnC9xUxi6yHr9f1f7yknztw4_6708dc3eef250c9ba22b4bec5e184b89e1660224243b3902bef04bcc09beb297",
+  "rootNanopub": "https://w3id.org/np/RAvVVGtR3EJUAbQsYHTl1HnC9xUxi6yHr9f1f7yknztw4"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/mvikg",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAJ6wgy83xgfSmMPRgaZCV0pH-CCiX2E1hzWgS7cNCEh4_a9fcd2279e75d9656be403567fb3d127d0cdd166348bf9fa7e10ffe8313e2395",
+  "rootNanopub": "https://w3id.org/np/RAJ6wgy83xgfSmMPRgaZCV0pH-CCiX2E1hzWgS7cNCEh4"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/nanopub",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAG7zH3qlurzFVZejbrDzzvsggUOss3FJyXaxeoieNgjM_22dd73d523bf304817f976ab87d885ea50438c684e3348f2ce8500f0e8acb796",
+  "rootNanopub": "https://w3id.org/np/RAG7zH3qlurzFVZejbrDzzvsggUOss3FJyXaxeoieNgjM"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/nanopub",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAYWRRRTstM-zKQRX81wO4EBcMChpcsQ04y7ICNKRhYf0_22dd73d523bf304817f976ab87d885ea50438c684e3348f2ce8500f0e8acb796",
+  "rootNanopub": "https://w3id.org/np/RAYWRRRTstM-zKQRX81wO4EBcMChpcsQ04y7ICNKRhYf0"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/nanopub",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAk73a4E9pD8NjHnqQBG4tTg_cu_97-njmaHzEOqHOS60_22dd73d523bf304817f976ab87d885ea50438c684e3348f2ce8500f0e8acb796",
+  "rootNanopub": "https://w3id.org/np/RAk73a4E9pD8NjHnqQBG4tTg_cu_97-njmaHzEOqHOS60"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/nanopub-community",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RATIYrw4qc5IoejsW452Nb1Y0xBAGQmEdJlGycXsn3eto_6cec6fb0f3f10482d4f04a7244c2cd98407afd1756da274575ec6e4683f81d43",
+  "rootNanopub": "https://w3id.org/np/RATIYrw4qc5IoejsW452Nb1Y0xBAGQmEdJlGycXsn3eto"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/nanopub-ecosystem-paper",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAgRSzmWRVRrszc-VV83ozwkl_qFsEROqPW5TRnAs8JQo_43e3bfd0441f2dcaeb1e166fa0d9714b6491c733e6da27b4a4f52e5934d92907",
+  "rootNanopub": "https://w3id.org/np/RAgRSzmWRVRrszc-VV83ozwkl_qFsEROqPW5TRnAs8JQo"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/nanopub/nanosessions",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAFo_asCmdqxuetX2fyQsUGEuBRBTltmDTqHl-Cv0oyoo_623d4bc479cb9d739f9a26fc6e963bf46460993d15e085888530ec416c9633ca",
+  "rootNanopub": "https://w3id.org/np/RAFo_asCmdqxuetX2fyQsUGEuBRBTltmDTqHl-Cv0oyoo"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/nanopub/nanosessions",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAofVrGTeanGaVB7WawassrEb1G-nxwE0ZSApmIQ8jFDc_623d4bc479cb9d739f9a26fc6e963bf46460993d15e085888530ec416c9633ca",
+  "rootNanopub": "https://w3id.org/np/RAofVrGTeanGaVB7WawassrEb1G-nxwE0ZSApmIQ8jFDc"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/nanopub/nanosessions/session24",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAq9qTLVYU65hGNDlnRFWq2xqdLc7d2cy1FIacDoa5YrI_2667183d65395ac478e228a3c44e7b2536d4f61b01cd540d5c6ddefbbd65f4e8",
+  "rootNanopub": "https://w3id.org/np/RAq9qTLVYU65hGNDlnRFWq2xqdLc7d2cy1FIacDoa5YrI"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/nanopub/nanosessions/session25",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAFZ0QYpVnQz-ERAVa-os3r-EEvM_WhjcB29i2LW-JqoQ_abd22ddbf6098e776e7af15b3e7cb308357a2d805d5afef24abe0aed220fe92f",
+  "rootNanopub": "https://w3id.org/np/RAFZ0QYpVnQz-ERAVa-os3r-EEvM_WhjcB29i2LW-JqoQ"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/nanopub/nanosessions/session26",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAy8MYWQQ-AoLTV5zDbmhNUFFHQuTDZhi3vZHWyqbv_pg_24858ef4590c1ebc37579e3ed60206627356d5aa5f4df5f2a7ee2a8923ec0c5b",
+  "rootNanopub": "https://w3id.org/np/RAy8MYWQQ-AoLTV5zDbmhNUFFHQuTDZhi3vZHWyqbv_pg"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/nanopub/nanosessions/session27",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAwEXr0MIVNuyuXrZ3bUehaGS6FtEeGP4EmMuOziKn2RQ_1b02e1c638b3f85db6e7b83c135b3d9829894f8e4db143dd53e8e59676f3b35c",
+  "rootNanopub": "https://w3id.org/np/RAwEXr0MIVNuyuXrZ3bUehaGS6FtEeGP4EmMuOziKn2RQ"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/nanopub/nanosessions/session28",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAanevTRQBY3NOdyuoZ9lAzmiRRnBf7LKmMZ7G20fudBc_2d98d67ac0f61e01bc84bba48108d50b4b26b992a7f3f0d66204a51e50ec44e0",
+  "rootNanopub": "https://w3id.org/np/RAanevTRQBY3NOdyuoZ9lAzmiRRnBf7LKmMZ7G20fudBc"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/nanopub/nanosessions/session29",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA5L3XSuKpy_mRuzm8JwxN0vIDDUkmcig_XU1NsDBkFJk_aa1c562733023dccb0c3de1e414c4690eb08aecb0e60f290eedc60f10ef82491",
+  "rootNanopub": "https://w3id.org/np/RA5L3XSuKpy_mRuzm8JwxN0vIDDUkmcig_XU1NsDBkFJk"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/nanopub/nanosessions/session29",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAEvDh5ZJe1db6aHDC2diZiwwzQLbSmpBmGXYEOHHCS18_aa1c562733023dccb0c3de1e414c4690eb08aecb0e60f290eedc60f10ef82491",
+  "rootNanopub": "https://w3id.org/np/RAEvDh5ZJe1db6aHDC2diZiwwzQLbSmpBmGXYEOHHCS18"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/nanopub/nanosessions/session29",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAgITiAZA5yLltVB07D47Oo-kKVHOemwAkXnCq_ZYJtME_aa1c562733023dccb0c3de1e414c4690eb08aecb0e60f290eedc60f10ef82491",
+  "rootNanopub": "https://w3id.org/np/RAgITiAZA5yLltVB07D47Oo-kKVHOemwAkXnCq_ZYJtME"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/nanopub/nanosessions/session29",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAh3_lUKDWIfbtay09Od5nvoX6rrG9ftxOal26v6qssu8_aa1c562733023dccb0c3de1e414c4690eb08aecb0e60f290eedc60f10ef82491",
+  "rootNanopub": "https://w3id.org/np/RAh3_lUKDWIfbtay09Od5nvoX6rrG9ftxOal26v6qssu8"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/nanopub/nanosessions/session29",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAiODd0jLYxpvX3EHNpJfJr3mtcHgAo-QmYWoNYRqHvE0_aa1c562733023dccb0c3de1e414c4690eb08aecb0e60f290eedc60f10ef82491",
+  "rootNanopub": "https://w3id.org/np/RAiODd0jLYxpvX3EHNpJfJr3mtcHgAo-QmYWoNYRqHvE0"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/nanopub/nanosessions/session30",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA7-eZt9WtAyNkMEy5oXMiA_viwJ4zaZTsQ6EhpickQWs_add03081c768708f792a700f7ada6ae73459dfe714868202f306d155deb126df",
+  "rootNanopub": "https://w3id.org/np/RA7-eZt9WtAyNkMEy5oXMiA_viwJ4zaZTsQ6EhpickQWs"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/nanopub/nanosessions/session30",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAyR70F27VTtlBdsxLaDsuoMFG6nJ_QljDKbz8muqn7O0_add03081c768708f792a700f7ada6ae73459dfe714868202f306d155deb126df",
+  "rootNanopub": "https://w3id.org/np/RAyR70F27VTtlBdsxLaDsuoMFG6nJ_QljDKbz8muqn7O0"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/nanopub/nanosessions/session31",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA6gHaccmdr_1NQmHoVBSmg3beqL_8UtXT_Gt2ymYZk70_45277ea8580241b63fccf5a0f265d7ead5e8df8be949b3052d48f72abf24a0c4",
+  "rootNanopub": "https://w3id.org/np/RA6gHaccmdr_1NQmHoVBSmg3beqL_8UtXT_Gt2ymYZk70"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/nanopub/nanosessions/session31",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAXLwwKFCEgOk_Otos4BgEkCyQ6u2OSUktU_OQRY0uJWo_45277ea8580241b63fccf5a0f265d7ead5e8df8be949b3052d48f72abf24a0c4",
+  "rootNanopub": "https://w3id.org/np/RAXLwwKFCEgOk_Otos4BgEkCyQ6u2OSUktU_OQRY0uJWo"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/nanopub/nanosessions/session31",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAtHG1LD98lmpPps6i2huX3lOG7CIwLfsGahglMyHNDB0_45277ea8580241b63fccf5a0f265d7ead5e8df8be949b3052d48f72abf24a0c4",
+  "rootNanopub": "https://w3id.org/np/RAtHG1LD98lmpPps6i2huX3lOG7CIwLfsGahglMyHNDB0"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/nanopub/nanosessions/session31",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAypbrEGz0lVRglq35_Gj6pmXLg3M2G_A5rUszVPg2RJk_45277ea8580241b63fccf5a0f265d7ead5e8df8be949b3052d48f72abf24a0c4",
+  "rootNanopub": "https://w3id.org/np/RAypbrEGz0lVRglq35_Gj6pmXLg3M2G_A5rUszVPg2RJk"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/nanopub/nanosessions/session31/kgc-segment",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAxi2vaWZ6H4nhCtJAlyrMVthhOeJ5Fm7e_TCVvHIfd1M_006aa61e87e4fa60e411b46f929689fbb0a468ce764570b7fdc67f09a4d38ee0",
+  "rootNanopub": "https://w3id.org/np/RAxi2vaWZ6H4nhCtJAlyrMVthhOeJ5Fm7e_TCVvHIfd1M"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/nanopub/nanosessions/session31/kgc-segment",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAzdlMkuGiK3dH6yGhfvm48lMMLr8jAR7GdTzqFM5nyCk_006aa61e87e4fa60e411b46f929689fbb0a468ce764570b7fdc67f09a4d38ee0",
+  "rootNanopub": "https://w3id.org/np/RAzdlMkuGiK3dH6yGhfvm48lMMLr8jAR7GdTzqFM5nyCk"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/nanopub/nanosessions/session32",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RANqve2Ic9acDLg4tcylkmsprGxKRuHdCF8uv4Gk2aCiY_f264789434b75b8ee24d0806640a1dd4811035dcea6f2abcc09455c1a57d2f4e",
+  "rootNanopub": "https://w3id.org/np/RANqve2Ic9acDLg4tcylkmsprGxKRuHdCF8uv4Gk2aCiY"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/nanopub/nanosessions/session33",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAK2PdfmIVsckEF1VdOU9Jdc2YfV5jH4H0XfTpsNCSQ1w_db1c0acc59e7975856c81ffcc3cefaa43def0754c77516bf818ac9068960c40d",
+  "rootNanopub": "https://w3id.org/np/RAK2PdfmIVsckEF1VdOU9Jdc2YfV5jH4H0XfTpsNCSQ1w"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/nanopub/nanosessions/session34",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA89OoeP-aPymEbpl2RKI8B8tnBFo8egR80IOmTvbHI2k_a10650595126d0c94618d3f70a062c72997231702555501a7ec7028363e2aba8",
+  "rootNanopub": "https://w3id.org/np/RA89OoeP-aPymEbpl2RKI8B8tnBFo8egR80IOmTvbHI2k"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/nanopub/nanosessions/session35",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAqexgVahgI7yH-yvBikLRrZG4gBqRaS63KzI9JE2NurM_d81147e5231050a1f1b805dee73c6989df198455edcdfd746f10c30c8c2de4e5",
+  "rootNanopub": "https://w3id.org/np/RAqexgVahgI7yH-yvBikLRrZG4gBqRaS63KzI9JE2NurM"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/nanopub/nanosessions/session36",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA-OFEiCTlL9B0lcQ4lAsvualb0Ppx0vtoXjbJawTYH74_d8e6947d14e13e43e1792906a0b4c86fe176f85422776c4875e58738991771d9",
+  "rootNanopub": "https://w3id.org/np/RA-OFEiCTlL9B0lcQ4lAsvualb0Ppx0vtoXjbJawTYH74"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/nanopub/tutorial-eswc2025",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAB6EHZiQCbD61uV99FTUb6l6G9IYf8tHr3DiVoj3cu8A_945394bf8642e061a204e5a5c3f10a42d7089382244a63cfb6ac1dc04782d6ee",
+  "rootNanopub": "https://w3id.org/np/RAB6EHZiQCbD61uV99FTUb6l6G9IYf8tHr3DiVoj3cu8A"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/nanopub/tutorial-eswc2025",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAfmuwySp2LdOMVjuBJGzCkhTpGD3jMzRWhODNu0T-DGk_945394bf8642e061a204e5a5c3f10a42d7089382244a63cfb6ac1dc04782d6ee",
+  "rootNanopub": "https://w3id.org/np/RAfmuwySp2LdOMVjuBJGzCkhTpGD3jMzRWhODNu0T-DGk"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/nanoreatch",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAUbky_SFQbedf5LvArtKWmKalD6CP0nSvhvgTLFpTlJA_ab971fd5d82e45330e0aeb6d5aa9ad3ae4914d5872707d90f43b2597f05f08e7",
+  "rootNanopub": "https://w3id.org/np/RAUbky_SFQbedf5LvArtKWmKalD6CP0nSvhvgTLFpTlJA"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/nanosessions",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA_xRaU261ThWXUadRp673vh4nFbqmElVHSaRvbVPrP0Q_99fe0a2bd7eb3d6fe01c2a7657f074588b2adba5d4140f2acd8671f56130769a",
+  "rootNanopub": "https://w3id.org/np/RA_xRaU261ThWXUadRp673vh4nFbqmElVHSaRvbVPrP0Q"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/nanosuggestions",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA6OlVUTiBRu0T84U0b6RJ5h6nSW-P5-o4jS5hOLJgkOE_03e05031ab2fd1abe81fe7a1df461c22f9fee76b899967b5221516c9862fa6ba",
+  "rootNanopub": "https://w3id.org/np/RA6OlVUTiBRu0T84U0b6RJ5h6nSW-P5-o4jS5hOLJgkOE"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/nanosuggestions",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RACgZpJ1EZavP1xEkFdKo1RJxieAPbygY3nu58dVFxm0g_03e05031ab2fd1abe81fe7a1df461c22f9fee76b899967b5221516c9862fa6ba",
+  "rootNanopub": "https://w3id.org/np/RACgZpJ1EZavP1xEkFdKo1RJxieAPbygY3nu58dVFxm0g"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/natural-products",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAGHAVntc3igQjzHQfUeweSAc7MMW19_usjopprtMQDcg_26978430591232845f8945f44be5232d80c2e8bb1fe28f438b3543239e08f47e",
+  "rootNanopub": "https://w3id.org/np/RAGHAVntc3igQjzHQfUeweSAc7MMW19_usjopprtMQDcg"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/novatest",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAQ71XWwm4LlCnS_-mwHtnT-pa-wnBfsvMxqd_u8MKQcA_da2a38527d93d4858532ad2064dfe55d3a1020fd7fdd55fe357f51326b5f3d82",
+  "rootNanopub": "https://w3id.org/np/RAQ71XWwm4LlCnS_-mwHtnT-pa-wnBfsvMxqd_u8MKQcA"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/openaire",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA45ExYUNpa7L6p_WqdKrWXc1YqtDhRrsFYzjRm7gRLB4_3954cce7234d50ac29834b52c6bf52b5deeed40e9e64d393b526d295d228d172",
+  "rootNanopub": "https://w3id.org/np/RA45ExYUNpa7L6p_WqdKrWXc1YqtDhRrsFYzjRm7gRLB4"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/openalex-paris2026",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RApBSC9mrVVNJkk0qwOgxHEfcRvKIgskqkyfs6hwTdCV0_3ac04bd43ce25b3169e3fb57a1b87e1bee0dd107951b90d38ccb127f50ec70e2",
+  "rootNanopub": "https://w3id.org/np/RApBSC9mrVVNJkk0qwOgxHEfcRvKIgskqkyfs6hwTdCV0"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/parc",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAoDXmpOvjI24unlnXqdCXHTJhpKrk-SEjNs-xoEyRGDo_257b3d9f92b7d17d91e231642d661412626cbaf69b1f9a230471e6d1caa51302",
+  "rootNanopub": "https://w3id.org/np/RAoDXmpOvjI24unlnXqdCXHTJhpKrk-SEjNs-xoEyRGDo"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/parc",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAqkR5jEqWzAnTRl9DvbeVdMcCnf3BuLb17NhgXhCJAFM_257b3d9f92b7d17d91e231642d661412626cbaf69b1f9a230471e6d1caa51302",
+  "rootNanopub": "https://w3id.org/np/RAqkR5jEqWzAnTRl9DvbeVdMcCnf3BuLb17NhgXhCJAFM"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/parc/env",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAL29Kg9hR6X2ukeBMW71-krz2UJcf-C9V3RoDgavU2wI_1ef6eb26d6734846e548d803e1482aa0d0611500b80f7485280c8eaa69260dc2",
+  "rootNanopub": "https://w3id.org/np/RAL29Kg9hR6X2ukeBMW71-krz2UJcf-C9V3RoDgavU2wI"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/parc/hbm",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAdevLRwnmDAwJ2TMbGsLFuIEVilkcaL96IGz8w5fbexg_588b9b1793dd0d3bd8988c10735ebd232a16f310a79af31de014345e602ab38e",
+  "rootNanopub": "https://w3id.org/np/RAdevLRwnmDAwJ2TMbGsLFuIEVilkcaL96IGz8w5fbexg"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/parc/toxicology",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAfZmuOZRJjLQXPH5ZfSXkdJDhw28l8Ek3n4jtx6ipUBU_e2b131921514ed477ccd0db702d35d5125edbb013d5bed7fdc8453e0935a3146",
+  "rootNanopub": "https://w3id.org/np/RAfZmuOZRJjLQXPH5ZfSXkdJDhw28l8Ek3n4jtx6ipUBU"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/peh-vocs",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAzvG4JvY2DMtE-kGkAfU7C749A2AyGd8FAEU1kpyDqTw_3bdfb481c03b8ef55e7b4f35e053fb618e3d218383876bf03ebd9eddf01572c4",
+  "rootNanopub": "https://w3id.org/np/RAzvG4JvY2DMtE-kGkAfU7C749A2AyGd8FAEU1kpyDqTw"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/peh-vocs/indicators",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAFjmiGGJk9iTAIEUZrmD47DRMpST37hcO7bIMOgyDcUY_89b35053687d59a91d8f469eb9b446264506e2de56070767c8313dcf8224ba71",
+  "rootNanopub": "https://w3id.org/np/RAFjmiGGJk9iTAIEUZrmD47DRMpST37hcO7bIMOgyDcUY"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/pensoft",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAE-tIQZyym3IJWuvti7zbJJYcjSgCOYVwMWJN7dMi8IQ_136378869bc55287b54dfad23936fab6c5250ff15b89a120ded0abbdb6935554",
+  "rootNanopub": "https://w3id.org/np/RAE-tIQZyym3IJWuvti7zbJJYcjSgCOYVwMWJN7dMi8IQ"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/pensoft/bdj",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAm2LSW3ncVHgOTvz6vU504qVmOFnfOtiMqwVxUb0IYqk_6b8acfe21c98acb1bdfe7452b82841a077bdc0b3c90bf137c07cca19bcb226f4",
+  "rootNanopub": "https://w3id.org/np/RAm2LSW3ncVHgOTvz6vU504qVmOFnfOtiMqwVxUb0IYqk"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/pensoft/rio",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAkAlbZIQgwYBY0DRZgzlABERH8IyP3ZZ1JdxxmnDppjg_4c25de89a6712d3c883b34b7414e709ad06cfb8169130b05dff5903d6c0d3dc5",
+  "rootNanopub": "https://w3id.org/np/RAkAlbZIQgwYBY0DRZgzlABERH8IyP3ZZ1JdxxmnDppjg"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/pensoft/test/aifaircompendia/bicikl",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAuK-iFmSVIznkRLxQNK0Ubsw-KhzyrsigrQXIYJKIt2I_53a959d090093f078792e6115a31c4b4afb2a82706f8dda1af7ecfb9ab38e3d6",
+  "rootNanopub": "https://w3id.org/np/RAuK-iFmSVIznkRLxQNK0Ubsw-KhzyrsigrQXIYJKIt2I"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/pensoft/test/aifaircompendia/zookeys.1289.190703",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAn8a-F5OKbcsqfOhMa0ReURtKGiGM2ObYJ50jUBymltM_1107baae9702d3aa842418d5986f9051afbaa59d9c162e2e5b9a3ffb44e5fd5d",
+  "rootNanopub": "https://w3id.org/np/RAn8a-F5OKbcsqfOhMa0ReURtKGiGM2ObYJ50jUBymltM"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/pensoft/test/aifaircompendia/zookeys.150.2213",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA1Qf4eH7vOQeb4oLFKaI2B2yExZVKUhbM3oVHvRrQQig_bbe164b1b68508e10a592b44f81a34c9f15b59822aee4f79aa7623a3a7648e00",
+  "rootNanopub": "https://w3id.org/np/RA1Qf4eH7vOQeb4oLFKaI2B2yExZVKUhbM3oVHvRrQQig"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/plantmetwiki",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA0rSfMiI9KHnP-lZ-8eoGEoreCkaXVptl_Rjfz2HeN7Q_30119dff6d0a2e4f3ab31dd579178ce7cd30ba1a5eb96102776ca0b5875be719",
+  "rootNanopub": "https://w3id.org/np/RA0rSfMiI9KHnP-lZ-8eoGEoreCkaXVptl_Rjfz2HeN7Q"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/plantmetwiki",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAKmeDfpjyRyKS6bCs17G4eOGXBeCNaBD9_pl-s3kywzQ_30119dff6d0a2e4f3ab31dd579178ce7cd30ba1a5eb96102776ca0b5875be719",
+  "rootNanopub": "https://w3id.org/np/RAKmeDfpjyRyKS6bCs17G4eOGXBeCNaBD9_pl-s3kywzQ"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/plantmetwiki",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAlaTBmweUeyQxOuHocp_dYOW-ORItJaNiGLMQIAulk1k_30119dff6d0a2e4f3ab31dd579178ce7cd30ba1a5eb96102776ca0b5875be719",
+  "rootNanopub": "https://w3id.org/np/RAlaTBmweUeyQxOuHocp_dYOW-ORItJaNiGLMQIAulk1k"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/plantmetwiki",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAu1vhL-ip-aqLn_fUX_OF5NTpOSZDJ6-pxpC6x1-7-cA_30119dff6d0a2e4f3ab31dd579178ce7cd30ba1a5eb96102776ca0b5875be719",
+  "rootNanopub": "https://w3id.org/np/RAu1vhL-ip-aqLn_fUX_OF5NTpOSZDJ6-pxpC6x1-7-cA"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/preset-test",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAlgSP9AyBvsDGnZbrP8itCDeHtmcwTRDHgML_KWF_r1U_03fc596342f4ce3bcfd0909bdd3d3a1d880d45c82c5900052887798131c62f5e",
+  "rootNanopub": "https://w3id.org/np/RAlgSP9AyBvsDGnZbrP8itCDeHtmcwTRDHgML_KWF_r1U"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/preset-test/project",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA3_xHKHHqylZEN38e7rC-QNOnQdBiVZObHk6CeZefyPc_41186099c9bf9041b7868c622af444015987d776b29e5085fc7c5f5f720c0e5e",
+  "rootNanopub": "https://w3id.org/np/RA3_xHKHHqylZEN38e7rC-QNOnQdBiVZObHk6CeZefyPc"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/preset-test/sub",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAmiA5z7CYMlvQ4Z9QAbwoB3mgeCrzQ-kLf9jtN38EXZI_982d5195e43889712135b5c853e0c602a19fd56d341cb7f9aaf3278adb41d39f",
+  "rootNanopub": "https://w3id.org/np/RAmiA5z7CYMlvQ4Z9QAbwoB3mgeCrzQ-kLf9jtN38EXZI"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/probknow",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAh38EheT37uXQ-JUccqfgu_yjB51Zvoba8-5WD_udGk8_c6257579f0f6e0e7122a201ec29b26b9b2297173dad0e08a4a2333e46e73b34b",
+  "rootNanopub": "https://w3id.org/np/RAh38EheT37uXQ-JUccqfgu_yjB51Zvoba8-5WD_udGk8"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/provenance-research-data-sandbox",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RApGOh0h0AsfbEVbT4fYK5H_n8etYLHUm1XgQLJ4RZzF4_752b4e1e964e65cc7454058661b8b907e5fc8a230bb7ef613aa62573aa1c4ad1",
+  "rootNanopub": "https://w3id.org/np/RApGOh0h0AsfbEVbT4fYK5H_n8etYLHUm1XgQLJ4RZzF4"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/rd-alliance",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAQKSDKOnvFWgtpUlhu4s-TkbjGaKbNb76nsUKiD7eahs_6335e8eb20da5d2e70dd837dd16f9c6fd9a9743b11c633b5f11879c81ddf0320",
+  "rootNanopub": "https://w3id.org/np/RAQKSDKOnvFWgtpUlhu4s-TkbjGaKbNb76nsUKiD7eahs"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/rd-alliance/p27",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAWFcfGNRNozKu1iYshj4gpsWnkYWi3j9Ou2KXoIoMe7I_f7da059a0dec67b707ebd0d4fbc747cd84996a6b520565f6c30fcdeb8a544f0b",
+  "rootNanopub": "https://w3id.org/np/RAWFcfGNRNozKu1iYshj4gpsWnkYWi3j9Ou2KXoIoMe7I"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/rda/vp26",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA4OvDJNRHjjEDVNwalHqhbzL66IfZIH9su4aPUCct9yQ_626a50097f340c523f2fc59bbe1290592f090452951d8afeb0a600ea6b9058f6",
+  "rootNanopub": "https://w3id.org/np/RA4OvDJNRHjjEDVNwalHqhbzL66IfZIH9su4aPUCct9yQ"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/rdflinked-data-unige",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAWlQLnOBbM5Ezty1WecKQopr4gb2AAsPzLFypCeu0oRg_3b236574484cf939c58a08f64a6a223e2891bf08bd9e432d6429fe31f47eb6c5",
+  "rootNanopub": "https://w3id.org/np/RAWlQLnOBbM5Ezty1WecKQopr4gb2AAsPzLFypCeu0oRg"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/rdflinked-data-unige/2018-11-20",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAFyOW4ItyIRUNnPs0o_pnrJr0V2Eq-xEXbGsGI-CjCDo_f014ee06843d0fd102f0ef6a323a92ff9fcab0bc11d44345f94670d136bb525b",
+  "rootNanopub": "https://w3id.org/np/RAFyOW4ItyIRUNnPs0o_pnrJr0V2Eq-xEXbGsGI-CjCDo"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/rdflinked-data-unige/2019-02-15",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAOOTgpc1FxZ3ZBWrTtOPwGXP-1tpwQl8PR0I8Ry9cga0_91c21fa3c61cff377d5ebe1515bf5e17e1b3fd7ea3a0dfed78bc7cb7f0780322",
+  "rootNanopub": "https://w3id.org/np/RAOOTgpc1FxZ3ZBWrTtOPwGXP-1tpwQl8PR0I8Ry9cga0"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/rdflinked-data-unige/2021-04-23",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RACKab5RwxYO-dFZ-_M-PXi-Hp1k7QMIrpBTDbb-rtR_M_2d485c8543011c9e36681d2b35cecc281fdffc45fe2d3b1b6d01b517aaadf43a",
+  "rootNanopub": "https://w3id.org/np/RACKab5RwxYO-dFZ-_M-PXi-Hp1k7QMIrpBTDbb-rtR_M"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/rdflinked-data-unige/2021-12-07",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA9UDy_62p9VmJLnvyB8cRkasiBIdVx-BKe7biuvr3jIk_750bf4307c196c46cb8f601b04dea16738dea0382c95fbf154003e7b163e8dea",
+  "rootNanopub": "https://w3id.org/np/RA9UDy_62p9VmJLnvyB8cRkasiBIdVx-BKe7biuvr3jIk"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/rdflinked-data-unige/2022-10-04",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAzaF7cD0q8-MsgvcGN7MYMeTX8h1mClDNzBoDNnkHBgI_bd0836ce34157fb9442f0195d992bc6f5db13f36d9e354656534289542581b48",
+  "rootNanopub": "https://w3id.org/np/RAzaF7cD0q8-MsgvcGN7MYMeTX8h1mClDNzBoDNnkHBgI"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/rdflinked-data-unige/2022-12-06",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAtmag0WUTJrwmvLLbbnS_IsO4KAIzGkKutzs-B2um_uA_b8d0aca892d6d3951b11cdc3e4fd02cca9469129b3814be12c81b1b285681a8a",
+  "rootNanopub": "https://w3id.org/np/RAtmag0WUTJrwmvLLbbnS_IsO4KAIzGkKutzs-B2um_uA"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/rdflinked-data-unige/2023-02-07",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAHDQi15RMLJ0Z4vFkwLr7GVLBv4etxveJ6tYVp50ykS0_ba9085a10f43601db1252069fccb3d20b2b375a9fe4a0b1f52fe28510ab950d3",
+  "rootNanopub": "https://w3id.org/np/RAHDQi15RMLJ0Z4vFkwLr7GVLBv4etxveJ6tYVp50ykS0"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/rdflinked-data-unige/2023-04-04",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAgYuzompuire0iT5Z-EIdu_QLwh6m-_Cw5xUQHpZs1ws_f51456028f47b0bbd7d5ccd546913db73b9aa7c9006ce89b4ebbaf1008db18ef",
+  "rootNanopub": "https://w3id.org/np/RAgYuzompuire0iT5Z-EIdu_QLwh6m-_Cw5xUQHpZs1ws"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/rdflinked-data-unige/2023-11-07",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAMdMEedAsl-wxKGKkjZuhCBD84OT3DnXYCHK3NxuIlmA_64942edb32f4a7eb08f20e1e64aaa65de7bfbf001e2d22872de554dfc26d3119",
+  "rootNanopub": "https://w3id.org/np/RAMdMEedAsl-wxKGKkjZuhCBD84OT3DnXYCHK3NxuIlmA"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/rdflinked-data-unige/2023-12-05",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAYBeXnkehz1IQScZjK24E5PTGmJegatp0ozy2yerVT5M_04e2ae06cae7974dca634e5e9e6033f06df14c32649cc9e6926b5feddc283a3d",
+  "rootNanopub": "https://w3id.org/np/RAYBeXnkehz1IQScZjK24E5PTGmJegatp0ozy2yerVT5M"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/rdflinked-data-unige/2024-02-06",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAIPxAZgcBP8DpnRs7X00A0ItxZHPgiIbaLkUOlz9iRbo_319cb7dfa8f7f0f69e1eda5b827d3c9a27357310800ed5c983301b6c612a2441",
+  "rootNanopub": "https://w3id.org/np/RAIPxAZgcBP8DpnRs7X00A0ItxZHPgiIbaLkUOlz9iRbo"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/rdflinked-data-unige/2024-09-20",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RATeLrnuBT6a9hE4i7g8vsEEFQocc1PebEjk548il7gx4_429f678535c83d66000c8ef1453d35991b8b675746aa47b3ca682dd4e29e5c16",
+  "rootNanopub": "https://w3id.org/np/RATeLrnuBT6a9hE4i7g8vsEEFQocc1PebEjk548il7gx4"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/rdflinked-data-unige/2024-11-26",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RABjg-TW_DxoDf6q_BcW9-QPZZEIgb8ZnB91w-Z71Tl8g_b68553af432a9592f1f062527da8b8e013c4b890ce36b7e03c190ae1ee45ad06",
+  "rootNanopub": "https://w3id.org/np/RABjg-TW_DxoDf6q_BcW9-QPZZEIgb8ZnB91w-Z71Tl8g"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/rdflinked-data-unige/2025-04-09",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAbhgNiwVcRJP5nX2_2AaXr8zggJCyVvyRy0qdHUMWr5s_7f2c72a9141882edc39b10b1e6e355c28227331e864c8b6999903ece94f8bb67",
+  "rootNanopub": "https://w3id.org/np/RAbhgNiwVcRJP5nX2_2AaXr8zggJCyVvyRy0qdHUMWr5s"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/rdflinked-data-unige/2026-09-29",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RACULgQoRXrj5yip-PsK7zfBPyTqG3pyR-7TA4F_ruf6U_5316138a3f8f6146edcfe437ba91d63fc4f988d66c5561d6a7e965185d9a09e3",
+  "rootNanopub": "https://w3id.org/np/RACULgQoRXrj5yip-PsK7zfBPyTqG3pyR-7TA4F_ruf6U"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/ro-crate",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAatgVbkRhbgf57QGs9K36vlrUUJ5toCMY1uSwCFCfn78_7b3de7441b9214d90c6515841399d048f808e484afd1d599af1f92daf4d33d40",
+  "rootNanopub": "https://w3id.org/np/RAatgVbkRhbgf57QGs9K36vlrUUJ5toCMY1uSwCFCfn78"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/root-def-space-test",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA1thNHvjgG6gIjl2xSR3afmkFZzmesGoFE1n3TrKWEMM_8a09cb9b0f9bc61cb37f7a189c9d457014faee93a73d6cb9fb186a8c3fa2aef4",
+  "rootNanopub": "https://w3id.org/np/RA1thNHvjgG6gIjl2xSR3afmkFZzmesGoFE1n3TrKWEMM"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/root-def-space-test2",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAPIvaHsYjUejl5T8yswQP17y_-U5hhBO-fv26iMkc7m8_dccff210b1a201bce65c03baff936acd477b1d0f89f378d8dcce75cd0a5fa15b",
+  "rootNanopub": "https://w3id.org/np/RAPIvaHsYjUejl5T8yswQP17y_-U5hhBO-fv26iMkc7m8"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/root-def-space-test3",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA3YBsT8OeglKyww1qGdOJCIGoVYn5j77vsXhIXcb0n0k_91c09cd2e1a4fcd3e7b1cc91c80746b744fe28bcb9b1048e3f73f40875caec04",
+  "rootNanopub": "https://w3id.org/np/RA3YBsT8OeglKyww1qGdOJCIGoVYn5j77vsXhIXcb0n0k"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/scao/2026",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAHzZSqUB21Gma8iWH16Uv9RNHJrGUzT7s5kagrHrMBZM_2a6d0d3ff9c6d5666485a0acb5564de7d16a570960f2b6edaed9798cc2e8eb10",
+  "rootNanopub": "https://w3id.org/np/RAHzZSqUB21Gma8iWH16Uv9RNHJrGUzT7s5kagrHrMBZM"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/scao/2027",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAbL4WqM71ayy-NdELLzLxFKmtWflnIwdiJDwESW4d5VQ_7cb069d7859daaef32cb6fdb4d408b4b6f9e6a49add7c22627a4df7a934cb0e7",
+  "rootNanopub": "https://w3id.org/np/RAbL4WqM71ayy-NdELLzLxFKmtWflnIwdiJDwESW4d5VQ"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/sciencelive",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAU7KO-YGoaJEu_As_oYuXg9KkZUZ4FqsrruEh6yspazk_aff5b760dfbe6f37b385a4d965f1ba73a15c6298ce14759037b474a7666c0e3f",
+  "rootNanopub": "https://w3id.org/np/RAU7KO-YGoaJEu_As_oYuXg9KkZUZ4FqsrruEh6yspazk"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/sciencelive/dggs4eo",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAQzUGtAHWy43UjbIOAvEhdIfX-lGDnNPSF0oN8W89xD0_9e052e2e000daf9e11739125af275f0bcac9ec5374d8033d943041324d445eff",
+  "rootNanopub": "https://w3id.org/np/RAQzUGtAHWy43UjbIOAvEhdIfX-lGDnNPSF0oN8W89xD0"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/sciencelive/dggs4eo",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAaI5a36Lw4-CYwPT9l2Y7VX3zZ8RW40meLolzD3drtqw_9e052e2e000daf9e11739125af275f0bcac9ec5374d8033d943041324d445eff",
+  "rootNanopub": "https://w3id.org/np/RAaI5a36Lw4-CYwPT9l2Y7VX3zZ8RW40meLolzD3drtqw"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/sciencelive/pangeo",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAGZ1rqLQrlDuMs_cm4M7SG4dynu9QmCLCX5XGiS5bMs0_c587df0f03628955838d8bacdb54b0f2b3e919f935487f32605e0d2cc3d3b921",
+  "rootNanopub": "https://w3id.org/np/RAGZ1rqLQrlDuMs_cm4M7SG4dynu9QmCLCX5XGiS5bMs0"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/sciencelive/quantum-biodiversity-review",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAKmZAz6XxK01LFUdQFUlYwIUn222iT5_1AqtaliblKG8_b8468e5058710bbe349a871222ce850659418e5de4725174f63110ea230c73d7",
+  "rootNanopub": "https://w3id.org/np/RAKmZAz6XxK01LFUdQFUlYwIUn222iT5_1AqtaliblKG8"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/sciencelive/testreview2",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAUoRYk6KvDv8Y98GDn2K8SkSIcA4kUr6LMpof2r-GJ2M_7b49740cdb3ea5901ef9a077c3dafd23a5f7a07d8b5a650499a78e67f8d68f1d",
+  "rootNanopub": "https://w3id.org/np/RAUoRYk6KvDv8Y98GDn2K8SkSIcA4kUr6LMpof2r-GJ2M"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/semantic-data-europe/2026",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAEjLjBdMTtYvzFm8aKlCTLmOd_0B0F00bRXiZp1orLtc_fc88f14e0343521c2af68fd582fb593ed585dba300059acf34d0c3907a751946",
+  "rootNanopub": "https://w3id.org/np/RAEjLjBdMTtYvzFm8aKlCTLmOd_0B0F00bRXiZp1orLtc"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/semantic-data-ny/2026",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAGygw3RdvZn2GOBrUozi8D4Sm2nIjCmT7xlkuhfsDewM_ea8a1d57ab696aad1fead8d6041a3706945c8c5399277e819d5eddf3553da01a",
+  "rootNanopub": "https://w3id.org/np/RAGygw3RdvZn2GOBrUozi8D4Sm2nIjCmT7xlkuhfsDewM"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/semantic-layer-symposium/2026",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAw6Cade6KdJSNzf1qQxHL-D8Vad_72__J3FnI82dSreo_f0bb37dc214b2c7e797025155e29361764b8a1c9622cff4698e370f5d3008146",
+  "rootNanopub": "https://w3id.org/np/RAw6Cade6KdJSNzf1qQxHL-D8Vad_72__J3FnI82dSreo"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/semantics/2026-eu",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAxWiDANEr3xqOZ-DWQ0_b-3DvJRwAUb8mIaTcLrKiZUE_d8976e5a5d947b4e34273bd082b31651179a25c9e73e139be16f44ea78913654",
+  "rootNanopub": "https://w3id.org/np/RAxWiDANEr3xqOZ-DWQ0_b-3DvJRwAUb8mIaTcLrKiZUE"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/semantics/2026-eu/enterprise-semantic-layer",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAjQfiTRh9B11GxR3tTxPjfHWF2hnjAbcvFkWjZ9bVOVw_c17c0b6ad71ed193ad2f106c061d6076cf93df1bebdc749c0f41e0a27ab7e326",
+  "rootNanopub": "https://w3id.org/np/RAjQfiTRh9B11GxR3tTxPjfHWF2hnjAbcvFkWjZ9bVOVw"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/semantics/2026-eu/kg-stack",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAUOWhc7I7B4lX1zwXxTcOTTYNv9P0RZ6a6yr-vhzc2kg_949e1117be204afc68052a22c124caa5a4291dca87293e684cf03accbea4bac8",
+  "rootNanopub": "https://w3id.org/np/RAUOWhc7I7B4lX1zwXxTcOTTYNv9P0RZ6a6yr-vhzc2kg"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/semantics/2026-eu/law-and-ai",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RApxPDMNxqVYvygXQBV5SrkNx71XnbesYH3x_SA1XlfXY_c69fbe9206e171b6b2382eaf30cfd829283b6ddbc31c4953bacd5937ee5a76f2",
+  "rootNanopub": "https://w3id.org/np/RApxPDMNxqVYvygXQBV5SrkNx71XnbesYH3x_SA1XlfXY"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/semantics/2026-eu/llm-ontology-engineering",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAGPMU8FTYYebl_yswBQhN6ZXntlJTohNgd5kU1L-if9c_8aa487b2f4d252fea8053b19e1be30f8c2be2b9094bd1905ee2e35d76b46ac94",
+  "rootNanopub": "https://w3id.org/np/RAGPMU8FTYYebl_yswBQhN6ZXntlJTohNgd5kU1L-if9c"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/semantics/2026-eu/nanopub-tutorial",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA2yWyNPCYqtW_rMvWkHEEuWqhzxZ1CXhSQoUm4SCUvFE_a02401c2fbde844ecdd00bcc2c07a3dd0f23d9a913794c793b2222c58c4f603d",
+  "rootNanopub": "https://w3id.org/np/RA2yWyNPCYqtW_rMvWkHEEuWqhzxZ1CXhSQoUm4SCUvFE"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/semantics/2026-eu/nxdg",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA2DlFLcgeKFeiIBYNGq6f9R_FAXIAD_Urbs7rGWdUjP0_204aaebb5a8c724ecf413a2666e5d37924f6ca019d0810b55d7de27e0ffa33ce",
+  "rootNanopub": "https://w3id.org/np/RA2DlFLcgeKFeiIBYNGq6f9R_FAXIAD_Urbs7rGWdUjP0"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/semantics/2026-eu/sage",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAeimAcWTjsh6xJ0oyY1VLmOZBUhzOI2e2Yhs6NFsH2Hw_57db5bcad51bd1076af9c4805023a5c6fe763e283dbd3dc2e0427918f473757b",
+  "rootNanopub": "https://w3id.org/np/RAeimAcWTjsh6xJ0oyY1VLmOZBUhzOI2e2Yhs6NFsH2Hw"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/semantics/2026-eu/sem4tra",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA32I7V6ykvp7-0T7j0MzEskxg6JO5GIZCfeWsP2LefdQ_cde12d48966819c1a1a57ade92ebc13e627ca7662c3ca660e40638c8eaf29b2a",
+  "rootNanopub": "https://w3id.org/np/RA32I7V6ykvp7-0T7j0MzEskxg6JO5GIZCfeWsP2LefdQ"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/semantics/2026-eu/semdev",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAtJLu0iFH82heJWUK-vdROd1C6e3DDl570XSob6s_qOk_482734b2430c8aaac3106f3237671d21d5b8341c321af832925d6774e834fcb2",
+  "rootNanopub": "https://w3id.org/np/RAtJLu0iFH82heJWUK-vdROd1C6e3DDl570XSob6s_qOk"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/semantics/2026-eu/show-and-tell",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAySNd6y7vZPfZNoG8Ss07-_FET7SYJkEQtx5KX7VPiFs_45c3e189fc6d5b393602f3aba95b8286e6719817d54ac2d4cebeeca623a077e2",
+  "rootNanopub": "https://w3id.org/np/RAySNd6y7vZPfZNoG8Ss07-_FET7SYJkEQtx5KX7VPiFs"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/semantics/2026-eu/skgi",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAd_9Xsmxu_OMevJUxl9CkPzbhilaJ7cWHHwihnouPCTM_4a3760bce651e4881ed2dab8c29198967288936918a90af4c59a595a28ee3774",
+  "rootNanopub": "https://w3id.org/np/RAd_9Xsmxu_OMevJUxl9CkPzbhilaJ7cWHHwihnouPCTM"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/semantics/2026-eu/symgenai4sci",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA0kEG1YkS8J_aSPJFSyHz6s38V_k9MEH92M1yl-Rj2Ks_272539a50ba3ac136015537872ae61e8c6c9692fc896634a0be0347d36d569fd",
+  "rootNanopub": "https://w3id.org/np/RA0kEG1YkS8J_aSPJFSyHz6s38V_k9MEH92M1yl-Rj2Ks"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/semantics/2026-eu/ukg",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAnTCi3SN0vpGtDrSJCWnCouropaBJxf-3ayYTqQ1VpeY_4976009b82be768f0b99926426e1c274e0e26357c7cbd0e500a4e54d0e9b77fb",
+  "rootNanopub": "https://w3id.org/np/RAnTCi3SN0vpGtDrSJCWnCouropaBJxf-3ayYTqQ1VpeY"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/semic",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAUP8ri9ScfkmYM7y6ZurdVLIKtIYJdOt1wcENdqZI6Jo_3539001dc1f18b4b80fcc024915244823cb0c4fb99af5f2ef49d466e84eaec24",
+  "rootNanopub": "https://w3id.org/np/RAUP8ri9ScfkmYM7y6ZurdVLIKtIYJdOt1wcENdqZI6Jo"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/semic/2025",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA9Ya0IHpCHEUDjb8vIyiiE2f5Q8zlrXYwJzyP8ufGTUk_fb3f0e001eb662ab8c1f5ba1d865ca5070317b54d6e3452f1e25e3bd14d95a5b",
+  "rootNanopub": "https://w3id.org/np/RA9Ya0IHpCHEUDjb8vIyiiE2f5Q8zlrXYwJzyP8ufGTUk"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/semic/2025",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAXepq2CqaKfSqJqesO5Wr2xy9bP9jPxpIicun_xrVQL8_fb3f0e001eb662ab8c1f5ba1d865ca5070317b54d6e3452f1e25e3bd14d95a5b",
+  "rootNanopub": "https://w3id.org/np/RAXepq2CqaKfSqJqesO5Wr2xy9bP9jPxpIicun_xrVQL8"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/semic/2025/ldes-workshop",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAPOH0kXygFsZHSRAtoeuzgyOabQzN53TtkGfRBnKU2u0_92a9dedc99c8422106384e32d28710ec9d747a59fbdb5e348310908d0c675dc1",
+  "rootNanopub": "https://w3id.org/np/RAPOH0kXygFsZHSRAtoeuzgyOabQzN53TtkGfRBnKU2u0"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/semic/2026",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAzvbUr9rSIZOYxEcCzEPLgRm8iTaEnRi2wXiqz-a_2rM_f245cede93a8fc21922053347a0d9a075f27cf577cfbf197bcf1c4f20247eb7c",
+  "rootNanopub": "https://w3id.org/np/RAzvbUr9rSIZOYxEcCzEPLgRm8iTaEnRi2wXiqz-a_2rM"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/semsci/2017",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAHHjI810jyYXn4syPc28gmqPaCWzsH4nS0HXn2EojuEM_675b8f1ec920f17ad02e087f44a6ee79539e4a7296e558f7d93f5c485a4c8e27",
+  "rootNanopub": "https://w3id.org/np/RAHHjI810jyYXn4syPc28gmqPaCWzsH4nS0HXn2EojuEM"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/semsci/2018",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAxDcpsWTPaqzX3M1YXiD5s_yUNoDVFy5pZBxADPvn1a0_58256e1baf4f0bdada7cf3ed0d8500929a97d977929801f6c7af5a98c363f158",
+  "rootNanopub": "https://w3id.org/np/RAxDcpsWTPaqzX3M1YXiD5s_yUNoDVFy5pZBxADPvn1a0"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/session35",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAZBE-r3bj7w-zHYz_QpXWM9jbH8pSdLkqlmCtv5FASQg_674ac052b4fde5e625e4bdcdec8c5250a9776e9de2f815d5532b4cf9e025afb1",
+  "rootNanopub": "https://w3id.org/np/RAZBE-r3bj7w-zHYz_QpXWM9jbH8pSdLkqlmCtv5FASQg"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/sisa/2026",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAtFGRBY0dxDSwbuIayYZpM1HI7_wewyevOj4Apm8dWdE_d8c15d66273b209b9c75d1fd64fbd268f500a95e3424a23c675400b1567160fc",
+  "rootNanopub": "https://w3id.org/np/RAtFGRBY0dxDSwbuIayYZpM1HI7_wewyevOj4Apm8dWdE"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/smart-beehive-beekeeping-research",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAZ33NRpqBmVcWC-FuBmFVLJb8iUhqrdYuOlJ9wjRcOeQ_ddb7657650b9f16dda6d6bb16b9ecfa016d17f89e889905876cfd9c124f01184",
+  "rootNanopub": "https://w3id.org/np/RAZ33NRpqBmVcWC-FuBmFVLJb8iUhqrdYuOlJ9wjRcOeQ"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/sportshci/2026",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA9sq2QLY_ZYBllt1dhyVB84wiEhobHFkCQC7ibvJOkKs_43e1f9453eaccbeebd77c2467daf7e8e28bff6368c13e218e8962b641c7bc62e",
+  "rootNanopub": "https://w3id.org/np/RA9sq2QLY_ZYBllt1dhyVB84wiEhobHFkCQC7ibvJOkKs"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/srdsn",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RApk7IbQdYYtxH6Y57DfL-AxinBolDDkqgBughkCeyrQo_dc9a18cda6c2e6002258ef680bb62e7c3c8856c1308c252dc76db21d48ad1b65",
+  "rootNanopub": "https://w3id.org/np/RApk7IbQdYYtxH6Y57DfL-AxinBolDDkqgBughkCeyrQo"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/srdsn/conference/2026",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAKo8-uDrbSwMVYivBnnSEHhdSNSVjaX7aZ5NirtOdxEI_32747d9e96cdb3ab4be62e4bd44235e4f1d7c1fa6bc43b3c5338f4828e62af1f",
+  "rootNanopub": "https://w3id.org/np/RAKo8-uDrbSwMVYivBnnSEHhdSNSVjaX7aZ5NirtOdxEI"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/swat4hcls/2026",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAalLUnI4Om0D6TtOS8tvjGb3qJnJps_2lvud9HX4Pluc_8f3a0ad3a9cac41bfab3b957c35d330d8ec7d3bf05605f6b5f6739e000afd23a",
+  "rootNanopub": "https://w3id.org/np/RAalLUnI4Om0D6TtOS8tvjGb3qJnJps_2lvud9HX4Pluc"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/swib/2026",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAs8iN3vfYMHONchZ5G5mzcFKcbq8XcrX-Ap4-dbai5io_b443894546a5111cf1594a70ea005dff584e9dd5fa5ad2b755885f512c1684da",
+  "rootNanopub": "https://w3id.org/np/RAs8iN3vfYMHONchZ5G5mzcFKcbq8XcrX-Ap4-dbai5io"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/swib/2026/getting-started-with-nanopublications",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA38qDFtboqcmGZdklsdGgm3DERWRdD8vmJZb7wau3NZw_7a4527f008dbf3c0f37d6288785577d7d2b58434120a2e65bb8a0ad07ceeffcd",
+  "rootNanopub": "https://w3id.org/np/RA38qDFtboqcmGZdklsdGgm3DERWRdD8vmJZb7wau3NZw"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/tdcc-lsh-ffp",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAmD9ShQ2tvEFwbf38NGFRwH8puKwagQhwfM6I-BSjS0M_54e757979a18f044401a66331fbd62de8a8a99915fb4a874a854525df97b199a",
+  "rootNanopub": "https://w3id.org/np/RAmD9ShQ2tvEFwbf38NGFRwH8puKwagQhwfM6I-BSjS0M"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/tdcc-lsh-ffp/jul2training",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RACNjPGflHluI-lvM5fIDcjNrRf1XhhldM_EibNKnC9Hk_40b7b10c531fe5a9e3f5a80325d54a21c8807fa293423a17ea5403e1d58ca27f",
+  "rootNanopub": "https://w3id.org/np/RACNjPGflHluI-lvM5fIDcjNrRf1XhhldM_EibNKnC9Hk"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/tdcc-lsh-ffp/jul2training",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAl8LoRqlR_LHdw4JbiL6g3oz3GHvwkV3Tvcq2uEYj1_0_40b7b10c531fe5a9e3f5a80325d54a21c8807fa293423a17ea5403e1d58ca27f",
+  "rootNanopub": "https://w3id.org/np/RAl8LoRqlR_LHdw4JbiL6g3oz3GHvwkV3Tvcq2uEYj1_0"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/tdcc-lsh-ffp/jun9training",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RACNjPGflHluI-lvM5fIDcjNrRf1XhhldM_EibNKnC9Hk_12ee68b6c4f72dcdd154cbc57d36c7bd3e568e4c50005e57ed7d5d7975c19412",
+  "rootNanopub": "https://w3id.org/np/RACNjPGflHluI-lvM5fIDcjNrRf1XhhldM_EibNKnC9Hk"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/tdcc-lsh-ffp/oct6training",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA1DguQZXcq8qE2GMEkh3okxN6_WtslhYc77nddhiZ15g_ebac7f68bfdce260b0bf97151227d3553271275787468b31a18c0428be699265",
+  "rootNanopub": "https://w3id.org/np/RA1DguQZXcq8qE2GMEkh3okxN6_WtslhYc77nddhiZ15g"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/test-group-2",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAsgtHBKNkUDqoqPOyXizheLavt4cwUCjuBRAoz9BnmTo_73c8b8a4bddafc9af273b842275e5c76db36ee80d476e76bb589a9e3312c16d4",
+  "rootNanopub": "https://w3id.org/np/RAsgtHBKNkUDqoqPOyXizheLavt4cwUCjuBRAoz9BnmTo"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/test-initiative",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA7t0Ihfd7DsMMEn1fKG3Nd0_xvZ_Nm84VGCE_9vKOhMQ_d1d995571f78c6d5e3819128feedf0f436083efc2922e92b47315efc970d9229",
+  "rootNanopub": "https://w3id.org/np/RA7t0Ihfd7DsMMEn1fKG3Nd0_xvZ_Nm84VGCE_9vKOhMQ"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/test/group",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAP_Hum_YeX1XhrstVCK0bClF613F2cur8Gw-OQTp_kH0_ef7dd89613220820fd7286df825e4eb42f538db2e51e081379d72687e80a91c2",
+  "rootNanopub": "https://w3id.org/np/RAP_Hum_YeX1XhrstVCK0bClF613F2cur8Gw-OQTp_kH0"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/test/group",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAQTsSLzUqSfp5hsCCql3RtXU8q0BKR0hEVPKG_Y549qQ_ef7dd89613220820fd7286df825e4eb42f538db2e51e081379d72687e80a91c2",
+  "rootNanopub": "https://w3id.org/np/RAQTsSLzUqSfp5hsCCql3RtXU8q0BKR0hEVPKG_Y549qQ"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/test/group",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAkQgEbJOkv9gUGBrzrfbFBh37k4PaLK4Vx-1tf6p0y3c_ef7dd89613220820fd7286df825e4eb42f538db2e51e081379d72687e80a91c2",
+  "rootNanopub": "https://w3id.org/np/RAkQgEbJOkv9gUGBrzrfbFBh37k4PaLK4Vx-1tf6p0y3c"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/test/group/division",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RALXTimTAhgQQpkOQ9NuLUcyBpyn5LAn794BL0sOUJCCs_dbef760580de6ddcf8fae785ec7ad0aa6e818676a104eb90da8ee97f5aa59e85",
+  "rootNanopub": "https://w3id.org/np/RALXTimTAhgQQpkOQ9NuLUcyBpyn5LAn794BL0sOUJCCs"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/test/group/division2",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAKLCIolh1oZ_aql64b51byb2Scw_00O6RH7qo7lXWFsQ_947eb3bb4140b53c58c247e0981e90260c01320d020f2e5b06fd98bf72815e33",
+  "rootNanopub": "https://w3id.org/np/RAKLCIolh1oZ_aql64b51byb2Scw_00O6RH7qo7lXWFsQ"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/test/group/division3",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAGb9H9Z7MTx4fy9MxCSC3Ivm2A_hItupAMHWZ1DScH2E_cfe498e167bd114aba1107ce8b3fd68c7484f82bb308391d6f341b4d86cffa6c",
+  "rootNanopub": "https://w3id.org/np/RAGb9H9Z7MTx4fy9MxCSC3Ivm2A_hItupAMHWZ1DScH2E"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/test/group/test",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAWYnGFHAu9tUPRx6ledwlVHQqa6n3tJTVoFNJEWezcmg_e87df10dace329bf51533e5c1458f6d0ef957fce90f03f4ef48451326d4c7bd8",
+  "rootNanopub": "https://w3id.org/np/RAWYnGFHAu9tUPRx6ledwlVHQqa6n3tJTVoFNJEWezcmg"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/test/group2",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAJjVbVZxEbV2bVJ_3HaQw1p8wyyuu21XoD9RFFcO2J5A_b99426cf9e61e0a5744c3957623dc7b8d06997512baca045d157efcbae551782",
+  "rootNanopub": "https://w3id.org/np/RAJjVbVZxEbV2bVJ_3HaQw1p8wyyuu21XoD9RFFcO2J5A"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/test/group2/eventA",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAlsX0WvFv1oIn3gXiicIh4bx3LDxVVf2iSKklXILwVHE_2c75c769f8fc6e94549f1094d7884b4d4213bbf49d5df8afc7f037b8fecd4d69",
+  "rootNanopub": "https://w3id.org/np/RAlsX0WvFv1oIn3gXiicIh4bx3LDxVVf2iSKklXILwVHE"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/test/john-doe-test-group",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RABFfRMI1Ui8LZRpt7mmvAS7voOyBfhnKGUU_bvPu3MWU_3f72652d57fb40e7f84d988eeb3efdf323279b4465a3e44e300cbb67494cea8b",
+  "rootNanopub": "https://w3id.org/np/RABFfRMI1Ui8LZRpt7mmvAS7voOyBfhnKGUU_bvPu3MWU"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/test/john-doe-test-group",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAccnVoSo8H1ujAMHAanQa0rqtR6bJKakvlun6vr4DuFE_3f72652d57fb40e7f84d988eeb3efdf323279b4465a3e44e300cbb67494cea8b",
+  "rootNanopub": "https://w3id.org/np/RAccnVoSo8H1ujAMHAanQa0rqtR6bJKakvlun6vr4DuFE"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/test/john-doe-test-group",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAsbeXWzpf-v6JWQy7i8Ej6Oz0wg4A8Ax8svRt5YgMHZc_3f72652d57fb40e7f84d988eeb3efdf323279b4465a3e44e300cbb67494cea8b",
+  "rootNanopub": "https://w3id.org/np/RAsbeXWzpf-v6JWQy7i8Ej6Oz0wg4A8Ax8svRt5YgMHZc"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/test/news",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA681LEbJ0xX-i9zEvBjsMHeetP2TCMnHsdVYYPIkuy40_672c88e53e2c528e1a767746afde67003798de673624c825b5f05538eefb5255",
+  "rootNanopub": "https://w3id.org/np/RA681LEbJ0xX-i9zEvBjsMHeetP2TCMnHsdVYYPIkuy40"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/test/skos",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAQbpJ4FzrcstWa9UdMsz0zh84e5ogju4hSOIwo0JITtg_e1d36329a38996de24f855c3b3b07d00ef424fd4067f7d9aaeca0842c47fc834",
+  "rootNanopub": "https://w3id.org/np/RAQbpJ4FzrcstWa9UdMsz0zh84e5ogju4hSOIwo0JITtg"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/unige-open-reproducible-science-day/2026",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA0jnyktbcu0hJk2WFDKXAtaC269CQ0iwTYW7NRAc1VGU_0ea84383e67dc8793058be86f9199a8252549e71d568b501be42f572d92b96de",
+  "rootNanopub": "https://w3id.org/np/RA0jnyktbcu0hJk2WFDKXAtaC269CQ0iwTYW7NRAc1VGU"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/universiteitleiden/lacdr/mac",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA4O2MVGHB6ZjdDqKzGbltHs9zf_3VXus7tD2-mM4P7oM_6f6d42bcc5c14eb502d199f179a1b011a927e7e51c8126fbe057c64120782d13",
+  "rootNanopub": "https://w3id.org/np/RA4O2MVGHB6ZjdDqKzGbltHs9zf_3VXus7tD2-mM4P7oM"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/urbanbiodiv",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAaI6bPSpGOPGl1lP1zCTeVVHSucDKYjrJ8zFs6UyIEfw_ea9009d1d5f19563e22224f5e7c15ea6ec84727187fdec6f325dbbe6f90d11cb",
+  "rootNanopub": "https://w3id.org/np/RAaI6bPSpGOPGl1lP1zCTeVVHSucDKYjrJ8zFs6UyIEfw"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/vdhooftcompmet",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAMFvQFI4vxLfTmiuTT--qS-a6fxMQT4eq0FcX1x3Cn3E_1e635e315ded62ca7d0585d3e258ba5f96d677d7e847d4734f8e321ed1b683a1",
+  "rootNanopub": "https://w3id.org/np/RAMFvQFI4vxLfTmiuTT--qS-a6fxMQT4eq0FcX1x3Cn3E"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/vu/ucds",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RALJ5bEv_94Vj3IaP3enoR7_r7hbjv5DUlAaz5S-p6bKY_6f54b76334ea44df28701f350bcae93e0d1e3eb6a76c37d5fd6827b45f18d59e",
+  "rootNanopub": "https://w3id.org/np/RALJ5bEv_94Vj3IaP3enoR7_r7hbjv5DUlAaz5S-p6bKY"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/wearablesummerschool2025",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA4Jhdaeg710QGwp0DhvAaHvkz1LgVg6a5yNDklypBpJ0_d65b160b71fa61785c3a96b7f48eeb047b5b8ac033df4042d967dfa2277e846f",
+  "rootNanopub": "https://w3id.org/np/RA4Jhdaeg710QGwp0DhvAaHvkz1LgVg6a5yNDklypBpJ0"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/wearablesummerschool2025",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAVf1bzouwLO7DIVHXbigLiqrhQ8TbZ9qZkKXd-yeObVg_d65b160b71fa61785c3a96b7f48eeb047b5b8ac033df4042d967dfa2277e846f",
+  "rootNanopub": "https://w3id.org/np/RAVf1bzouwLO7DIVHXbigLiqrhQ8TbZ9qZkKXd-yeObVg"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/wikinewsie",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAbw1o0MkUjplDY0zWx218K_aPO9J4Zt7TjVqxnFhBrxw_cf76b7d4cc0170fc7422f40513149c76fdf6c30c6b15dc6830a11431cc0ec16f",
+  "rootNanopub": "https://w3id.org/np/RAbw1o0MkUjplDY0zWx218K_aPO9J4Zt7TjVqxnFhBrxw"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/zdouclab",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA3-7E7yIaostYzZH5BXoe7ixiP1yJsoRMXPI0-Vm3IZk_6528df409c143be7ddf232418835f81aa794ec032b7c53a976ff49a8bec61caf",
+  "rootNanopub": "https://w3id.org/np/RA3-7E7yIaostYzZH5BXoe7ixiP1yJsoRMXPI0-Vm3IZk"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/zonmw",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RARnd1LzxsLdmO28nQV_tlx5isSBWgHZ827vx0ufppOeo_6b06e061b2811b3f881973c3524679d0c8b0400dda4e63c3cad7606d6eade898",
+  "rootNanopub": "https://w3id.org/np/RARnd1LzxsLdmO28nQV_tlx5isSBWgHZ827vx0ufppOeo"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/zonmw/antibiotica-resistentie-abr",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAhdTiAHvunCmYt87U_T1pAazUH1Qw2RDG1WxvAJ8UUgs_c966c51e04db5a6644aa7c3bbbefe606b84d0c63a296fe4dbe29282a80dc9d43",
+  "rootNanopub": "https://w3id.org/np/RAhdTiAHvunCmYt87U_T1pAazUH1Qw2RDG1WxvAJ8UUgs"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/zonmw/antibiotica-resistentie-abr/541003001",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA_RNE83iUGD9atsMVLBc4nY7lEiodCESHMyjNYMUw0M4_7d96e7ae1b7f838e173e8795bea8825422d5695e2e929741fdd1cd433cffdbc4",
+  "rootNanopub": "https://w3id.org/np/RA_RNE83iUGD9atsMVLBc4nY7lEiodCESHMyjNYMUw0M4"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/zonmw/antibiotica-resistentie-abr/541003002",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA9CMv9khxh6MUwGgNaMfdXU-EPKMbdhE7Z9MD1BxalTg_c21ff59606b92f94e0faa22206bc0160489485dda30422167f6b23d7858a5ed8",
+  "rootNanopub": "https://w3id.org/np/RA9CMv9khxh6MUwGgNaMfdXU-EPKMbdhE7Z9MD1BxalTg"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/zonmw/antibiotica-resistentie-abr/541003003",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAGK1KzY_qb51_lcEYBOigtxRZZoqG6QDZMOsas1S2_WU_886cf3c91745bd2ddfd48d7040e8f1e60623ee24f6a0aff50e372000b35c1aea",
+  "rootNanopub": "https://w3id.org/np/RAGK1KzY_qb51_lcEYBOigtxRZZoqG6QDZMOsas1S2_WU"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/zonmw/antibiotica-resistentie-abr/541003004",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RA-wFDGdCGbJDhqfrvW_kCMuq4BiKR5CexpwbSfJmgXaI_bf321f6452550a280196bb3709e8a13af414c19db0f2c21dc3637b5400bca6c2",
+  "rootNanopub": "https://w3id.org/np/RA-wFDGdCGbJDhqfrvW_kCMuq4BiKR5CexpwbSfJmgXaI"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/zonmw/antibiotica-resistentie-abr/541003005",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAid3OMjIy2fI96m-oxnaoc0Tmg84CpV13y15xiZ3G9bI_808809a0dda1183bdc215f402f83a2703c1b256b3af792ffc676203acd6703f5",
+  "rootNanopub": "https://w3id.org/np/RAid3OMjIy2fI96m-oxnaoc0Tmg84CpV13y15xiZ3G9bI"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/zonmw/antibiotica-resistentie-abr/541003006",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAHc8smKwLZ9G-4moB1nmGDGu5O8kxFoE28wSMkb3tBkY_7e2c299171d7e86136a22e0c6753229b090fb46e397dfff3bbc7f3c4ca0fb179",
+  "rootNanopub": "https://w3id.org/np/RAHc8smKwLZ9G-4moB1nmGDGu5O8kxFoE28wSMkb3tBkY"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/zonmw/antibiotica-resistentie-abr/541003007",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAL-RUMmY5w1V3wgcmMv_hDljzN_likOg7LDVx_X3sma8_4c5bb678213888095341b4f7fdb934f42f1c3b7da661acd5dd903b8426775e62",
+  "rootNanopub": "https://w3id.org/np/RAL-RUMmY5w1V3wgcmMv_hDljzN_likOg7LDVx_X3sma8"
+ },
+ {
+  "spaceIri": "https://w3id.org/spaces/zonmw/antibiotica-resistentie-abr/541003008",
+  "spaceRef": "http://purl.org/nanopub/admin/space/RAMv1D1AX5Jf0BUBaXZswIVa3VzWIaslOlEyzsh8AHGOs_95739a045f290b6c7526b67744ddcf2ed1f3277513105f974fb628ae2457b4e9",
+  "rootNanopub": "https://w3id.org/np/RAMv1D1AX5Jf0BUBaXZswIVa3VzWIaslOlEyzsh8AHGOs"
+ }
+]

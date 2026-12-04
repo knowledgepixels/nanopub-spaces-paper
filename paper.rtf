@@ -1,0 +1,227 @@
+{\rtf1\ansi\deff0{\fonttbl{\f0 \fswiss Helvetica;}{\f1 \fmodern Courier;}}
+{\colortbl;\red255\green0\blue0;\red0\green0\blue255;}
+\widowctrl\hyphauto
+
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel0 \b \fs36 Communities as Data: Decentralized Spaces with Openly Published Structure, Membership, Presentation, and Content\par}
+{\pard \ql \f0 \sa0 \li0 \fi0 Authors\par}
+{\pard \ql \f0 \sa0 \li360 \fi0 {\field{\*\fldinst{HYPERLINK "https://orcid.org/0000-0002-1267-0234"}}{\fldrslt{\ul
+Tobias Kuhn
+}}}
+{\super {\field{\*\fldinst{HYPERLINK "#Knowledge-Pixels"}}{\fldrslt{\ul
+1
+}}}
+,{\field{\*\fldinst{HYPERLINK "#VU-Amsterdam"}}{\fldrslt{\ul
+2
+}}}
+,{\field{\*\fldinst{HYPERLINK "#author-email-a"}}{\fldrslt{\ul
+a
+}}}
+}\sa180\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab {\super 1}{\field{\*\fldinst{HYPERLINK "https://knowledgepixels.com/"}}{\fldrslt{\ul
+Knowledge Pixels
+}}}
+, Switzerland\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab {\super 2}{\field{\*\fldinst{HYPERLINK "https://vu.nl/"}}{\fldrslt{\ul
+Vrije Universiteit Amsterdam
+}}}
+, Netherlands\sa180\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab {\super a}{\field{\*\fldinst{HYPERLINK "mailto:tobias@knowledgepixels.com"}}{\fldrslt{\ul
+tobias@knowledgepixels.com
+}}}
+\sa180\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel1 \b \fs32 Abstract\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 Communities that share knowledge depend on platforms. Who belongs to a group, what its members may change, and how its content is presented are recorded in a platform's database and enforced by its operator. Decentralized approaches to knowledge sharing have addressed how content is published, replicated, and queried, but not how communities organize themselves around it. Here we investigate how this can be achieved in a fully decentralized and open way, where structure, membership, presentation, and content are all published alongside each other. We introduce {\i Spaces}, a model in which collaborative units such as groups, projects, and events are expressed as nanopublications, with their sub-units and roles, the templates through which their content is created, and the queries and views through which it is shown. Nanopublications are small, immutable, signed records in an open network where nobody can be prevented from publishing. Authority therefore cannot rest on restricting who may write. It is derived by a deterministic algorithm that selects, from all published records, those that count for a Space, starting from the admins named in its root definition. We prove that the result is independent of the order in which records arrive, that no role is recognized without a chain of valid grants, and that conflicting definitions of a Space remain separate. We implement this in Nanopub Query and Nanodash and evaluate it on the live network, which currently holds 303 Spaces with 824 agents, and by showing that an independent instance reconstructs the same state from public records alone.\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 The abstract states three things that are not yet established: the three proven properties (Section 4.2), the reconstruction experiment (Section 6.1), and the live counts, which are a snapshot of 25 November 2026 from {\f1 analysis/data/} and need refreshing before submission. Adjust the wording to what the results turn out to support.\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel1 \b \fs32 Keywords\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab nanopublications\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab decentralization\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab community governance\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab collaborative knowledge sharing\sa180\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel1 \b \fs32 Introduction\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 Motivation: communities organize on platforms that own their structure, membership and presentation. Decentralized knowledge infrastructures [{\field{\*\fldinst{HYPERLINK "#ref-4"}}{\fldrslt{\ul
+4
+}}}
+] cover content, but not the communities around it. Relate to the Knowledge Space vision [{\field{\*\fldinst{HYPERLINK "#ref-3"}}{\fldrslt{\ul
+3
+}}}
+].\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 The research question we address is: {\i How can communities organize themselves and their shared knowledge in a fully decentralized and open way, where structure, membership, presentation, and content are all published alongside each other?} The main contributions of this paper are:\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab The {\i Spaces} model, in which the structure, membership, presentation, and content of a collaborative unit are all expressed as nanopublications.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab A deterministic authority resolution algorithm that derives the valid state of a Space from an open pool of signed records, with proofs of its core properties.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab A declarative presentation layer of queries, views, and presets, connected to content creation through templates and view actions.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Space-governed definitions, by which the members of a Space collectively maintain their own views and templates.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab An implementation of the above in Nanopub Query and Nanodash.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab An evaluation on the live network and on an independently reconstructed instance.\sa180\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 Double-anonymous track: refer to the ISWC 2026 paper [{\field{\*\fldinst{HYPERLINK "#ref-4"}}{\fldrslt{\ul
+4
+}}}
+] and all other own work in the third person, and avoid examples from Spaces that identify the authors.\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel1 \b \fs32 Background\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 Nanopublications [{\field{\*\fldinst{HYPERLINK "#ref-1"}}{\fldrslt{\ul
+1
+}}}
+], Trusty URIs [{\field{\*\fldinst{HYPERLINK "#ref-5"}}{\fldrslt{\ul
+5
+}}}
+], and the ecosystem this work builds on: Registry, Query and the IDEBT trust state [{\field{\*\fldinst{HYPERLINK "#ref-4"}}{\fldrslt{\ul
+4
+}}}
+]. Templates [{\field{\*\fldinst{HYPERLINK "#ref-6"}}{\fldrslt{\ul
+6
+}}}
+] and query templates in the style of grlc [{\field{\*\fldinst{HYPERLINK "#ref-9"}}{\fldrslt{\ul
+9
+}}}
+] are prior work and serve as building blocks here.\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 Related work to survey and position against: access control in Solid [{\field{\*\fldinst{HYPERLINK "#ref-8"}}{\fldrslt{\ul
+8
+}}}
+]; community structures in Wikidata [{\field{\*\fldinst{HYPERLINK "#ref-10"}}{\fldrslt{\ul
+10
+}}}
+], ActivityPub [{\field{\*\fldinst{HYPERLINK "#ref-7"}}{\fldrslt{\ul
+7
+}}}
+] and the AT Protocol [{\field{\*\fldinst{HYPERLINK "#ref-2"}}{\fldrslt{\ul
+2
+}}}
+]; authorization in decentralized event logs (Matrix state resolution, access control for CRDTs and local-first software); vocabularies for organizations and membership (W3C Organization Ontology, schema.org). The last two groups have no references yet.\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel1 \b \fs32 The Spaces Model\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 Definition of a Space, the four layers of {\field{\*\fldinst{HYPERLINK "#table-layers"}}{\fldrslt{\ul
+Table 1
+}}}
+, and one running example traced through all of them. Introduce the loop: templates create content, queries retrieve it, views present it, and view actions lead back to templates.\par}
+{
+\trowd \trgaph120
+\clbrdrb\brdrs\cellx4320\clbrdrb\brdrs\cellx8640
+\trkeep\intbl
+{
+{{\pard\intbl \ql \f0 \sa0 \li0 \fi0 Layer\par}
+\cell}
+{{\pard\intbl \ql \f0 \sa0 \li0 \fi0 Published as\par}
+\cell}
+}
+\intbl\row}
+{
+\trowd \trgaph120
+\cellx4320\cellx8640
+\trkeep\intbl
+{
+{{\pard\intbl \ql \f0 \sa0 \li0 \fi0 Structure\par}
+\cell}
+{{\pard\intbl \ql \f0 \sa0 \li0 \fi0 Spaces, sub-spaces, maintained resources\par}
+\cell}
+}
+\intbl\row}
+{
+\trowd \trgaph120
+\cellx4320\cellx8640
+\trkeep\intbl
+{
+{{\pard\intbl \ql \f0 \sa0 \li0 \fi0 Membership\par}
+\cell}
+{{\pard\intbl \ql \f0 \sa0 \li0 \fi0 Roles, role grants, revocations\par}
+\cell}
+}
+\intbl\row}
+{
+\trowd \trgaph120
+\cellx4320\cellx8640
+\trkeep\intbl
+{
+{{\pard\intbl \ql \f0 \sa0 \li0 \fi0 Presentation\par}
+\cell}
+{{\pard\intbl \ql \f0 \sa0 \li0 \fi0 Queries, views, view displays, presets\par}
+\cell}
+}
+\intbl\row}
+{
+\trowd \trgaph120
+\cellx4320\cellx8640
+\trkeep\intbl
+{
+{{\pard\intbl \ql \f0 \sa0 \li0 \fi0 Content\par}
+\cell}
+{{\pard\intbl \ql \f0 \sa0 \li0 \fi0 Any nanopublication, typically created through templates\par}
+\cell}
+}
+\intbl\row}
+{\pard \ql \f0 \sa180 \li0 \fi0 Table 1. The four layers of a Space, each of which is published as nanopublications.\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel2 \b \fs28 Structure\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 Root definitions, the typology of open-ended and time-limited Spaces, sub-spaces, maintained resources. State whether the rule that sub-spaces of time-limited Spaces are time-limited is enforced or a convention.\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel2 \b \fs28 Membership\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 The four role tiers and the privilege matrix (core, structure, content, comment), with each privilege defined in terms of nanopublication types. Custom roles, grants, revocations. Reconcile the matrix with the implementation: members and observers differ in more than self-assignment.\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel2 \b \fs28 Presentation\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 Query templates, resource views and their types, view displays, view actions with role-specific visibility, presets, part pages.\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel2 \b \fs28 Content\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 Assertion templates as the write path, and how view actions pre-fill them, closing the loop.\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel1 \b \fs32 Authority Resolution\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 Why authority has to be derived by interpretation when nobody can be prevented from publishing. Threat model, including publisher-asserted timestamps.\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel2 \b \fs28 Resolution algorithm\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 Pseudo-code: root admins as seed, the downward grant chain over tiers, self-attested observers, revocation by authorization-scoped latest-wins, space refs for rival root definitions, resolution of keys to agents through the trust state [{\field{\*\fldinst{HYPERLINK "#ref-4"}}{\fldrslt{\ul
+4
+}}}
+]. Check every rule against the materializer code.\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel2 \b \fs28 Properties\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 Lemmas with proofs: independence of arrival order, no role without a chain of valid grants from the root admins, no Space without an admin, isolation of rival root definitions. None of these is proven yet.\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel2 \b \fs28 Space-governed definitions\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 Version-independent identifiers, governed versions, and how the current version of a view or template is resolved from the membership of the governing Space.\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel1 \b \fs32 Implementation\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 The spaces materializer in Nanopub Query and the generic rendering of Space pages in Nanodash. State precisely what is data and what remains in code, such as the built-in role predicates and the queries pinned by the application.\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel1 \b \fs32 Evaluation\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel2 \b \fs28 Reconstruction from public records\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 Start an independent Query and Nanodash instance from the public network only and compare the derived state with that of the existing instances. Not yet run.\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel2 \b \fs28 Analysis of the live network\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 Uptake per layer from the snapshot in {\f1 analysis/data/}, and a breakdown of why role grants found in the network do not reach the validated state.\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel2 \b \fs28 Adversarial scenarios\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 A test suite of unauthorized grants, rival root definitions and manipulated timestamps, run against the materializer. Not yet built.\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel1 \b \fs32 Discussion\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 Limits of the claim of full decentralization, recognition as opposed to access control, and what the model does not cover.\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel1 \b \fs32 Conclusion\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 To be written.\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel1 \b \fs32 Supplemental Material Statement\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 Required by the ESWC 2027 Research Track; papers without it may be rejected without review. List code, queries and data with anonymous links (Anonymous GitHub or an EasyChair upload), not the public repositories. The ESWC guide asks for an inline italic lead-in in place of a heading.\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel1 \b \fs32 Use of Generative AI\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 Follow the wording that the ESWC 2027 generative AI policy for authors prescribes, and tick the corresponding box in EasyChair.\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel1 \b \fs32 References\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 1.\tx360\tab Groth, P., Gibson, A., Velterop, J.: The anatomy of a nanopublication. Information Services & Use 30(1\u8211-2), 51\u8211-56 (2010). {\field{\*\fldinst{HYPERLINK "https://doi.org/10.3233/ISU-2010-0613"}}{\fldrslt{\ul
+https://doi.org/10.3233/ISU-2010-0613
+}}}
+\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 2.\tx360\tab Kleppmann, M., Frazee, P., Gold, J., et al.: Bluesky and the AT Protocol: Usable Decentralized Social Media. In: Proceedings of the ACM CoNEXT-2024 Workshop on the Decentralization of the Internet. ACM (2024). {\field{\*\fldinst{HYPERLINK "https://doi.org/10.1145/3694809.3700740"}}{\fldrslt{\ul
+https://doi.org/10.1145/3694809.3700740
+}}}
+\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 3.\tx360\tab Kuhn, T.: Knowledge Space. Version 1.0 (2026). {\field{\*\fldinst{HYPERLINK "https://w3id.org/knowledge-space/"}}{\fldrslt{\ul
+https://w3id.org/knowledge-space/
+}}}
+. Accessed 30 July 2026\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 4.\tx360\tab Kuhn, T., Balseiro, V., Caselli, A., Plutschow, Z., Sowi\u324 ?ski, P., Danilenka, A.: A Robust Decentralized Infrastructure for Trust-Aware Open Knowledge Sharing. In: The Semantic Web \u8211- ISWC 2026. LNCS, pp. 152\u8211-170. Springer (2026). {\field{\*\fldinst{HYPERLINK "https://doi.org/10.1007/978-3-032-42015-2_8"}}{\fldrslt{\ul
+https://doi.org/10.1007/978-3-032-42015-2_8
+}}}
+\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 5.\tx360\tab Kuhn, T., Dumontier, M.: Trusty URIs: verifiable, immutable, and permanent digital artifacts for linked data. In: Proceedings of the 11th Extended Semantic Web Conference (ESWC 2014). Springer (2014). {\field{\*\fldinst{HYPERLINK "https://doi.org/10.1007/978-3-319-07443-6_27"}}{\fldrslt{\ul
+https://doi.org/10.1007/978-3-319-07443-6_27
+}}}
+\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 6.\tx360\tab Kuhn, T., Taelman, R., Emonet, V., Antonatos, H., Soiland-Reyes, S., Dumontier, M.: Semantic micro-contributions with decentralized nanopublication services. PeerJ Computer Science 7, e387 (2021). {\field{\*\fldinst{HYPERLINK "https://doi.org/10.7717/peerj-cs.387"}}{\fldrslt{\ul
+https://doi.org/10.7717/peerj-cs.387
+}}}
+\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 7.\tx360\tab Lemmer-Webber, C., Tallon, J. (eds.): ActivityPub. W3C Recommendation, 23 January 2018. {\field{\*\fldinst{HYPERLINK "https://www.w3.org/TR/activitypub/"}}{\fldrslt{\ul
+https://www.w3.org/TR/activitypub/
+}}}
+. Accessed 30 July 2026\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 8.\tx360\tab Mansour, E., Sambra, A.V., Hawke, S., Zereba, M., Capadisli, S., Ghanem, A., Aboulnaga, A., Berners-Lee, T.: A Demonstration of the Solid Platform for Social Web Applications. In: Proceedings of the 25th International Conference Companion on World Wide Web (WWW 2016 Companion). ACM (2016). {\field{\*\fldinst{HYPERLINK "https://doi.org/10.1145/2872518.2890529"}}{\fldrslt{\ul
+https://doi.org/10.1145/2872518.2890529
+}}}
+\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 9.\tx360\tab Mero\u241 ?o-Pe\u241 ?uela, A., Hoekstra, R.: grlc Makes GitHub Taste Like Linked Data APIs. In: Sack, H., Rizzo, G., Steinmetz, N., Mladeni\u263 ?, D., Auer, S., Lange, C. (eds.) The Semantic Web. ESWC 2016 Satellite Events. LNCS, vol. 9989, pp. 342\u8211-353. Springer (2016). {\field{\*\fldinst{HYPERLINK "https://doi.org/10.1007/978-3-319-47602-5_48"}}{\fldrslt{\ul
+https://doi.org/10.1007/978-3-319-47602-5_48
+}}}
+\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 10.\tx360\tab Vrande\u269 ?i\u263 ?, D., Kr\u246 ?tzsch, M.: Wikidata: a free collaborative knowledgebase. Communications of the ACM 57(10), 78\u8211-85 (2014). {\field{\*\fldinst{HYPERLINK "https://doi.org/10.1145/2629489"}}{\fldrslt{\ul
+https://doi.org/10.1145/2629489
+}}}
+\sa180\par}
+}
