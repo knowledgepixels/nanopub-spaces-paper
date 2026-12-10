@@ -35,7 +35,7 @@ Read from the [ESWC 2027 site](https://2027.eswc-conferences.org/) on 2026-11-25
 ## Authoring conventions
 
 - **Anonymization.** `<body class="anonymize">` hides the author block and any `#acknowledgements` section, on screen and in the PDF. Remove the class for the camera-ready version. The switch only hides: the authors remain in the HTML source and appear in `paper.rtf`, so submit the PDF.
-- **Draft marks.** `<mark class="todo">…</mark>` and `<mark class="note">…</mark>` render as highlighted remarks. Adding the class `hide-drafts` to `<body>` hides them all, to preview the paper without them. Unlink `draft.css` only for the camera-ready version, since the anonymization switch lives there too.
+- **Draft marks.** `<mark class="todo">…</mark>` and `<mark class="note">…</mark>` render as highlighted remarks. The open points of a section are collected in a `<ul class="todo-list">` with one `mark.todo` per item. Adding the class `hide-drafts` to `<body>` hides them all, to preview the paper without them. Unlink `draft.css` only for the camera-ready version, since the anonymization switch lives there too.
 - Section, figure and table numbers come from CSS counters. In-text references such as "Section 4" or "Table 1" are typed by hand and link to the element's `id`. If you reorder anything, update those references too.
 - Citations are written as `[<a class="ref" href="#ref-N">N</a>]`, and the reference list is ordered alphabetically. Adding a reference therefore means renumbering the later ones and their citations.
 - Counts of Spaces, agents and role grants are dated and come from `analysis/data/`. When the snapshot is refreshed, update the numbers in the abstract and in the evaluation section.

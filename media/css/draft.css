@@ -54,6 +54,22 @@ mark.note::before {
   display: none !important;
 }
 
+/* A list that holds only TODO remarks: <ul class="todo-list">. Without
+ * bullets, as each remark carries its own TODO badge, and hidden as a
+ * whole under `hide-drafts`, so that no empty list items remain. */
+ul.todo-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+ul.todo-list > li {
+  margin: 0.3em 0;
+}
+
+.hide-drafts ul.todo-list {
+  display: none !important;
+}
+
 /* Toggle: add `anonymize` to a parent element (typically <html> or
  * <body>) to hide authors, affiliations, and acknowledgements for
  * double-blind review submission. */

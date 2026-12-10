@@ -2,7 +2,7 @@
 {\colortbl;\red255\green0\blue0;\red0\green0\blue255;}
 \widowctrl\hyphauto
 
-{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel0 \b \fs36 Communities as Data: Decentralized Spaces with Openly Published Structure, Membership, Presentation, and Content\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel0 \b \fs36 Self-Governed Social Spaces on the Open Nanopublication Network\par}
 {\pard \ql \f0 \sa0 \li0 \fi0 Authors\par}
 {\pard \ql \f0 \sa0 \li360 \fi0 {\field{\*\fldinst{HYPERLINK "https://orcid.org/0000-0002-1267-0234"}}{\fldrslt{\ul
 Tobias Kuhn
@@ -31,53 +31,22 @@ tobias@knowledgepixels.com
 \sa180\par}
 {\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel1 \b \fs32 Abstract\par}
 {\pard \ql \f0 \sa180 \li0 \fi0 Communities that share knowledge depend on platforms. Who belongs to a group, what its members may change, and how its content is presented are recorded in a platform's database and enforced by its operator. Decentralized approaches to knowledge sharing have addressed how content is published, replicated, and queried, but not how communities organize themselves around it. Here we investigate how this can be achieved in a fully decentralized and open way, where structure, membership, presentation, and content are all published alongside each other. We introduce {\i Spaces}, a model in which collaborative units such as groups, projects, and events are expressed as nanopublications, with their sub-units and roles, the templates through which their content is created, and the queries and views through which it is shown. Nanopublications are small, immutable, signed records in an open network where nobody can be prevented from publishing. Authority therefore cannot rest on restricting who may write. It is derived by a deterministic algorithm that selects, from all published records, those that count for a Space, starting from the admins named in its root definition. We prove that the result is independent of the order in which records arrive, that no role is recognized without a chain of valid grants, and that conflicting definitions of a Space remain separate. We implement this in Nanopub Query and Nanodash and evaluate it on the live network, which currently holds 303 Spaces with 824 agents, and by showing that an independent instance reconstructs the same state from public records alone.\par}
-{\pard \ql \f0 \sa180 \li0 \fi0 The abstract states three things that are not yet established: the three proven properties (Section 4.2), the reconstruction experiment (Section 6.1), and the live counts, which are a snapshot of 25 November 2026 from {\f1 analysis/data/} and need refreshing before submission. Adjust the wording to what the results turn out to support.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Counts: 303 Spaces and 824 agents are the snapshot of 25 November 2026. The snapshot of 4 December gives 305 and 825. Refresh from {\f1 analysis/data/} at submission.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab "We prove that \u8230 ?" holds only if Section 4.2 ends up with proofs. Otherwise rephrase as properties that follow from the design and are checked against the network.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Last sentence: the evaluation is now a set of descriptive analyses of the live network (Section 6), one of which compares the state derived by separate instances. Reword once it is settled whether those instances count as independent.\sa180\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 Page budget for the 15 pages: title and abstract 0.5, Introduction 1.25, Background and Related Work 1.25, The Spaces Model 3.5, Authority Resolution 2.25, Implementation 1, Evaluation 3.5, Discussion 0.75, Conclusion 0.25. That leaves 0.75 in reserve.\par}
 {\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel1 \b \fs32 Keywords\par}
 {\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab nanopublications\par}
 {\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab decentralization\par}
 {\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab community governance\par}
 {\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab collaborative knowledge sharing\sa180\par}
 {\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel1 \b \fs32 Introduction\par}
-{\pard \ql \f0 \sa180 \li0 \fi0 Motivation: communities organize on platforms that own their structure, membership and presentation. Decentralized knowledge infrastructures [{\field{\*\fldinst{HYPERLINK "#ref-4"}}{\fldrslt{\ul
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Opening problem: communities organize on platforms that hold their structure, membership and presentation in a private database. Give two or three cases from research practice (project consortia, working groups, events) where the record of who took part, in what role, and how the output was organized ends with the platform or the project.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Gap: decentralized infrastructures cover how content is published, replicated and queried [{\field{\*\fldinst{HYPERLINK "#ref-4"}}{\fldrslt{\ul
 4
 }}}
-] cover content, but not the communities around it. Relate to the Knowledge Space vision [{\field{\*\fldinst{HYPERLINK "#ref-3"}}{\fldrslt{\ul
-3
-}}}
-].\par}
-{\pard \ql \f0 \sa180 \li0 \fi0 The research question we address is: {\i How can communities organize themselves and their shared knowledge in a fully decentralized and open way, where structure, membership, presentation, and content are all published alongside each other?} The main contributions of this paper are:\par}
-{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab The {\i Spaces} model, in which the structure, membership, presentation, and content of a collaborative unit are all expressed as nanopublications.\par}
-{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab A deterministic authority resolution algorithm that derives the valid state of a Space from an open pool of signed records, with proofs of its core properties.\par}
-{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab A declarative presentation layer of queries, views, and presets, connected to content creation through templates and view actions.\par}
-{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Space-governed definitions, by which the members of a Space collectively maintain their own views and templates.\par}
-{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab An implementation of the above in Nanopub Query and Nanodash.\par}
-{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab An evaluation on the live network and on an independently reconstructed instance.\sa180\par}
-{\pard \ql \f0 \sa180 \li0 \fi0 Double-anonymous track: refer to the ISWC 2026 paper [{\field{\*\fldinst{HYPERLINK "#ref-4"}}{\fldrslt{\ul
-4
-}}}
-] and all other own work in the third person, and avoid examples from Spaces that identify the authors.\par}
-{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel1 \b \fs32 Background\par}
-{\pard \ql \f0 \sa180 \li0 \fi0 Nanopublications [{\field{\*\fldinst{HYPERLINK "#ref-1"}}{\fldrslt{\ul
-1
-}}}
-], Trusty URIs [{\field{\*\fldinst{HYPERLINK "#ref-5"}}{\fldrslt{\ul
-5
-}}}
-], and the ecosystem this work builds on: Registry, Query and the IDEBT trust state [{\field{\*\fldinst{HYPERLINK "#ref-4"}}{\fldrslt{\ul
-4
-}}}
-]. Templates [{\field{\*\fldinst{HYPERLINK "#ref-6"}}{\fldrslt{\ul
-6
-}}}
-] and query templates in the style of grlc [{\field{\*\fldinst{HYPERLINK "#ref-9"}}{\fldrslt{\ul
-9
-}}}
-] are prior work and serve as building blocks here.\par}
-{\pard \ql \f0 \sa180 \li0 \fi0 Related work to survey and position against: access control in Solid [{\field{\*\fldinst{HYPERLINK "#ref-8"}}{\fldrslt{\ul
+], but the community around the content is either absent or bound to one server. One sentence each on Solid [{\field{\*\fldinst{HYPERLINK "#ref-8"}}{\fldrslt{\ul
 8
-}}}
-]; community structures in Wikidata [{\field{\*\fldinst{HYPERLINK "#ref-10"}}{\fldrslt{\ul
-10
 }}}
 ], ActivityPub [{\field{\*\fldinst{HYPERLINK "#ref-7"}}{\fldrslt{\ul
 7
@@ -85,12 +54,80 @@ tobias@knowledgepixels.com
 ] and the AT Protocol [{\field{\*\fldinst{HYPERLINK "#ref-2"}}{\fldrslt{\ul
 2
 }}}
-]; authorization in decentralized event logs (Matrix state resolution, access control for CRDTs and local-first software); vocabularies for organizations and membership (W3C Organization Ontology, schema.org). The last two groups have no references yet.\par}
+], with details left to Section 2.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab The core difficulty, in one paragraph: in an open network nobody can be prevented from publishing, so access control is not available. What a community can decide is which records it recognizes.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Approach, in one paragraph: Spaces, the four layers, and the loop from templates to content to queries to views and back. Check how the term relates to the Knowledge Space vision [{\field{\*\fldinst{HYPERLINK "#ref-3"}}{\fldrslt{\ul
+3
+}}}
+] and say so.\sa180\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 The research question we address is: {\i How can communities organize themselves and their shared knowledge in a fully decentralized and open way, where structure, membership, presentation, and content are all published alongside each other?} The main contributions of this paper are:\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab The {\i Spaces} model, in which the structure, membership, presentation, and content of a collaborative unit are all expressed as nanopublications.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab A deterministic authority resolution algorithm that derives the valid state of a Space from an open pool of signed records, with proofs of its core properties.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab A declarative presentation layer of queries, views, and presets, connected to content creation through templates and view actions.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Space-governed definitions, by which the members of a Space collectively maintain their own views and templates.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab An implementation of the above in Nanopub Query and Nanodash.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab An evaluation on the live network and on an independently reconstructed instance.\sa180\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Contribution 2 says "with proofs" and contribution 6 says "independently reconstructed instance". Align both with what Sections 4.2 and 6.3 end up containing.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Close with one sentence on method: the evaluation is descriptive, uses public query endpoints only, and was carried out by an AI agent under the authors' supervision (pointer to the Use of Generative AI section).\sa180\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 Double-anonymous track: refer to the ISWC 2026 paper [{\field{\*\fldinst{HYPERLINK "#ref-4"}}{\fldrslt{\ul
+4
+}}}
+] and all other own work in the third person, and avoid examples from Spaces that identify the authors.\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel1 \b \fs32 Background and Related Work\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel2 \b \fs28 The nanopublication ecosystem\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Nanopublications as small signed records with assertion, provenance and publication info [{\field{\*\fldinst{HYPERLINK "#ref-1"}}{\fldrslt{\ul
+1
+}}}
+], made immutable and verifiable by Trusty URIs [{\field{\*\fldinst{HYPERLINK "#ref-5"}}{\fldrslt{\ul
+5
+}}}
+].\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab What [{\field{\*\fldinst{HYPERLINK "#ref-4"}}{\fldrslt{\ul
+4
+}}}
+] provides and this paper takes as given: replication through the Registry, the trust state that approves keys and maps them to agents, and the Query service with its repositories. State in one sentence what [{\field{\*\fldinst{HYPERLINK "#ref-4"}}{\fldrslt{\ul
+4
+}}}
+] does not have: groups, roles, or any notion of presentation.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Assertion templates [{\field{\*\fldinst{HYPERLINK "#ref-6"}}{\fldrslt{\ul
+6
+}}}
+] and query templates in the style of grlc [{\field{\*\fldinst{HYPERLINK "#ref-9"}}{\fldrslt{\ul
+9
+}}}
+] are prior work. Say exactly what is new here: their binding to Spaces through views, view actions and governance, not the templates themselves.\sa180\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel2 \b \fs28 Related work\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Decentralized social protocols: ActivityPub [{\field{\*\fldinst{HYPERLINK "#ref-7"}}{\fldrslt{\ul
+7
+}}}
+], the AT Protocol [{\field{\*\fldinst{HYPERLINK "#ref-2"}}{\fldrslt{\ul
+2
+}}}
+], Matrix, Nostr. They have groups or rooms, but membership is held or enforced by a server or by room state, and presentation lives in client code. The feed generators and labelers of the AT Protocol are the nearest thing to presentation as a separately published service; compare explicitly.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Solid [{\field{\*\fldinst{HYPERLINK "#ref-8"}}{\fldrslt{\ul
+8
+}}}
+]: access control (WAC, ACP) is enforced by the pod server when data is written or read. Contrast with recognition at interpretation time.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Authorization without a central authority: Matrix state resolution, access control for CRDTs and local-first software, delegation chains (SPKI/SDSI, UCAN). This is the closest prior art for Section 4. Say precisely what differs: all records are public, there is no confidentiality goal, and revocation is ordered by asserted timestamps instead of causal history.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Wikis: WikiProjects in Wikidata [{\field{\*\fldinst{HYPERLINK "#ref-10"}}{\fldrslt{\ul
+10
+}}}
+] and Semantic MediaWiki, where forms, queries and page structure are editable content. This is the closest prior art for presentation as data, but with one server and one administrator hierarchy.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Declarative presentation of linked data: Fresnel, SHACL-based forms, grlc [{\field{\*\fldinst{HYPERLINK "#ref-9"}}{\fldrslt{\ul
+9
+}}}
+]. Building blocks without a community model.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Blockchain-based organizations (DAOs): membership and rules are public, but validity needs global consensus and transaction fees. Spaces need neither.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Vocabularies for organizations and membership: W3C Organization Ontology, schema.org, FOAF. They describe membership but give no rule for whose statement counts. Justify the own vocabulary against reusing these.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Proposed Table 2: one row per system group above and one for Spaces; columns for whether structure, membership, presentation and content are published as open data, and for who decides validity (server, consensus, or interpretation by anyone).\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Only the references already in the list are verified. Every other system named here needs its reference looked up, not written from memory.\sa180\par}
 {\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel1 \b \fs32 The Spaces Model\par}
-{\pard \ql \f0 \sa180 \li0 \fi0 Definition of a Space, the four layers of {\field{\*\fldinst{HYPERLINK "#table-layers"}}{\fldrslt{\ul
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Definition of a Space, following the concept page: a collaborative unit identified by an IRI and anchored in a root definition nanopublication.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Proposed Figure 1: one Space shown as the set of nanopublications that make it up, grouped by layer, with arrows for the loop (templates create content, queries retrieve it, views present it, view actions lead back to templates). The running example must not identify the authors: either a fictional Space or one run by a third party.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Extend {\field{\*\fldinst{HYPERLINK "#table-layers"}}{\fldrslt{\ul
 Table 1
 }}}
-, and one running example traced through all of them. Introduce the loop: templates create content, queries retrieve it, views present it, and view actions lead back to templates.\par}
+ with a third column "Recognized when", stating who has to sign a record of that layer for it to count. This ties the model to Section 4.\sa180\par}
 {
 \trowd \trgaph120
 \clbrdrb\brdrs\cellx4320\clbrdrb\brdrs\cellx8640
@@ -147,42 +184,119 @@ Table 1
 }
 \intbl\row}
 {\pard \ql \f0 \sa180 \li0 \fi0 Table 1. The four layers of a Space, each of which is published as nanopublications.\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel2 \b \fs28 Requirements\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab New subsection. Derive five requirements from the research question, one sentence each, so that the evaluation has something to be measured against.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab R1 Universal cross-layer records: structure, membership, presentation and content are all published as records of the same kind in the same open network, with nothing held in a private database. Section 5 states where this stops (tier semantics and view renderers are code).\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab R2 Open and decentralized: anybody can publish and read any record (open), and no operator or server decides what is valid (decentralized). Define both words narrowly here, because the research question uses the same two words for the goal as a whole. Address the trust state: key approval is itself computed from public records.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab R3 Reproducible: any party derives the same state of a Space from the same public records, whatever the order of arrival and whichever service computes it.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab R4 Self-governed: the agents that a Space recognizes, starting from its founders, and nobody else, determine its structure, its roles, and its presentation, including later changes.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab R5 Anti-silo: nothing a Space has is locked into that Space or into one application. Its queries, views, templates and content can be read, combined and reused by other Spaces and by any client, and a Space needs no software of its own. R1 is about the layers within a Space, R5 about what crosses between Spaces.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Say plainly that these are design requirements derived from the research question, not elicited from users. Mapping to the evaluation: R1 to the layer counts in Section 6.2; R2 to the funnel in Section 6.3 (open) and to Section 6.4 (decentralized); R3 to the agreement of instances in Section 6.3; R4 to the signers of grants in Section 6.3 and the governed definitions in Section 6.2; R5 to the reuse analysis in Section 6.2.\sa180\par}
 {\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel2 \b \fs28 Structure\par}
-{\pard \ql \f0 \sa180 \li0 \fi0 Root definitions, the typology of open-ended and time-limited Spaces, sub-spaces, maintained resources. State whether the rule that sub-spaces of time-limited Spaces are time-limited is enforced or a convention.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Root definition: what it states (type, label, root admins, identifier prefix). A Space is referred to by its IRI together with its root definition, so two root definitions for the same IRI are two Spaces.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Typology of open-ended and time-limited Space types as a compact table from the concept page, with one sentence on where the categories come from.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Sub-spaces: the state holds both declared links ({\f1 gen:isSubSpaceOf}, 45 at the 4 December snapshot) and links derived from the URL prefix of the Space IRI (456). Explain both, and who has to sign for each to count.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Aliases between Spaces and maintained resources ({\f1 gen:isMaintainedBy}).\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab State whether the rule that sub-spaces of time-limited Spaces are time-limited is enforced or a convention, and how the label or description of a Space is changed when the root definition is immutable. Check both against the materializer.\sa180\par}
 {\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel2 \b \fs28 Membership\par}
-{\pard \ql \f0 \sa180 \li0 \fi0 The four role tiers and the privilege matrix (core, structure, content, comment), with each privilege defined in terms of nanopublication types. Custom roles, grants, revocations. Reconcile the matrix with the implementation: members and observers differ in more than self-assignment.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab The four role tiers and the privilege matrix (core, structure, content, comment) as a table, with each privilege defined by the kinds of record a holder of that tier can validly sign.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Custom roles: a role is a pair of predicates between agent and Space, attached to a Space with a tier. A grant is a role instantiation, and one record can name several agents (which matters for counting in Section 6).\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Revocation, self-attested observers, and pending accounts whose keys are not yet approved in the trust state.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Reconcile the matrix with the implementation: members and observers have identical rows on the concept page, but only members and above count for governed versions, and members can grant the observer role.\sa180\par}
 {\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel2 \b \fs28 Presentation\par}
-{\pard \ql \f0 \sa180 \li0 \fi0 Query templates, resource views and their types, view displays, view actions with role-specific visibility, presets, part pages.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab The largest subsection, about 1.25 pages, since this is the part with no counterpart in the earlier papers.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Query templates: SPARQL with placeholders, published as nanopublications and executable on any Query instance.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Resource views: view type (tabular, list, item list, network, thread, query form, and others), the query, how its parameters are bound to the resource of the page, title, and actions.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab View displays: how a view is attached to a Space, a resource, or all instances of a class, how it is deactivated again, and whose display records count.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Presets: bundles of views and roles that are assigned to a Space, so that a new Space starts with a working page.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Role-specific visibility of actions ({\f1 gen:isVisibleTo}): say that this is a convenience of the interface, not a security boundary.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Proposed Listing 1: one view definition in TriG, at most twelve lines. Proposed Figure 2: a Space page with each part labelled by the nanopublication that produces it, again from a non-identifying Space.\sa180\par}
 {\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel2 \b \fs28 Content\par}
-{\pard \ql \f0 \sa180 \li0 \fi0 Assertion templates as the write path, and how view actions pre-fill them, closing the loop.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Content is not contained in a Space. It is any nanopublication that the queries of the Space select. Say how a contribution is tied to the role of its signer, and check this against how the views filter by membership.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Assertion templates [{\field{\*\fldinst{HYPERLINK "#ref-6"}}{\fldrslt{\ul
+6
+}}}
+] as the write path. View actions open a template with fields filled in from the row or resource they were invoked on, which closes the loop.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Walk through the loop once on the running example, in four steps.\sa180\par}
 {\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel1 \b \fs32 Authority Resolution\par}
-{\pard \ql \f0 \sa180 \li0 \fi0 Why authority has to be derived by interpretation when nobody can be prevented from publishing. Threat model, including publisher-asserted timestamps.\par}
-{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel2 \b \fs28 Resolution algorithm\par}
-{\pard \ql \f0 \sa180 \li0 \fi0 Pseudo-code: root admins as seed, the downward grant chain over tiers, self-attested observers, revocation by authorization-scoped latest-wins, space refs for rival root definitions, resolution of keys to agents through the trust state [{\field{\*\fldinst{HYPERLINK "#ref-4"}}{\fldrslt{\ul
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Recognition instead of access control, in one paragraph: no record is rejected at publication; the algorithm decides afterwards which records count for a Space.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Threat model. The adversary can publish any signed record, claim any Space IRI and any creation time, and cannot forge the signatures of others or remove records. The trust state of [{\field{\*\fldinst{HYPERLINK "#ref-4"}}{\fldrslt{\ul
 4
 }}}
-]. Check every rule against the materializer code.\par}
+] is assumed as given.\sa180\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel2 \b \fs28 Resolution algorithm\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Algorithm 1 as pseudo-code. Input: the set of records and the trust state. Output: for each Space, its recognized roles, sub-spaces, maintained resources and view displays.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Rules to cover: root admins as the seed; the downward grant chain (an admin grants any tier, a maintainer grants member and observer, a member grants observer, observer is self-attestable); resolution of signing keys to agents through the trust state [{\field{\*\fldinst{HYPERLINK "#ref-4"}}{\fldrslt{\ul
+4
+}}}
+]; revocation by latest-wins among authorized records; separation of rival root definitions.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Say how the fixpoint is computed, why it terminates, and what it costs.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Check every rule against the materializer code and name the version it was checked against.\sa180\par}
 {\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel2 \b \fs28 Properties\par}
-{\pard \ql \f0 \sa180 \li0 \fi0 Lemmas with proofs: independence of arrival order, no role without a chain of valid grants from the root admins, no Space without an admin, isolation of rival root definitions. None of these is proven yet.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab P1 Determinism: the state is a function of the set of records and the trust state, and does not depend on arrival order.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab P2 Grant-chain soundness: every recognized role traces back to a root admin through authorized grants.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab P3 No escalation: no agent confers a tier that the rules do not let its own tier confer.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab P4 Isolation: records that refer to one root definition have no effect on a Space with another root definition for the same IRI.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab P5 A stated limit, not a guarantee: what the holder of a later-revoked role can still achieve with backdated creation times. Work this out honestly; it may be the weakest point of the design.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Form is open: full lemmas with proofs, or the properties with a short argument each. None is proven yet.\sa180\par}
 {\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel2 \b \fs28 Space-governed definitions\par}
-{\pard \ql \f0 \sa180 \li0 \fi0 Version-independent identifiers, governed versions, and how the current version of a view or template is resolved from the membership of the governing Space.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Version-independent identifiers ({\f1 dct:isVersionOf}) and the declaration that a Space governs a definition ({\f1 gen:governedBy}).\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Resolution: the current version is the latest one signed by an agent who is currently a member or above of the governing Space. Say what happens to earlier versions when their signer loses the role.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Why it belongs here: this is where membership decides presentation and the write path, so the four layers govern each other and not only sit side by side.\sa180\par}
 {\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel1 \b \fs32 Implementation\par}
-{\pard \ql \f0 \sa180 \li0 \fi0 The spaces materializer in Nanopub Query and the generic rendering of Space pages in Nanodash. State precisely what is data and what remains in code, such as the built-in role predicates and the queries pinned by the application.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Nanopub Query: extraction of Space-related records into one graph, materialization of the validated state into a state graph that is replaced as a whole, and access through the {\f1 spaces} repository and {\f1 /spaces.json}.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Nanodash: Space pages rendered generically from the state and the views, forms generated from templates, and role grants published from the interface. No code is specific to any Space, which is the part of R5 that is shown by construction and not measured.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab The boundary between data and code, stated precisely, as a short table: published as records (queries, view definitions, displays, presets, roles, templates) versus fixed in code (tier semantics, the renderer for each view type, the built-in role predicates kept for backward compatibility, the queries the application pins by identifier).\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Versions, licences, and the number of deployed instances. Under double-anonymous review the software is cited in the third person as existing open-source software.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab If cheap to measure: size of the state (42,705 triples at the 4 December snapshot) and the time a full rebuild takes.\sa180\par}
 {\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel1 \b \fs32 Evaluation\par}
-{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel2 \b \fs28 Reconstruction from public records\par}
-{\pard \ql \f0 \sa180 \li0 \fi0 Start an independent Query and Nanodash instance from the public network only and compare the derived state with that of the existing instances. Not yet run.\par}
-{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel2 \b \fs28 Analysis of the live network\par}
-{\pard \ql \f0 \sa180 \li0 \fi0 Uptake per layer from the snapshot in {\f1 analysis/data/}, and a breakdown of why role grants found in the network do not reach the validated state.\par}
-{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel2 \b \fs28 Adversarial scenarios\par}
-{\pard \ql \f0 \sa180 \li0 \fi0 A test suite of unauthorized grants, rival root definitions and manipulated timestamps, run against the materializer. Not yet built.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab One opening paragraph: the evaluation is descriptive. It examines what the public network contains and tests each requirement of Section 3.1 against it. Proposed Table: requirement, analysis, result in one line.\sa180\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel2 \b \fs28 Data and method\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab The snapshot: date, instance, software version, load counter and checksum (in {\f1 analysis/data/<date>/instance.json}), and the number of nanopublications loaded.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Units, defined once: Space IRI versus Space ref, which is an IRI together with a root definition (345 versus 431 at the 4 December snapshot), grant record versus grant (2,274 versus 2,700, as one record can name several agents), agent versus signing key.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Procedure: every number comes from a SPARQL query or script in the supplemental material, run against public endpoints only. The analyses were written and run by an AI agent; say how the authors checked them, and compute each headline number in two independent ways.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Test Spaces: give the criterion by which they are identified, and report results with and without them.\sa180\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel2 \b \fs28 The four layers in the network\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Tests R1. Table: for each layer, the number of records by kind and the number of Spaces with at least one.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Completeness per Space: how many Spaces have records in all four layers, in three, and so on.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Distribution of view types as a small bar chart.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab The loop: the share of views with actions (167 of 530 in the mirror of 25 November), the share of actions that open a template, and the amount of content created through templates reachable from the views of a Space.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Tests R4. Space-governed definitions: 149 views and 80 templates across at least 12 Spaces in that mirror. Add versions per definition and distinct signers per definition, which shows whether maintenance is in fact collective.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Tests R5. Reuse: views, queries and templates used by more than one Space, Spaces set up from presets (166 preset assignments in the state), and agents who hold roles in more than one Space.\sa180\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel2 \b \fs28 Authority resolution on real records\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Tests R2 (open). Funnel: 3,681 grant records are found in the network and 2,274 are recognized (4 December snapshot). Classify the 1,407 others by reason: signer without the needed tier, key not approved in the trust state, revoked, referring to another root definition. This is the algorithm at work on records nobody filtered.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Tests R4. Who signs the recognized grants: root definition, admin, maintainer, member, or the agent itself. This shows whether delegation below admin is used at all (20 maintainer grants suggest it is rare).\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Rival definitions: 541 definition records form 431 Space refs for 345 IRIs, and 50 IRIs have more than one ref. Find out whether these come from the same signer (a fresh start) or from different ones (actual rivalry), and what the 110 definition records that are not root definitions are.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Revocations: only 6 role detachments are in the extracted records. Report this as it is: revocation is hardly exercised in practice so far.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Pending accounts: 400 in the state. Say what they are waiting for.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Tests R3. Agreement of instances: compare the complete state graph, by a canonical hash and not only by counts, across the available instances at the same load counter, on several days. A first check on 4 December found identical counts on two instances at load counter 109423. How strong this is depends on whether the instances are operated independently.\sa180\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel2 \b \fs28 Distribution and growth\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Tests R2 (decentralized): is there a de facto central operator?\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Spaces per type of the typology, and the depth and width of sub-space trees.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Concentration: Spaces per admin and admins per Space (100 agents administer 303 Spaces), with the share held by the five most active agents. Report it even if it is high.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Agents per Space, by tier.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Growth over time of Spaces, grants and views, from the creation times of the records, as one figure.\sa180\par}
 {\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel1 \b \fs32 Discussion\par}
-{\pard \ql \f0 \sa180 \li0 \fi0 Limits of the claim of full decentralization, recognition as opposed to access control, and what the model does not cover.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Answer the research question requirement by requirement, including where the evidence is thin (few revocations, little delegation below admin, whatever the concentration figures show).\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab What "fully decentralized" does not cover: the Registry network and trust state of [{\field{\*\fldinst{HYPERLINK "#ref-4"}}{\fldrslt{\ul
+4
+}}}
+], the tier semantics and view renderers fixed in client code, and persistent identifier resolution.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Recognition is not access control: nothing is confidential, nothing can be deleted, and unrecognized records still exist and have to be filtered. Private groups are out of scope.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Security limits: asserted timestamps, loss or compromise of a root admin key, and no adversarial testing. Name the last one as future work.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Threats to validity: one network, built by the authors, with early adopters; descriptive analyses only; no study of whether communities find the model usable; analyses run by an AI agent and how they were checked.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Generality: which parts transfer to other networks of signed, immutable records.\sa180\par}
 {\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel1 \b \fs32 Conclusion\par}
-{\pard \ql \f0 \sa180 \li0 \fi0 To be written.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Three or four sentences: the answer to the research question, the one finding from Section 6 that best supports it, the main limit, and what comes next.\sa180\par}
 {\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel1 \b \fs32 Supplemental Material Statement\par}
-{\pard \ql \f0 \sa180 \li0 \fi0 Required by the ESWC 2027 Research Track; papers without it may be rejected without review. List code, queries and data with anonymous links (Anonymous GitHub or an EasyChair upload), not the public repositories. The ESWC guide asks for an inline italic lead-in in place of a heading.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Required by the ESWC 2027 Research Track; papers without it may be rejected without review. The ESWC guide asks for an inline italic lead-in in place of a heading.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Contents: the scripts and queries in {\f1 analysis/}, the snapshot data, and the figures, as an anonymized copy (Anonymous GitHub or an EasyChair upload), not this repository.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Software: the versions of Nanopub Query and Nanodash that the analyses ran against. The public repositories identify the authors' organization, so cite the software in the third person and do not link it as own work.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Say that the live state moves on, so the numbers are reproducible from the archived snapshot, and the queries can be re-run on any instance for current values.\sa180\par}
 {\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel1 \b \fs32 Use of Generative AI\par}
-{\pard \ql \f0 \sa180 \li0 \fi0 Follow the wording that the ESWC 2027 generative AI policy for authors prescribes, and tick the corresponding box in EasyChair.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab The ESWC 2027 policy prescribes the form "[LLM name] was utilized to generate sections of this Work including \u8230 ?", placed in this section just before the references, and a tickbox in EasyChair.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Draft: "Claude Fable 5.2 was utilized to generate sections of this Work including the queries and analysis code, the data, tables and graphs of Section 6, and parts of the text." Complete the list of models and uses at submission.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Add one sentence on how the authors verified the generated analyses, consistent with Section 6.1.\sa180\par}
 {\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel1 \b \fs32 References\par}
 {\pard \ql \f0 \sa0 \li360 \fi-360 1.\tx360\tab Groth, P., Gibson, A., Velterop, J.: The anatomy of a nanopublication. Information Services & Use 30(1\u8211-2), 51\u8211-56 (2010). {\field{\*\fldinst{HYPERLINK "https://doi.org/10.3233/ISU-2010-0613"}}{\fldrslt{\ul
 https://doi.org/10.3233/ISU-2010-0613

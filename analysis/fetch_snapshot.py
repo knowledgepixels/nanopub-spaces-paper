@@ -25,15 +25,20 @@ PREFIX gen: <https://w3id.org/kpxl/gen/terms/>
 STATE = "GRAPH npa:graph { <http://purl.org/nanopub/admin/thisRepo> npa:hasCurrentSpaceState ?g . }"
 
 QUERIES = {
-    # Validated role instantiations: totals, and per role tier.
+    # Validated role instantiations: totals, and per role tier. One record
+    # (a role instantiation in one nanopublication) can name several agents,
+    # so records and grants (record, space, agent) are counted separately.
     "validated_totals": f"""
-        SELECT (COUNT(*) AS ?instantiations) (COUNT(DISTINCT ?agent) AS ?agents)
-               (COUNT(DISTINCT ?space) AS ?spaces) (COUNT(DISTINCT ?role) AS ?custom_roles)
+        SELECT (COUNT(DISTINCT ?ri) AS ?records) (COUNT(*) AS ?grants)
+               (COUNT(DISTINCT ?agent) AS ?agents) (COUNT(DISTINCT ?space) AS ?spaces)
         WHERE {{ {STATE} GRAPH ?g {{
-            ?ri a gen:RoleInstantiation ; npa:forSpace ?space ; npa:forAgent ?agent .
-            OPTIONAL {{ ?ri gen:hasRole ?role }} }} }}""",
+            ?ri a gen:RoleInstantiation ; npa:forSpace ?space ; npa:forAgent ?agent . }} }}""",
+    "custom_roles": f"""
+        SELECT (COUNT(DISTINCT ?role) AS ?custom_roles)
+        WHERE {{ {STATE} GRAPH ?g {{ ?ri a gen:RoleInstantiation ; gen:hasRole ?role . }} }}""",
     "validated_by_tier": f"""
-        SELECT ?tier (COUNT(*) AS ?instantiations) (COUNT(DISTINCT ?agent) AS ?agents)
+        SELECT ?tier (COUNT(DISTINCT ?ri) AS ?records) (COUNT(*) AS ?grants)
+               (COUNT(DISTINCT ?agent) AS ?agents)
                (COUNT(DISTINCT ?space) AS ?spaces)
         WHERE {{ {STATE} GRAPH ?g {{
             ?ri a gen:RoleInstantiation ; npa:forSpace ?space ; npa:forAgent ?agent ;
@@ -47,8 +52,8 @@ QUERIES = {
         GROUP BY ?relation ORDER BY ?relation""",
     # Everything extracted from the network, whether or not it validates.
     "extracted_totals": """
-        SELECT (COUNT(*) AS ?instantiations) (COUNT(DISTINCT ?agent) AS ?agents)
-               (COUNT(DISTINCT ?space) AS ?spaces)
+        SELECT (COUNT(DISTINCT ?ri) AS ?records) (COUNT(*) AS ?grants)
+               (COUNT(DISTINCT ?agent) AS ?agents) (COUNT(DISTINCT ?space) AS ?spaces)
         WHERE { GRAPH npa:spacesGraph {
             ?ri a gen:RoleInstantiation ; npa:forSpace ?space ; npa:forAgent ?agent . } }""",
 }
