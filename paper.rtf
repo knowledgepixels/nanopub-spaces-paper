@@ -234,14 +234,20 @@ Table 1
 }}}
 ] is assumed as given.\sa180\par}
 {\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel2 \b \fs28 Resolution algorithm\par}
-{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Algorithm 1 as pseudo-code, computing the levels of {\field{\*\fldinst{HYPERLINK "#table-rules"}}{\fldrslt{\ul
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Algorithm 1 as pseudo-code, computing the rows of {\field{\*\fldinst{HYPERLINK "#table-rules"}}{\fldrslt{\ul
 Table 2
 }}}
- in order. Input: the set of records and the trust state. Output: for each Space, its recognized roles, sub-spaces, maintained resources and view displays.\par}
-{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Level 2 is only summarized below. Spell out its conditions: a sub-space link needs admins of both Spaces or falls back to the IRI prefix, an alias is not accepted for an IRI that has admins of its own, and presets attach several roles at once.\par}
+ from top to bottom, with attached roles and aliases after the admins. Input: the set of records and the trust state. Output: for each Space, its recognized roles, sub-spaces, maintained resources and view displays.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Attached roles and aliases are only summarized below. Spell out the conditions: an alias is not accepted for an IRI that has admins of its own, a preset attaches several roles at once, and a detachment follows latest-wins like a revocation. Sub-spaces and maintained resources do not affect who holds a role, so their conditions go into {\field{\*\fldinst{HYPERLINK "#structure"}}{\fldrslt{\ul
+Section 3.2
+}}}
+ and the "Recognized when" column of {\field{\*\fldinst{HYPERLINK "#table-layers"}}{\fldrslt{\ul
+Table 1
+}}}
+.\par}
 {\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Still to cover: pending accounts whose keys are not yet approved, and the separation of rival root definitions for the same IRI (a design remark, formerly P4).\par}
 {\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Say how the fixpoint is computed incrementally, when a full rebuild is needed, and what it costs.\par}
-{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Name the Nanopub Query version that implements the rules as stated here. It has to be a release after 1.31.0: four rule changes made while working out Section 4.2 are in or after that release. Check every row of {\field{\*\fldinst{HYPERLINK "#table-rules"}}{\fldrslt{\ul
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Name the Nanopub Query version that implements the rules as stated here. It has to be 1.31.1 or later: that release contains the last of the four rule changes made while working out Section 4.2. Confirm that all instances used in Section 6 run it. Check every row of {\field{\*\fldinst{HYPERLINK "#table-rules"}}{\fldrslt{\ul
 Table 2
 }}}
  against that version.\par}
@@ -253,10 +259,10 @@ Table 2
 4
 }}}
 ], which maps each approved signing key to an agent. Each record carries the key that signed it and a creation time that its signer states. We say that an agent {\i signs} a record if the trust state maps the key of the record to that agent. A signer can retract a record with a later record under the same key, and the rules ignore retracted records.\par}
-{\pard \ql \f0 \sa180 \li0 \fi0 We fix a Space with root definition {\f1 d}. The rules assign agents to four tiers, ordered admin > maintainer > member > observer, and build the state of the Space in six levels ({\field{\*\fldinst{HYPERLINK "#table-rules"}}{\fldrslt{\ul
+{\pard \ql \f0 \sa180 \li0 \fi0 We fix a Space with root definition {\f1 d}. The rules assign agents to four tiers, ordered admin > maintainer > member > observer, with the root admins as a subset of the admins ({\field{\*\fldinst{HYPERLINK "#table-rules"}}{\fldrslt{\ul
 Table 2
 }}}
-). A {\i grant} names a Space, an agent, and a role, and a {\i revocation} names the same three. Each role belongs to one tier. The record that defines a role fixes this tier, and the IRI of the role contains the hash of that record, so a later record cannot move the role to another tier. A grant or revocation {\i counts} if an agent from the respective column of {\field{\*\fldinst{HYPERLINK "#table-rules"}}{\fldrslt{\ul
+). A {\i grant} names a Space, an agent, and a role, and a {\i revocation} names the same three. Each role belongs to one tier. The admin role is built in. A role of another tier has to be {\i attached} to the Space by an admin before grants of it count, and an admin can detach it again. Admins can also declare further IRIs as aliases of the Space, and a grant of such a role can name the Space by any of these. The record that defines a role fixes its tier, and the IRI of the role contains the hash of that record, so a later record cannot move the role to another tier. A grant or revocation {\i counts} if an agent from the respective column of {\field{\*\fldinst{HYPERLINK "#table-rules"}}{\fldrslt{\ul
 Table 2
 }}}
  signs it. A grant is {\i live} if it counts and no revocation that counts has an equal or later creation time for the same Space, agent, and role.\par}
@@ -265,7 +271,7 @@ Table 2
 \clbrdrb\brdrs\cellx2160\clbrdrb\brdrs\cellx4320\clbrdrb\brdrs\cellx6480\clbrdrb\brdrs\cellx8640
 \trkeep\intbl
 {
-{{\pard\intbl \ql \f0 \sa0 \li0 \fi0 Level\par}
+{{\pard\intbl \ql \f0 \sa0 \li0 \fi0 Agents\par}
 \cell}
 {{\pard\intbl \ql \f0 \sa0 \li0 \fi0 Contains\par}
 \cell}
@@ -280,7 +286,7 @@ Table 2
 \cellx2160\cellx4320\cellx6480\cellx8640
 \trkeep\intbl
 {
-{{\pard\intbl \ql \f0 \sa0 \li0 \fi0 0 Root admins\par}
+{{\pard\intbl \ql \f0 \sa0 \li0 \fi0 Root admins\par}
 \cell}
 {{\pard\intbl \ql \f0 \sa0 \li0 \fi0 The admins named in {\f1 d}\par}
 \cell}
@@ -295,7 +301,7 @@ Table 2
 \cellx2160\cellx4320\cellx6480\cellx8640
 \trkeep\intbl
 {
-{{\pard\intbl \ql \f0 \sa0 \li0 \fi0 1 Admins\par}
+{{\pard\intbl \ql \f0 \sa0 \li0 \fi0 Admins\par}
 \cell}
 {{\pard\intbl \ql \f0 \sa0 \li0 \fi0 Root admins, and agents with a live admin grant\par}
 \cell}
@@ -310,22 +316,7 @@ Table 2
 \cellx2160\cellx4320\cellx6480\cellx8640
 \trkeep\intbl
 {
-{{\pard\intbl \ql \f0 \sa0 \li0 \fi0 2 Structure\par}
-\cell}
-{{\pard\intbl \ql \f0 \sa0 \li0 \fi0 Attached roles, aliases, sub-spaces, maintained resources\par}
-\cell}
-{{\pard\intbl \ql \f0 \sa0 \li0 \fi0 An admin\par}
-\cell}
-{{\pard\intbl \ql \f0 \sa0 \li0 \fi0 An admin\par}
-\cell}
-}
-\intbl\row}
-{
-\trowd \trgaph120
-\cellx2160\cellx4320\cellx6480\cellx8640
-\trkeep\intbl
-{
-{{\pard\intbl \ql \f0 \sa0 \li0 \fi0 3 Maintainers\par}
+{{\pard\intbl \ql \f0 \sa0 \li0 \fi0 Maintainers\par}
 \cell}
 {{\pard\intbl \ql \f0 \sa0 \li0 \fi0 Agents with a live grant of an attached maintainer role\par}
 \cell}
@@ -340,7 +331,7 @@ Table 2
 \cellx2160\cellx4320\cellx6480\cellx8640
 \trkeep\intbl
 {
-{{\pard\intbl \ql \f0 \sa0 \li0 \fi0 4 Members\par}
+{{\pard\intbl \ql \f0 \sa0 \li0 \fi0 Members\par}
 \cell}
 {{\pard\intbl \ql \f0 \sa0 \li0 \fi0 Agents with a live grant of an attached member role\par}
 \cell}
@@ -355,7 +346,7 @@ Table 2
 \cellx2160\cellx4320\cellx6480\cellx8640
 \trkeep\intbl
 {
-{{\pard\intbl \ql \f0 \sa0 \li0 \fi0 5 Observers\par}
+{{\pard\intbl \ql \f0 \sa0 \li0 \fi0 Observers\par}
 \cell}
 {{\pard\intbl \ql \f0 \sa0 \li0 \fi0 Agents with a live grant of an attached observer role\par}
 \cell}
@@ -365,8 +356,8 @@ Table 2
 \cell}
 }
 \intbl\row}
-{\pard \ql \f0 \sa180 \li0 \fi0 Table 2. The levels of the state of a Space. Each level refers only to the levels above it in the table, except level 1, which also refers to itself.\par}
-{\pard \ql \f0 \sa180 \li0 \fi0 Level 1 is the only recursive one: an admin can grant the admin role, so the set of admins is defined in terms of itself. We define it as the smallest set that contains the root admins and every agent with a live admin grant signed by a member of the set. A revocation of the admin role has to name the IRI of the Space itself and not an alias, and it has no effect on a root admin.\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 Table 2. The agents that the state of a Space recognizes. Each row refers only to the rows above it, except the admins, who also refer to themselves.\par}
+{\pard \ql \f0 \sa180 \li0 \fi0 The row of the admins is the only recursive one: an admin can grant the admin role, so the set of admins is defined in terms of itself. We define it as the smallest set that contains the root admins and every agent with a live admin grant signed by a member of the set. A grant or revocation of the admin role has to name the IRI of the Space itself and not an alias, and a revocation has no effect on a root admin.\par}
 {\pard \ql \f0 \sa180 \li0 \fi0 The rules evaluate authority on the current state and not at the creation time of a record. When an agent loses a role, the grants and revocations that this agent signed stop counting. A backdated record therefore gives its signer nothing: the record counts only while the signer holds the required role, whatever creation time it states.\par}
 {\pard \ql \f0 \sa180 \li0 \fi0 \outlinelevel2 \b \fs28 Properties\par}
 {\pard \ql \f0 \sa180 \li0 \fi0 We state three results about the rules of {\field{\*\fldinst{HYPERLINK "#resolution-algorithm"}}{\fldrslt{\ul
@@ -377,26 +368,26 @@ Section 6.3
 }}}
  tests the implementation against them.\par}
 {\pard \ql \f0 \sa180 \li0 \fi0 {\b Theorem 1} (Well-defined state). {\i For every set of records and every trust state, the rules determine exactly one state for each Space. This state depends on the set of records and not on the order in which the records arrive or are processed.}\par}
-{\pard \ql \f0 \sa180 \li0 \fi0 {\i Proof sketch.} Level 0 is read from {\f1 d}. In level 1, a revocation of the admin role counts if a root admin or the agent named signs it. Both conditions are settled by level 0 and the records, so whether an admin grant has been revoked does not depend on the set of admins. The rule that adds an agent with a live admin grant signed by an admin is therefore monotone: a larger set of admins never makes it add fewer agents. A monotone rule over a finite set of agents has exactly one smallest set that is closed under it, and iterating the rule from the root admins reaches this set after at most as many rounds as there are agents. Levels 2 to 5 are not recursive. Each of them refers only to the levels above it in {\field{\*\fldinst{HYPERLINK "#table-rules"}}{\fldrslt{\ul
+{\pard \ql \f0 \sa180 \li0 \fi0 {\i Proof sketch.} The root admins are read from {\f1 d}. A revocation of the admin role counts if a root admin or the agent named signs it. Both conditions are settled by the root admins and the records, so whether an admin grant has been revoked does not depend on the set of admins. The rule that adds an agent with a live admin grant signed by an admin is therefore monotone: a larger set of admins never makes it add fewer agents. A monotone rule over a finite set of agents has exactly one smallest set that is closed under it, and iterating the rule from the root admins reaches this set after at most as many rounds as there are agents. Nothing else is recursive. The attached roles and the aliases depend only on the admins. The maintainers, members, and observers each depend only on these and on the rows above them in {\field{\*\fldinst{HYPERLINK "#table-rules"}}{\fldrslt{\ul
 Table 2
 }}}
 , so they are determined one after the other. No rule refers to the arrival order. \u9633 ?\par}
 {\pard \ql \f0 \sa180 \li0 \fi0 The restriction on who can revoke an admin is necessary for this result. If every admin could revoke every other admin, the set of admins would depend on itself negatively. When two admins revoke each other, the records would then be consistent with two states, one for each admin that remains, and the rules could not choose between them.\par}
 {\pard \ql \f0 \sa180 \li0 \fi0 {\b Theorem 2} (Bounded authority). {\i Let {\f1 t} be the admin, maintainer, or member tier. Let {\f1 N} be a set of records, and let {\f1 M} be a set of further records, all signed by agents who hold no role of tier {\f1 t} or above in the state of {\f1 N}. Then every tier from {\f1 t} upwards has the same agents in the state of {\f1 N} \u8746 ? {\f1 M} as in the state of {\f1 N}.}\par}
-{\pard \ql \f0 \sa180 \li0 \fi0 {\i Proof sketch.} We go through the levels from the top. No agent can enter level 1: consider the first round of the iteration in which an agent outside the admins of {\f1 N} would be added. An agent who was added earlier, and who is therefore an admin in {\f1 N}, signs the grant, so the grant is in {\f1 N} and not in {\f1 M}, and it is live in {\f1 N} because {\f1 N} contains fewer revocations. The agent is then an admin in {\f1 N} already. No agent can leave level 1 either: a revocation counts only from a root admin or from the admin named, and a retraction only under the key of the signing admin, and none of these agents signs a record in {\f1 M}. Level 2 changes only through records of admins. For the maintainer and member tiers, {\field{\*\fldinst{HYPERLINK "#table-rules"}}{\fldrslt{\ul
+{\pard \ql \f0 \sa180 \li0 \fi0 {\i Proof sketch.} We go through {\field{\*\fldinst{HYPERLINK "#table-rules"}}{\fldrslt{\ul
 Table 2
 }}}
- shows that a grant counts only from an agent of a higher tier, and a revocation only from an agent of a higher tier or from the holder. The same argument applies to each of them in turn. \u9633 ?\par}
+ from the top. No agent can become an admin: consider the first round of the iteration in which an agent outside the admins of {\f1 N} would be added. An agent who was added earlier, and who is therefore an admin in {\f1 N}, signs the grant, so the grant is in {\f1 N} and not in {\f1 M}, and it is live in {\f1 N} because {\f1 N} contains fewer revocations. The agent is then an admin in {\f1 N} already. No admin can be removed either: a revocation counts only from a root admin or from the admin named, and a retraction only under the key of the signing admin, and none of these agents signs a record in {\f1 M}. The attached roles and the aliases change only through records of admins. For the maintainer and member tiers, a grant counts only from an agent of a higher tier, and a revocation only from an agent of a higher tier or from the holder. The same argument applies to each of them in turn. \u9633 ?\par}
 {\pard \ql \f0 \sa180 \li0 \fi0 Two consequences follow. An agent can change its own tier in one way only, by giving up its role, with the exception of admins, who can appoint further admins. An agent without any role can change only whether it is an observer itself.\par}
 {\pard \ql \f0 \sa180 \li0 \fi0 {\b Theorem 3} (Founder control). {\i Let {\f1 r} be a root admin of a Space with root definition {\f1 d}. (a) The agent {\f1 r} is an admin in the state of every set of records in which {\f1 d} is not retracted. (b) For every such set {\f1 N} and every agent {\f1 b} who is not a root admin, there is a finite set {\f1 M} of records signed by {\f1 r} such that {\f1 b} holds no role above the observer tier in the state of {\f1 N} \u8746 ? {\f1 M}.}\par}
-{\pard \ql \f0 \sa180 \li0 \fi0 {\i Proof sketch.} Part (a) holds by the rules: level 1 contains the root admins, and no revocation applies to them. For part (b), {\f1 M} contains one revocation for each role above the observer tier that names {\f1 b} in a grant in {\f1 N}. Each revocation states a creation time that is not earlier than any of these grants. By part (a), {\f1 r} is an admin, and {\field{\*\fldinst{HYPERLINK "#table-rules"}}{\fldrslt{\ul
+{\pard \ql \f0 \sa180 \li0 \fi0 {\i Proof sketch.} Part (a) holds by the rules: the root admins are admins, and no revocation applies to them. For part (b), {\f1 M} contains one revocation for each role above the observer tier that names {\f1 b} in a grant in {\f1 N}. Each revocation states a creation time that is not earlier than any of these grants. By part (a), {\f1 r} is an admin, and {\field{\*\fldinst{HYPERLINK "#table-rules"}}{\fldrslt{\ul
 Table 2
 }}}
  lets a root admin revoke at every tier. No grant of such a role to {\f1 b} is live in {\f1 N} \u8746 ? {\f1 M}, and {\f1 M} contains no grant. \u9633 ?\par}
 {\pard \ql \f0 \sa180 \li0 \fi0 Theorem 3 has three limits. First, the signer states the creation time. A grant dated far in the future loses only against a revocation with an equal or later date, so {\f1 r} has to state such a date as well or has to remove the agent who signed the grant. Second, the result holds for a given set of records. An agent with the required role can sign a new grant afterwards, and {\f1 r} can answer again, but two root admins who disagree can undo the records of each other without end. The rules treat the founders of a Space as equals and do not settle a conflict among them. Third, the observer tier is excluded, because every agent can declare itself an observer.\par}
 {\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Theorem 3 (a): the signer of {\f1 d} can retract it, and need not be a root admin. Trace what the rules and the implementation do in that case and when a later definition update exists, and reword "in which {\f1 d} is not retracted" accordingly.\par}
 {\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Decide whether the paper should say that the proof of Theorem 1 led to rule changes: an earlier version let every admin revoke every admin and matched revocations through aliases, and both broke the layering.\par}
-{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Decide whether full proofs go into the supplemental material. The sketches leave out the trust state approval of keys and the exact conditions of level 2.\par}
+{\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Decide whether full proofs go into the supplemental material. The sketches leave out the trust state approval of keys and the exact conditions for attached roles and aliases.\par}
 {\pard \ql \f0 \sa0 \li360 \fi-360 \bullet \tx360\tab Length: this subsection and {\field{\*\fldinst{HYPERLINK "#table-rules"}}{\fldrslt{\ul
 Table 2
 }}}
