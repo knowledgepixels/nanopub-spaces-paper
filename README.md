@@ -16,6 +16,7 @@ Read from the [ESWC 2027 site](https://2027.eswc-conferences.org/) on 2026-11-25
 - **`index.html`**: the paper itself, always the latest version. Open it in a browser to read it, and edit it in dokieli to write.
 - **`paper.pdf`**: `index.html` rendered to PDF by `scripts/make-pdf.sh`.
 - **`paper.rtf`**: `index.html` rendered to RTF by `scripts/make-rtf.sh`, for co-authors who want Word.
+- **`supplement.md`**: details of the evaluation that the paper gives only in summary (the full replay experiment with its table, and the longer versions of Sections 6.2 to 6.4). It belongs to the supplemental material.
 - **`README.md`**: this file.
 - **`.gitignore`**: local ignore rules. `local/` is ignored and meant for working material such as reviews and submission forms.
 
