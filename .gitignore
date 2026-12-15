@@ -1,3 +1,9 @@
 __pycache__/
 *.pyc
 /local
+
+# Replay experiment: runs that merged-a13c28f/ reproduces, and runs with an older harness
+/analysis/data/2026-12-14/experiment/results/fix/
+/analysis/data/2026-12-14/experiment/results/fix2/
+/analysis/data/2026-12-14/experiment/results/fix3/
+/analysis/data/2026-12-14/experiment/results/first-pass/

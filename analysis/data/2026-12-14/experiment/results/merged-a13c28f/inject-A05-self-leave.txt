@@ -1,0 +1,16 @@
+class	A05-self-leave
+injected_records	1223
+rebuild_flag_after_incremental	true
+incremental_vs_scratch_triples_missing	91
+incremental_vs_scratch_triples_extra	407
+after_rebuild_vs_scratch_triples_missing	0
+after_rebuild_vs_scratch_triples_extra	0
+role	lost=1223	gained_existing=0	gained_mixed=0	gained_synthetic=0	incremental_missing=12	incremental_extra=0
+attachedRole	lost=20	gained_existing=0	gained_mixed=0	gained_synthetic=0	incremental_missing=0	incremental_extra=20
+alias	lost=3	gained_existing=0	gained_mixed=0	gained_synthetic=0	incremental_missing=0	incremental_extra=3
+subSpace	lost=4	gained_existing=0	gained_mixed=0	gained_synthetic=0	incremental_missing=0	incremental_extra=4
+maintainedResource	lost=24	gained_existing=0	gained_mixed=0	gained_synthetic=0	incremental_missing=0	incremental_extra=24
+governingRef	lost=12	gained_existing=0	gained_mixed=0	gained_synthetic=0	incremental_missing=0	incremental_extra=12
+presetAssignment	lost=2	gained_existing=0	gained_mixed=0	gained_synthetic=0	incremental_missing=0	incremental_extra=2
+pendingAccount	lost=0	gained_existing=0	gained_mixed=0	gained_synthetic=0	incremental_missing=0	incremental_extra=0
+seconds	253.6

@@ -1,0 +1,12 @@
+Nanopub-Query-Version: 1.31.2
+Nanopub-Query-Status: READY
+Nanopub-Query-Registry-Url: http://nanopub-registry:9292/
+Nanopub-Query-Registry-Setup-Id: 8388501221016535936
+Nanopub-Query-Load-Counter: 119376
+Nanopub-Query-Registry-Coverage-Types: all
+Nanopub-Query-Registry-Coverage-Agents: viaSetting
+Nanopub-Query-Registry-Test-Instance: false
+Nanopub-Query-Registry-Nanopub-Count: 119376
+Nanopub-Query-Loaded-Nanopub-Count: 119376
+Nanopub-Query-Loaded-Nanopub-Checksum: mC3QGQP6jm3-mW_YyyKfHffbCvUNpR_F6qpSTvgCL-U
+Nanopub-Query-Loader-Last-Success-Age-Seconds: 3

@@ -1,0 +1,208 @@
+{
+ "views": {
+  "view_nanopublications": 1839,
+  "not_retracted_or_superseded": 580,
+  "distinct_views_counting_versions_once": 485,
+  "keys_that_signed_one": 15,
+  "by_type": {
+   "TabularView": 428,
+   "ListView": 58,
+   "SvgView": 22,
+   "PlainParagraphView": 19,
+   "NanopubSetView": 11,
+   "HeaderView": 11,
+   "QueryFormView": 10,
+   "ItemListView": 10,
+   "NetworkView": 8,
+   "ThreadView": 3,
+   "MapView": 2,
+   "(none stated)": 1
+  },
+  "with_a_query": 569,
+  "distinct_queries_used": 524,
+  "with_at_least_one_action": 250,
+  "actions": 425,
+  "actions_that_open_a_template": 419,
+  "distinct_templates_opened_by_actions": 199
+ },
+ "view_displays": {
+  "display_nanopublications": 2231,
+  "not_retracted_or_superseded": 1940,
+  "for": {
+   "an agent": 210,
+   "a maintained resource": 459,
+   "a Space": 1204,
+   "something else": 67
+  },
+  "signed_by_an_admin_or_maintainer_of_the_space": 1659,
+  "for_a_space_or_maintained_resource_but_signed_by_somebody_else": 4,
+  "views_shown_on_pages_after_latest_wins": 1202,
+  "spaces_with_a_view_of_their_own": 241,
+  "maintained_resources_with_a_view_of_their_own": 69,
+  "views_per_space": {
+   "n": 241,
+   "sum": 909,
+   "min": 1,
+   "median": 3,
+   "mean": 3.77,
+   "max": 33
+  }
+ },
+ "presets": {
+  "preset_declarations": 23,
+  "assignments_found": 334,
+  "assignments_in_effect": 159,
+  "spaces_or_resources_with_a_preset": 108,
+  "spaces_with_a_preset": 107,
+  "presets_in_use": 16,
+  "presets_used_by_more_than_one_space": 11,
+  "use_of_the_most_used_presets": [
+   30,
+   27,
+   25,
+   21,
+   20
+  ]
+ },
+ "queries": {
+  "query_nanopublications": 2118,
+  "not_retracted_or_superseded": 817,
+  "keys_that_signed_one": 24,
+  "used_by_a_view": 524,
+  "used_by_more_than_one_view": 17
+ },
+ "templates": {
+  "template_nanopublications": 3579,
+  "not_retracted_or_superseded": 857,
+  "keys_that_signed_one": 70,
+  "templates_named_by_at_least_one_nanopublication": 1417,
+  "nanopublications_created_from_a_template": 49377,
+  "nanopublications_in_the_network": 119376,
+  "keys_in_the_network": 1820,
+  "templates_used_by_more_than_one_key": 625,
+  "templates_used_by_more_than_five_keys": 186
+ },
+ "loop": {
+  "views_not_retracted": 581,
+  "of_these_with_an_action": 250,
+  "actions": 425,
+  "actions_that_open_a_template": 419,
+  "templates_opened_by_actions": 199,
+  "nanopublications_created_from_exactly_these_template_versions": 9747,
+  "nanopublications_created_from_any_version_of_these_templates": 21138
+ },
+ "governed_definitions": {
+  "views": {
+   "versions_not_retracted": 197,
+   "definitions": 156,
+   "governing_spaces": 19,
+   "versions_signed_by_a_role_holder_of_the_governing_space": 195,
+   "versions_whose_identity_the_governing_space_lists_as_maintained": 187,
+   "versions_per_definition": {
+    "n": 157,
+    "sum": 427,
+    "min": 1,
+    "median": 2,
+    "mean": 2.72,
+    "max": 15
+   },
+   "definitions_with_more_than_one_version": 95,
+   "keys_per_definition": {
+    "n": 157,
+    "sum": 183,
+    "min": 1,
+    "median": 1,
+    "mean": 1.17,
+    "max": 3
+   },
+   "definitions_signed_by_more_than_one_key": 21
+  },
+  "templates": {
+   "versions_not_retracted": 211,
+   "definitions": 91,
+   "governing_spaces": 20,
+   "versions_signed_by_a_role_holder_of_the_governing_space": 211,
+   "versions_whose_identity_the_governing_space_lists_as_maintained": 152,
+   "versions_per_definition": {
+    "n": 98,
+    "sum": 376,
+    "min": 1,
+    "median": 2.0,
+    "mean": 3.84,
+    "max": 47
+   },
+   "definitions_with_more_than_one_version": 65,
+   "keys_per_definition": {
+    "n": 98,
+    "sum": 120,
+    "min": 1,
+    "median": 1.0,
+    "mean": 1.22,
+    "max": 4
+   },
+   "definitions_signed_by_more_than_one_key": 20
+  },
+  "queries": {
+   "versions_not_retracted": 0,
+   "definitions": 0,
+   "governing_spaces": 0,
+   "versions_signed_by_a_role_holder_of_the_governing_space": 0,
+   "versions_whose_identity_the_governing_space_lists_as_maintained": 0,
+   "versions_per_definition": {
+    "n": 0
+   },
+   "definitions_with_more_than_one_version": 0,
+   "keys_per_definition": {
+    "n": 0
+   },
+   "definitions_signed_by_more_than_one_key": 0
+  },
+  "governing_spaces_in_all": 23,
+  "of_these_defined_spaces": 23
+ },
+ "reuse": {
+  "views_shown_through_displays": 383,
+  "of_these_shown_in_more_than_one_space": 114,
+  "of_these_shown_in_a_space_where_their_author_holds_no_role": 42,
+  "max_spaces_showing_one_view": 84,
+  "queries_used_by_more_than_one_view": 17,
+  "templates_used_by_more_than_one_key": 625,
+  "spaces_with_a_preset": 107,
+  "presets_used_by_more_than_one_space": 11
+ },
+ "layers_per_space": {
+  "spaces": 314,
+  "by_number_of_structure_membership_presentation": {
+   "0": 2,
+   "1": 11,
+   "2": 72,
+   "3": 229
+  },
+  "with_structure_beyond_the_definition": 242,
+  "with_membership": 312,
+  "with_attached_roles": 253,
+  "with_presentation": 288,
+  "with_views_of_their_own": 241,
+  "with_a_preset": 107,
+  "governing_a_view_template_or_query": 23,
+  "by_number_of_these_four": {
+   "0": 2,
+   "1": 11,
+   "2": 72,
+   "3": 206,
+   "4": 23
+  },
+  "without_test_spaces": {
+   "spaces": 300,
+   "with_membership": 299,
+   "with_presentation": 278,
+   "by_number_of_these_four": {
+    "0": 1,
+    "1": 9,
+    "2": 69,
+    "3": 198,
+    "4": 23
+   }
+  }
+ }
+}

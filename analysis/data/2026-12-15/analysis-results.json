@@ -1,0 +1,426 @@
+{
+ "units": {
+  "nanopublications_with_space_records": 4882,
+  "nanopublications_in_spaces_repo": 5040,
+  "invalidations": 614,
+  "space_refs": 440,
+  "space_iris": 354,
+  "space_refs_in_effect": 329,
+  "space_iris_in_effect": 314,
+  "space_iris_withdrawn": 40,
+  "definition_records": 554,
+  "grant_records_found": 3725,
+  "grants_found": 4635,
+  "agents_in_found_grants": 1317,
+  "approved_accounts": 941,
+  "approved_agents": 835,
+  "pending_accounts": 399,
+  "state_triples": 44265
+ },
+ "state": {
+  "grant_records_recognized": 2175,
+  "role_rows": 2317,
+  "grants_recognized": 2558,
+  "grants_recognized_per_space": 2558,
+  "role_entries": 2265,
+  "agents_with_a_role": 831,
+  "spaces_with_a_role_holder": 312,
+  "spaces_with_an_admin": 312,
+  "by_tier": {
+   "AdminRole": {
+    "grants": 924,
+    "agents": 104,
+    "spaces": 312
+   },
+   "MaintainerRole": {
+    "grants": 20,
+    "agents": 18,
+    "spaces": 16
+   },
+   "MemberRole": {
+    "grants": 798,
+    "agents": 622,
+    "spaces": 84
+   },
+   "ObserverRole": {
+    "grants": 1003,
+    "agents": 220,
+    "spaces": 147
+   }
+  }
+ },
+ "funnel": {
+  "recognized": 2558,
+  "retracted or superseded by its signer": 545,
+  "names an IRI for which no Space is defined": 1021,
+  "Space has no recognized admin": 17,
+  "role is not attached to the Space": 37,
+  "key of the signer is not approved": 87,
+  "agent already holds the role through another record": 22,
+  "signer holds no role in the Space": 1,
+  "signer holds a role that is too low": 346,
+  "revoked": 1,
+  "total": 4635
+ },
+ "signers_of_recognized_grants": {
+  "AdminRole": {
+   "a root admin": 801,
+   "another admin": 15
+  },
+  "MaintainerRole": {
+   "a root admin": 18
+  },
+  "MemberRole": {
+   "a root admin": 793,
+   "another admin": 5
+  },
+  "ObserverRole": {
+   "the agent named": 881,
+   "a root admin": 45
+  },
+  "all": {
+   "a root admin": 1657,
+   "another admin": 20,
+   "the agent named": 881
+  }
+ },
+ "definitions": {
+  "definition_records": 554,
+  "root_definitions": 439,
+  "later_definitions_for_an_existing_ref": 115,
+  "of_these_signed_with_the_key_of_the_root_definition": 89,
+  "refs": 440,
+  "iris": 354,
+  "refs_in_effect": 329,
+  "iris_in_effect": 314,
+  "iris_with_more_than_one_ref_in_effect": 11,
+  "withdrawn_iris_with_a_role_holder": 0,
+  "iris_with_more_than_one_ref": 50,
+  "of_these_all_refs_signed_with_one_key": 38,
+  "of_these_signed_with_different_keys": 12,
+  "refs_whose_root_definition_is_retracted": 173,
+  "iris_with_more_than_one_ref_not_retracted": 12,
+  "iris_with_more_than_one_ref_holding_roles": 11,
+  "max_refs_for_one_iri": 5
+ },
+ "revocations": {
+  "role_revocations": 1,
+  "role_detachments": 6,
+  "retractions_and_supersessions": 614,
+  "space_record_nanopublications_retracted_or_superseded": 574
+ },
+ "pending_accounts": {
+  "accounts": 399,
+  "agents": 269,
+  "agents_who_also_have_an_approved_account": 0,
+  "agents_holding_a_role": 4,
+  "role_rows_resting_on_a_pending_account": 3
+ },
+ "spaces_by_type": {
+  "Event": 198,
+  "Group": 29,
+  "Community": 29,
+  "Project": 28,
+  "Outlet": 7,
+  "Program": 7,
+  "Organization": 6,
+  "Alliance": 5,
+  "(several)": 2,
+  "Initiative": 2,
+  "Campaign": 1
+ },
+ "all_types_seen": {
+  "Event": 198,
+  "conference-ontology.owl#Workshop": 31,
+  "Group": 30,
+  "Community": 30,
+  "Project": 29,
+  "conference-ontology.owl#Tutorial": 22,
+  "conference-ontology.owl#Session": 7,
+  "Organization": 7,
+  "Outlet": 7,
+  "Program": 7,
+  "3PFF-Training": 6,
+  "Virtual-Event": 6,
+  "3PFF-event": 6,
+  "Alliance": 5,
+  "FAIR-Awareness": 4,
+  "Initiative": 2,
+  "FIP-Event": 2,
+  "Campaign": 1
+ },
+ "sub_spaces": {
+  "links": 188,
+  "links_declared": 45,
+  "links_derived_from_iris_only": 143,
+  "links_with_a_withdrawn_space": 16,
+  "spaces_in_a_tree": 213,
+  "spaces_outside_any_tree": 101,
+  "withdrawn_spaces_in_a_tree": 0,
+  "trees": 25,
+  "largest_trees": [
+   46,
+   41,
+   19,
+   16,
+   14
+  ],
+  "tree_sizes": {
+   "n": 25,
+   "sum": 213,
+   "min": 2,
+   "median": 4,
+   "mean": 8.52,
+   "max": 46
+  },
+  "spaces_by_depth": {
+   "0": 126,
+   "1": 113,
+   "2": 44,
+   "3": 31
+  },
+  "max_direct_sub_spaces": 40,
+  "spaces_with_more_than_one_parent": 0
+ },
+ "maintained_resources": {
+  "resources": 320,
+  "spaces_with_one": 50,
+  "per_space": {
+   "n": 50,
+   "sum": 322,
+   "min": 1,
+   "median": 1.0,
+   "mean": 6.44,
+   "max": 45
+  }
+ },
+ "concentration": {
+  "admins": 104,
+  "spaces_with_an_admin": 312,
+  "admins_per_space": {
+   "n": 312,
+   "sum": 742,
+   "min": 1,
+   "median": 2.0,
+   "mean": 2.38,
+   "max": 12
+  },
+  "spaces_with_one_admin": 87,
+  "spaces_per_admin": {
+   "n": 104,
+   "sum": 742,
+   "min": 1,
+   "median": 1.0,
+   "mean": 7.13,
+   "max": 242
+  },
+  "admins_of_one_space": 65,
+  "spaces_of_the_five_most_active_admins": [
+   242,
+   119,
+   56,
+   53,
+   41
+  ],
+  "spaces_with_one_of_the_five_as_admin": 298,
+  "spaces_with_only_the_five_as_admins": 176,
+  "spaces_with_the_most_active_admin": 242,
+  "spaces_with_only_the_most_active_admin": 24,
+  "given_group": {
+   "agents": 3,
+   "rank_among_admins_by_spaces": [
+    1,
+    2,
+    3
+   ],
+   "spaces_with_one_of_them_as_admin": 292,
+   "spaces_with_only_them_as_admins": 119,
+   "spaces_with_an_admin_outside_the_group": 193,
+   "spaces_with_no_admin_from_the_group": 20,
+   "admins_outside_the_group": 101,
+   "spaces_where_they_hold_any_role": 297,
+   "spaces_with_a_role_holder_outside_the_group": 240,
+   "root_definitions_not_retracted_signed_by_them": 191,
+   "agents_with_a_role_outside_the_group": 828
+  },
+  "keys_that_signed_a_root_definition_not_retracted": 28,
+  "root_definitions_of_the_five_most_active_keys": [
+   75,
+   48,
+   27,
+   25,
+   20
+  ],
+  "root_definitions_not_retracted": 267
+ },
+ "agents_per_space": {
+  "all_tiers": {
+   "n": 312,
+   "sum": 1958,
+   "min": 1,
+   "median": 4.0,
+   "mean": 6.28,
+   "max": 106
+  },
+  "AdminRole": {
+   "n": 312,
+   "sum": 742,
+   "min": 1,
+   "median": 2.0,
+   "mean": 2.38,
+   "max": 12
+  },
+  "MaintainerRole": {
+   "n": 16,
+   "sum": 18,
+   "min": 1,
+   "median": 1.0,
+   "mean": 1.12,
+   "max": 3
+  },
+  "MemberRole": {
+   "n": 84,
+   "sum": 783,
+   "min": 1,
+   "median": 3.0,
+   "mean": 9.32,
+   "max": 96
+  },
+  "ObserverRole": {
+   "n": 147,
+   "sum": 722,
+   "min": 1,
+   "median": 3,
+   "mean": 4.91,
+   "max": 30
+  }
+ },
+ "spaces_per_agent": {
+  "agents": 831,
+  "dist": {
+   "n": 831,
+   "sum": 1958,
+   "min": 1,
+   "median": 1,
+   "mean": 2.36,
+   "max": 251
+  },
+  "agents_in_more_than_one_space": 202
+ },
+ "largest_spaces": [
+  {
+   "agents": 106,
+   "space": "https://w3id.org/spaces/semantics/2026-eu",
+   "label": "SEMANTiCS 2026"
+  },
+  {
+   "agents": 76,
+   "space": "https://w3id.org/spaces/iswc/2026",
+   "label": "25th International Semantic Web Conference (ISWC) 2026"
+  },
+  {
+   "agents": 54,
+   "space": "https://w3id.org/spaces/FAIR-Implementation-Space",
+   "label": "FAIR Implementation Space"
+  },
+  {
+   "agents": 47,
+   "space": "https://w3id.org/spaces/iswc/2026/sci-k",
+   "label": "6th International Workshop on Scientific Knowledge Representation, Discovery, and Assessment (Sci-K 2026)"
+  },
+  {
+   "agents": 33,
+   "space": "https://w3id.org/spaces/iswc/2026/om",
+   "label": "21st International Workshop on Ontology Matching (OM-2026)"
+  },
+  {
+   "agents": 31,
+   "space": "https://w3id.org/spaces/fdo-conference-2026",
+   "label": "3rd FAIR Digital Objects Conference"
+  },
+  {
+   "agents": 28,
+   "space": "https://w3id.org/spaces/iswc/2026/swodch",
+   "label": "6th International Workshop on Semantic Web and Ontology Design for Cultural Heritage, SWODCH 2026"
+  },
+  {
+   "agents": 28,
+   "space": "https://w3id.org/spaces/iswc/2026/semats",
+   "label": "SeMatS 2026 Third International Workshop on Semantic Materials Science: Harnessing the Power of Semantic Web Technologies in Materials Science"
+  },
+  {
+   "agents": 28,
+   "space": "https://w3id.org/spaces/iswc/2026/dmkg",
+   "label": "2nd International Workshop on Data Management for Knowledge Graphs (DMKG 2026)"
+  },
+  {
+   "agents": 27,
+   "space": "https://w3id.org/spaces/iswc/2026/glow",
+   "label": "Graph-Enhanced LLMs for Trustworthy Web Data Management"
+  }
+ ],
+ "test_spaces": {
+  "test_spaces": 14,
+  "other_spaces": 300,
+  "with_a_role_holder": {
+   "test": 13,
+   "other": 299
+  },
+  "role_entries": {
+   "test": 34,
+   "other": 2231
+  },
+  "agents_with_a_role": {
+   "test": 10,
+   "other": 826,
+   "only_in_test_spaces": 5
+  },
+  "grants_found": {
+   "test": 407,
+   "other": 3012
+  },
+  "unrecognized_grants_in_test_spaces": {
+   "retracted or superseded by its signer": 21,
+   "Space has no recognized admin": 1,
+   "signer holds no role in the Space": 1,
+   "agent already holds the role through another record": 1,
+   "signer holds a role that is too low": 346,
+   "key of the signer is not approved": 1
+  },
+  "admins_per_space_without_test": {
+   "n": 299,
+   "sum": 721,
+   "min": 1,
+   "median": 2,
+   "mean": 2.41,
+   "max": 12
+  },
+  "agents_per_space_without_test": {
+   "n": 299,
+   "sum": 1929,
+   "min": 1,
+   "median": 4,
+   "mean": 6.45,
+   "max": 106
+  },
+  "spaces_with_the_most_active_admin_without_test": 230,
+  "spaces_with_an_admin_without_test": 299,
+  "spaces_with_only_the_five_as_admins_without_test": 168
+ },
+ "growth": {
+  "first_month": "2025-05",
+  "last_month": "2026-12",
+  "by_year": {
+   "2025": {
+    "spaces": 38,
+    "grants": 165,
+    "agents": 50
+   },
+   "2026": {
+    "spaces": 276,
+    "grants": 2100,
+    "agents": 781
+   }
+  }
+ }
+}

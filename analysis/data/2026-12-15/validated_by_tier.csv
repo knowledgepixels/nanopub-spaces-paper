@@ -1,0 +1,5 @@
+tier,records,grants,agents,spaces
+https://w3id.org/kpxl/gen/terms/AdminRole,503,924,104,312
+https://w3id.org/kpxl/gen/terms/MaintainerRole,20,20,18,16
+https://w3id.org/kpxl/gen/terms/MemberRole,798,798,622,84
+https://w3id.org/kpxl/gen/terms/ObserverRole,996,1013,220,148

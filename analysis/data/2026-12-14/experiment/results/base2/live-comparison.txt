@@ -1,0 +1,4 @@
+live_state_graph	6fc9e04a9e132c857c255131c220cf08af7b9f593ea33f2438dabccfd773fe53_5033
+live_triples	44247
+in_reference_not_live	0
+in_live_not_reference	0

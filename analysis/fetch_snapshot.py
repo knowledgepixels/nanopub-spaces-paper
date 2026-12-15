@@ -58,6 +58,21 @@ QUERIES = {
             ?ri a gen:RoleInstantiation ; npa:forSpace ?space ; npa:forAgent ?agent . } }""",
 }
 
+# Label and type of each Space, from the assertions of the nanopublications that
+# define Spaces. Runs against the full repo, not the spaces repo.
+SPACE_DEFINITIONS = """
+PREFIX gen: <https://w3id.org/kpxl/gen/terms/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX np: <http://www.nanopub.org/nschema#>
+PREFIX npa: <http://purl.org/nanopub/admin/>
+PREFIX npx: <http://purl.org/nanopub/x/>
+PREFIX dct: <http://purl.org/dc/terms/>
+SELECT ?space ?np ?label ?type ?created WHERE {
+  GRAPH npa:graph { ?np npx:hasNanopubType gen:Space ; np:hasAssertion ?a ; dct:created ?created . }
+  GRAPH ?a { ?space a gen:Space .
+    OPTIONAL { ?space rdfs:label ?label }
+    OPTIONAL { ?space a ?type FILTER(?type != gen:Space) } } }"""
+
 HEADERS = (
     "Nanopub-Query-Version",
     "Nanopub-Query-Status",
@@ -103,6 +118,12 @@ def main():
             csv = r.read().decode("utf-8").replace("\r\n", "\n")
         (out / f"{name}.csv").write_text(csv, encoding="utf-8")
         print(f"== {name}\n{csv}")
+
+    url = host + "/repo/full?" + urllib.parse.urlencode({"query": SPACE_DEFINITIONS})
+    with get(url, accept="text/csv") as r:
+        csv = r.read().decode("utf-8").replace("\r\n", "\n")
+    (out / "space_defs.csv").write_text(csv, encoding="utf-8")
+    print(f"== space_defs: {csv.count(chr(10)) - 1} rows")
 
     (out / "instance.json").write_text(json.dumps(instance, indent=1) + "\n", encoding="utf-8")
     print(json.dumps(instance, indent=1))
