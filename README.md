@@ -30,6 +30,8 @@ Read from the [ESWC 2027 site](https://2027.eswc-conferences.org/) on 2026-11-25
   - `make-pdf.sh`: writes `paper.pdf` (A4).
   - `make-rtf.sh`: writes `paper.rtf`.
   - `renumber.py`: numbers the references by their position in the list and rewrites all citations, and sets the numbers in the links to tables, figures and listings. Run it after adding or moving any of these.
+  - `make-space-figure.py`: writes `media/images/space-page.png`, the screenshot of the page of the example Space (Fig. 2) with numbered marks. It takes the screenshot from the live page with `capture-page.mjs`, keeps the part down to the first rows of the agenda, and can cover a name with `--mask "name"` (such names are not stored in the script). Needs Node 22 or later, Chrome and Pillow.
+  - `capture-page.mjs`: captures a web page with headless Chrome as a PNG, together with a JSON file that holds the position of every text and image on it.
 - **`analysis/`**: the scripts and snapshot data behind the counts in the paper.
   - `fetch_snapshot.py`: queries the `spaces` repository of one Nanopub Query instance and writes the results to `analysis/data/<date>/`, together with the instance's version, load counter and checksum (`instance.json`).
   - `export_experiment_input.sh`: exports everything the authority resolver reads (extracted records, their load data, the trust state, the introductions) and the state it derived, to `data/<date>/experiment/`. This is the input of the replay experiment and of `analyze_snapshot.py`.

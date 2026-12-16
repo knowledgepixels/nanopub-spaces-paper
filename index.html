@@ -113,10 +113,11 @@
             <h2 property="schema:name">The Spaces Model</h2>
             <div datatype="rdf:HTML" property="schema:description">
               <ul class="todo-list">
-                <li><mark class="todo">The running example (a workshop <code>ex:workshop</code> with the organizer Alice) is made up, so that it identifies nobody. Replace it if a Space of a third party is preferred.</mark></li>
-                <li><mark class="todo"><a href="#figure-layers">Fig. 1</a> is a new drawing (<code>media/images/space-layers.svg</code>). The third column of <a href="#table-layers">Table 1</a> is new and takes the place of the privilege matrix of the concept page. Check the entries against the implementation.</mark></li>
+                <li><mark class="todo">The running example is a real Space, <code>https://w3id.org/spaces/nanopub/nanosessions/session36</code>, with a screenshot of its page (<a href="#figure-page">Fig. 2</a>) and its records (<a href="#listing-records">Listing 1</a>, <a href="#listing-view">Listing 2</a>). It was chosen because its page is short and still shows a chain of parent Spaces, admins, self-declared roles, an action, and content. It has no role on the maintainer or member tier, which the larger workshop Spaces have. The screenshot shows the names of all three authors among the admins and participants and covers none of them. The agent identifiers in <a href="#listing-records">Listing 1</a> are shortened. Check that this is acceptable under double-anonymous review.</mark></li>
+                <li><mark class="todo">The screenshot is made with <code>scripts/make-space-figure.py</code> from the live page, so it changes when the page changes. The option <code>--mask "name"</code> covers a name and the picture in front of it.</mark></li>
+                <li><mark class="todo"><a href="#figure-layers">Fig. 1</a> is now a diagram of the kinds of records and their relations (<code>media/images/space-layers.svg</code>). It leaves out revocations, aliases, and view displays on resources. Check the relations, in particular that the six blue arrows are the ones that need authority. The third column of <a href="#table-layers">Table 1</a> takes the place of the privilege matrix of the concept page. Check its entries against the implementation.</mark></li>
               </ul>
-              <p>A Space is a public representation of a collaborative unit, such as a research group, a project, a community, or an event. It is identified by an IRI and anchored in a <em>root definition</em>, which is the nanopublication that first defines it. Everything else that belongs to a Space is published as further nanopublications on four layers (<a href="#table-layers">Table 1</a>), which depend on each other as shown in <a href="#figure-layers">Fig. 1</a>. As a running example, we use a hypothetical workshop <code>ex:workshop</code> that the agent Alice organizes.</p>
+              <p>A Space is a public representation of a collaborative unit, such as a research group, a project, a community, or an event. It is identified by an IRI and anchored in a <em>root definition</em>, which is the nanopublication that first defines it. Everything else that belongs to a Space is published as further nanopublications on four layers (<a href="#table-layers">Table 1</a>), and <a href="#figure-layers">Fig. 1</a> shows how the records of these layers relate to each other. As a running example, we use the Space of an online meeting that a community held in November 2026 as part of a series. <a href="#figure-page">Fig. 2</a> shows the page of this Space with numbered marks, and <a href="#listing-records">Listing 1</a> shows the main records behind it.</p>
               <table id="table-layers">
                 <caption>The four layers of a Space, each of which is published as nanopublications. The last column states whose records count.</caption>
                 <thead>
@@ -125,13 +126,13 @@
                 <tbody>
                   <tr><td>Structure</td><td>Root definition, sub-spaces, maintained resources</td><td>Any agent for a root definition, an admin for the rest</td></tr>
                   <tr><td>Membership</td><td>Roles, role grants, revocations</td><td>An agent of the tier that <a href="#table-rules">Table 2</a> requires</td></tr>
-                  <tr><td>Presentation</td><td>Queries, views, view displays, presets</td><td>An admin or maintainer for a display, a member or above for a governed version</td></tr>
+                  <tr><td>Presentation</td><td>Queries, views, view displays, presets, templates</td><td>An admin or maintainer for a display, a member or above for a governed version</td></tr>
                   <tr><td>Content</td><td>Any nanopublication, typically created through templates</td><td>Any agent, and the queries decide what is shown</td></tr>
                 </tbody>
               </table>
               <figure id="figure-layers">
-                <p><img alt="The four layers of a Space and the loop between templates, nanopublications, queries, and views" src="media/images/space-layers.svg" style="width:100%" /></p>
-                <figcaption>The layers of a Space. Dashed arrows show authority, which starts from the admins that the structure layer names. Solid arrows show the loop from templates to nanopublications, queries, and views, and back through view actions.</figcaption>
+                <p><img alt="The kinds of records of a Space on its four layers and the relations between them" src="media/images/space-layers.svg" style="width:100%" /></p>
+                <figcaption>The kinds of records of a Space on the four layers. A blue arrow stands for a relation that counts only if an agent with the required role has signed it (<a href="#table-layers">Table 1</a>), and a black arrow stands for a reference or for the flow of data. The black arrows between templates, content, queries, and views form a loop.</figcaption>
               </figure>
               <section id="requirements" rel="schema:hasPart" resource="#requirements">
                 <h3 property="schema:name">Requirements</h3>
@@ -157,7 +158,7 @@
                   </ul>
                   <p>The root definition declares an IRI to be a Space, gives it a label and a type, and names one or more agents as <em>root admins</em>. Anybody can publish a root definition for any IRI, so we refer to a Space by its IRI together with its root definition, and two root definitions for the same IRI are two Spaces with separate admins (<a href="#resolution-algorithm">Section 4.1</a>). Later definitions can refer to the root definition in order to change the label and the description.</p>
                   <p>The type comes from a typology of seven kinds of focus, each in an open-ended and a time-limited variant, such as group and project for getting work done, or community and event for exchange.</p>
-                  <p>Spaces can be nested with <em>sub-space links</em>. Such a link counts when an admin of the child and an admin of the parent have both declared it, in one record or in two. For a Space without a declared link that counts, a link is derived if its IRI extends the IRI of another Space by one path segment. An admin can also declare <em>maintained resources</em>, for which the Space takes responsibility, such as a vocabulary, a dataset, or the definition of a view, and <em>aliases</em>, which let records that name an earlier IRI of the Space still apply. In the example, Alice publishes a root definition for <code>ex:workshop</code> with the type event and herself as root admin, and she and an admin of the conference <code>ex:conference</code> both declare the workshop a sub-space of the conference.</p>
+                  <p>Spaces can be nested with <em>sub-space links</em>. Such a link counts when an admin of the child and an admin of the parent have both declared it, in one record or in two. For a Space without a declared link that counts, a link is derived if its IRI extends the IRI of another Space by one path segment. An admin can also declare <em>maintained resources</em>, for which the Space takes responsibility, such as a vocabulary, a dataset, or the definition of a view, and <em>aliases</em>, which let records that name an earlier IRI of the Space still apply. In the example, the root definition (first record of <a href="#listing-records">Listing 1</a>) gives the Space the type event, names four root admins, and declares the meeting a sub-space of the Space of the series. The signer of this record is an admin of both Spaces, so the one record makes the link count (mark 1 in <a href="#figure-page">Fig. 2</a>). A further admin later published a definition with a new description, which is the one that the page shows (mark 2).</p>
                 </div>
               </section>
               <section id="membership" rel="schema:hasPart" resource="#membership">
@@ -167,32 +168,61 @@
                     <li><mark class="todo">The first paragraph describes each tier by the records that its holders can validly sign, as the implementation has it, and does not use the four privilege levels of the concept page (core, structure, content, comment). Check that this is the intended description, in particular that maintainers cannot declare maintained resources or sub-space links.</mark></li>
                   </ul>
                   <p>Membership is expressed with roles on four <em>tiers</em>, which differ in the records that their holders can validly sign. Admins appoint further admins and the maintainers, attach roles, and declare the structure of the Space. Maintainers arrange its page with view displays and can appoint members. Members can publish new versions of the definitions that the Space governs (<a href="#space-governed-definitions">Section 4.3</a>) and can accept observers. Observer is the only tier that agents can assign to themselves, which suits participants who declare their own involvement, such as the attendees of an event.</p>
-                  <p>The admin role is built in, whereas all other roles are defined by nanopublications. A role definition states a tier and a pair of predicates that relate an agent to a Space, which lets a Space use the terms of its domain. A <em>grant</em> uses such a predicate to connect one or more agents to a Space, and a <em>revocation</em> takes a role away from an agent, whoever granted it (<a href="#resolution-algorithm">Section 4.1</a>). In the example, the workshop has a speaker role of the member tier, which Alice grants to the invited speakers, and a participant role of the observer tier, which the attendees declare for themselves.</p>
+                  <p>The admin role is built in, whereas all other roles are defined by nanopublications. A role definition states a tier and a pair of predicates that relate an agent to a Space, which lets a Space use the terms of its domain. A <em>grant</em> uses such a predicate to connect one or more agents to a Space, and a <em>revocation</em> takes a role away from an agent, whoever granted it (<a href="#resolution-algorithm">Section 4.1</a>). In the example, a root admin made a fifth agent an admin with a grant (second record, mark 3). The Space has three roles for participation, planned attendance, and regrets, which are all on the observer tier. Eight agents declared one or more of these roles for themselves, each with a record that is signed with the key of this agent (mark 4), so that no admin had to act.</p>
+                  <figure class="listing" id="listing-records">
+                    <pre><code># Root definition with a preset assignment (marks 1 and 2)
+&lt;https://w3id.org/spaces/nanopub/nanosessions/session36&gt;
+    a gen:Space, gen:Event ;
+  rdfs:label "Nano Session #36" ;
+  schema:startDate "2026-11-10T16:00:00+01:00"^^xsd:dateTime ;
+  gen:hasRootDefinition this: ;
+  gen:hasAdmin orcid:..., orcid:..., orcid:..., orcid:... ;
+  gen:isSubSpaceOf &lt;https://w3id.org/spaces/nanopub/nanosessions&gt; .
+sub:assignment a gen:PresetAssignment ;
+  gen:isAssignmentFor &lt;.../session36&gt; ;
+  gen:isAssignmentOfPreset &lt;.../generalRegularMeetingPreset&gt; .
+
+# Grant of the admin role, signed by a root admin (mark 3)
+&lt;.../session36&gt; gen:hasAdmin orcid:... .
+
+# Role definition, attached by the preset
+sub:regretsRole a gen:ObserverRole ;
+  dct:title "Regrets" ;
+  gen:hasRegularProperty gen:unableToAttend .
+
+# Use of this role, signed by the agent that it names (mark 4)
+orcid:... gen:unableToAttend &lt;.../session36&gt; .</code></pre>
+                    <figcaption>Four of the records behind the page of <a href="#figure-page">Fig. 2</a>, each of which is the assertion of a separate nanopublication. The numbers refer to the marks of the figure, and dots stand for parts that we left out.</figcaption>
+                  </figure>
                 </div>
               </section>
               <section id="presentation" rel="schema:hasPart" resource="#presentation">
                 <h3 property="schema:name">Presentation</h3>
                 <div datatype="rdf:HTML" property="schema:description">
                   <ul class="todo-list">
-                    <li><mark class="todo"><a href="#listing-view">Listing 1</a> is written for the example and is not a published view. The proposed second figure (a Space page with its parts labelled) is left out for space and because a screenshot would show a real Space.</mark></li>
+                    <li><mark class="todo"><a href="#listing-view">Listing 2</a> is the published agenda view of the example in shortened form, in the version that the preset names. Left out are the label, the position on the page, and the emoji at the start of the title.</mark></li>
                   </ul>
                   <p>The presentation layer states what the pages of a Space show. A <em>query</em> is a nanopublication with a SPARQL query that contains placeholders [<a class="ref" href="#ref-19">19</a>]. Every Query service offers each published query as an API operation, so that a page does not depend on one server.</p>
-                  <p>A <em>view</em> states how the result of a query is displayed (<a href="#listing-view">Listing 1</a>). It names the query, the placeholder that receives the resource of the page, a view type, and a title. The view types include tables, lists, threads, networks, maps, and SVG figures that the query itself computes. A view can carry <em>actions</em>, each of which names a template and states how the page and the columns of a result row fill its fields. An action can be limited to the holders of a role, which only hides a button and is not a security boundary.</p>
+                  <p>A <em>view</em> states how the result of a query is displayed (<a href="#listing-view">Listing 2</a>). It names the query, the placeholder that receives the resource of the page, a view type, and a title. The view types include tables, lists, threads, networks, maps, and SVG figures that the query itself computes. A view can carry <em>actions</em>, each of which names a template and states how the page and the columns of a result row fill its fields. An action can be limited to the holders of a role, which only hides a button and is not a security boundary.</p>
                   <figure class="listing" id="listing-view">
-                    <pre><code>sub:viewVersion a gen:ResourceView, gen:TabularView ;
-  dct:isVersionOf ex:talks-view ;
-  dct:title "Talks" ;
-  gen:hasViewQuery ex:get-talks ;
+                    <pre><code>sub:agenda-items-for-event-view
+    a gen:ResourceView, gen:TabularView ;
+  dct:isVersionOf &lt;.../agenda-items-for-event-view-kind&gt; ;
+  dct:title "Agenda" ;
+  gen:hasViewQuery &lt;.../get-agenda-items-for-event&gt; ;
   gen:hasViewQueryTargetField "event" ;
-  gen:governedBy ex:conference ;
-  gen:hasViewAction sub:add .
-sub:add a gen:ViewResultAction ;
-  rdfs:label "add a talk" ;
-  gen:hasActionTemplate ex:talk-template ;
+  gen:hasViewAction sub:addAction .
+sub:addAction a gen:ViewResultAction ;
+  rdfs:label "add..." ;
+  gen:hasActionTemplate &lt;https://w3id.org/np/RAviC211IB...&gt; ;
   gen:hasActionTemplateTargetField "event" .</code></pre>
-                    <figcaption>The assertion of a view that shows the talks of an event as a table and offers an action for adding a talk.</figcaption>
+                    <figcaption>The assertion of the view at mark 6 of <a href="#figure-page">Fig. 2</a> in shortened form. It shows the agenda of an event as a table and offers an action for adding an item.</figcaption>
                   </figure>
-                  <p>A <em>view display</em> attaches a view to the page of a Space or resource and counts if an admin or maintainer signs it. The latest display of a view wins, and a display can be marked as deactivated, which removes the view from the page. Views are thereby independent of the Spaces that use them. A <em>preset</em> bundles views and roles for a kind of page, and an admin assigns it with one record, so that a new Space starts with a working page. In the example, Alice assigns an event preset to <code>ex:workshop</code>, which attaches the two roles and displays the view of <a href="#listing-view">Listing 1</a> among others.</p>
+                  <p>A <em>view display</em> attaches a view to the page of a Space or resource and counts if an admin or maintainer signs it. The latest display of a view wins, and a display can be marked as deactivated, which removes the view from the page. Views are thereby independent of the Spaces that use them. A <em>preset</em> bundles views and roles for a kind of page, and an admin assigns it with one record, so that a new Space starts with a working page. In the example, the root definition also assigns a preset for regular meetings (first record of <a href="#listing-records">Listing 1</a>), which attaches the roles and displays the views of the page, among them the view of <a href="#listing-view">Listing 2</a>. A view without results offers its action as a button (mark 5).</p>
+                  <figure id="figure-page">
+                    <p><img alt="Screenshot of the page of the example Space with numbered marks" src="media/images/space-page.png" style="width:100%; border:1px solid #999" /></p>
+                    <figcaption>The page of the example Space in Nanodash, down to the first rows of its agenda. The marks show (1) the chain of parent Spaces, (2) the type, date, and description from the definitions, (3) the admins, (4) the agents with one of three roles of the observer tier, (5) a view with an action, and (6) a view that lists content.</figcaption>
+                  </figure>
                 </div>
               </section>
               <section id="content-creation" rel="schema:hasPart" resource="#content-creation">
@@ -202,7 +232,7 @@ sub:add a gen:ViewResultAction ;
                     <li><mark class="todo">"A query can restrict its result to the nanopublications that role holders of the Space have signed": this is how the published queries that read the state work (253 of the 808 queries in our local copy mention the state). Give the share of displayed views that filter by role if the claim should be quantified.</mark></li>
                   </ul>
                   <p>Content is not contained in a Space. The content of a Space is the set of nanopublications that its displayed queries select. A query can restrict its result to the nanopublications that role holders of the Space have signed, because the recognized roles are available to queries as a graph (<a href="#implementation">Section 5</a>). Whether a Space shows the contributions of outsiders is thus decided by its queries.</p>
-                  <p>Content is created with assertion templates [<a class="ref" href="#ref-15">15</a>], and a view action opens a template with fields filled in from the page or from a result row. This closes the loop of <a href="#figure-layers">Fig. 1</a>. In the example, the page of <code>ex:workshop</code> displays the view of <a href="#listing-view">Listing 1</a>, a speaker selects its action and receives the template with the workshop filled in, the speaker publishes the resulting nanopublication with the speaker's own key, and the query selects it when the page is loaded again. None of these steps needs write access to anything that belongs to the Space.</p>
+                  <p>Content is created with assertion templates [<a class="ref" href="#ref-15">15</a>], and a view action opens a template with fields filled in from the page or from a result row. This closes the loop of <a href="#figure-layers">Fig. 1</a>. In the example, the page displays the view of <a href="#listing-view">Listing 2</a> (mark 6). An agent who selects its action receives the template for an agenda item with the meeting filled in as the event and publishes the resulting nanopublication with the agent's own key, and the query selects this nanopublication when the page is loaded again. None of these steps needs write access to anything that belongs to the Space.</p>
                 </div>
               </section>
             </div>
@@ -268,7 +298,7 @@ sub:add a gen:ViewResultAction ;
                   <ul class="todo-list">
                     <li><mark class="todo">Section 4 is at about 4 pages against a share of 2.25, most of it in <a href="#properties">Section 4.2</a>. This subsection is kept to one paragraph for that reason.</mark></li>
                   </ul>
-                  <p>A definition that only its first signer can update would bind a Space to one key, so a Space can <em>govern</em> a view or a template. Each version of the definition refers to a version-independent identifier with <code>dct:isVersionOf</code> and names the governing Space with <code>gen:governedBy</code> (<a href="#listing-view">Listing 1</a>). This statement gives no authority by itself. It takes effect once an admin of the Space has declared the identifier a maintained resource (<a href="#structure">Section 3.2</a>), and the current version is then the latest one that a member, maintainer, or admin of the Space has signed. Authority is again evaluated on the current state, so the versions of an agent who loses the role stop counting. Governed definitions are the point where the membership of a Space decides its presentation and the templates that create its content.</p>
+                  <p>A definition that only its first signer can update would bind a Space to one key, so a Space can <em>govern</em> a view or a template. Each version of the definition refers to a version-independent identifier with <code>dct:isVersionOf</code> and names the governing Space with <code>gen:governedBy</code> (<a href="#listing-view">Listing 2</a>). This statement gives no authority by itself. It takes effect once an admin of the Space has declared the identifier a maintained resource (<a href="#structure">Section 3.2</a>), and the current version is then the latest one that a member, maintainer, or admin of the Space has signed. Authority is again evaluated on the current state, so the versions of an agent who loses the role stop counting. Governed definitions are the point where the membership of a Space decides its presentation and the templates that create its content.</p>
                 </div>
               </section>
             </div>
@@ -390,7 +420,7 @@ sub:add a gen:ViewResultAction ;
                   </ul>
                   <p>The 314 Spaces comprise 198 events, 29 groups, 29 communities, 28 projects, and 30 Spaces of other types. Sub-space links connect 213 of them into 25 trees, the largest of which has 46 Spaces, and the other 101 Spaces stand alone.</p>
                   <p>All but 2 of the 314 Spaces have at least one admin, and 104 agents are an admin of at least one Space (R2). The median Space has two admins, and 87 Spaces have a single admin. Most admins (65 of 104) are an admin of a single Space, but the three most active admins, who are the authors of this paper, have 242, 119, and 56 Spaces. At least one author is an admin in 292 of the 312 Spaces, and in 119 of these Spaces no other agent is an admin. On the other hand, 193 Spaces have an admin who is not an author. The rules therefore need no central party, but the use of Spaces is not decentralized so far, because the developers set up most Spaces or helped to set them up.</p>
-                  <p>The 831 agents with a role are spread unevenly over the Spaces. The median Space has four role holders, and the largest has 106. Members exist in 84 Spaces and observers in 147, whereas only 18 agents are maintainers, in 16 Spaces. <a href="#figure-growth">Fig. 2</a> shows the growth since the first records in 2025. Of the 314 Spaces, 76 were defined in October 2026 alone, 40 of which belong to the events of one conference.</p>
+                  <p>The 831 agents with a role are spread unevenly over the Spaces. The median Space has four role holders, and the largest has 106. Members exist in 84 Spaces and observers in 147, whereas only 18 agents are maintainers, in 16 Spaces. <a href="#figure-growth">Fig. 3</a> shows the growth since the first records in 2025. Of the 314 Spaces, 76 were defined in October 2026 alone, 40 of which belong to the events of one conference.</p>
                   <figure id="figure-growth">
                     <img style="width:100%" alt="Three line charts of cumulative counts per month from May 2025 to December 2026: Spaces rise to 314, role entries to 2,265, and views to 485." src="analysis/figures/growth.svg" width="100%" />
                     <figcaption>Spaces, role entries, and views over time, according to the creation times in the records. We place a Space at the first definition, a role entry at the earliest recognized grant, and a view at the first version. The figure counts only records that are in effect in the snapshot.</figcaption>
