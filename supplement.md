@@ -1,6 +1,7 @@
-# Supplementary details of the evaluation
+# Supplementary details of the evaluation and proofs
 
-This document contains the parts of the evaluation that the paper gives only in summary (Section 6).
+This document contains the parts of the evaluation that the paper gives only in summary (Section 6),
+and longer versions of the proofs of Section 4.2, with all rules as definitions (Section S5).
 Table and section numbers without the prefix S refer to the paper. All numbers are from the snapshot of
 15 December 2026 (`analysis/data/2026-12-15/`) and from the replay experiment on the export of
 14 December 2026 (`analysis/data/2026-12-14/experiment/`, whose `results/README.md` describes all runs).
@@ -51,3 +52,71 @@ This section describes who uses Spaces and asks whether a single party is in cha
 All but 2 of the 314 Spaces have at least one admin, and 104 agents are an admin of at least one Space. The median Space has two admins and the maximum is twelve, while 87 Spaces have a single admin. Most admins (65 of 104) are an admin of a single Space, but the five most active admins have 242, 119, 56, 53, and 41 Spaces. The three most active admins are the authors of this paper, and the fourth is a software agent. At least one author is an admin in 292 of the 312 Spaces, and in 119 of these Spaces no other agent is an admin. On the other hand, 193 Spaces have an admin who is not an author, and 240 Spaces have a role holder who is not an author. The rules therefore need no central party, but the use of Spaces is not decentralized so far, because the developers set up most Spaces or helped to set them up.
 
 The 831 agents with a role are spread unevenly over the Spaces. The median Space has four role holders, and the largest has 106. Members exist in 84 Spaces, with a median of 3 and a maximum of 96, and observers exist in 147 Spaces, with a median of 3 and a maximum of 30. Only 18 agents are maintainers, in 16 Spaces. Fig. 2 of the paper shows the growth since the first records in 2025. Of the 314 Spaces, 38 were defined by the end of 2025, and 76 were defined in October 2026 alone, 40 of which belong to the events of one conference.
+
+## S5 Proofs of the theorems (Section 4.2)
+
+This section states the rules of Section 4.1 as definitions and gives the proofs of Section 4.2 with all steps. The definitions follow the resolver of Nanopub Query 1.31.2.
+
+### S5.1 Definitions
+
+*Records.* Let *N* be a finite set of records and let τ be the trust state, which maps each approved key to one agent. Each record *x* has a key, a creation time that its signer states, and an identifier. We say that an agent *a* signs *x* if τ maps the key of *x* to *a*. A record under a key that is not approved is signed by nobody. We say that a record *y* is later than a record *x* if *y* states a later creation time than *x*, or if the two times are equal and *y* is a revocation or detachment and *x* a grant or attachment.
+
+*Retraction.* A grant, an attachment, a definition, or a declaration *x* is retracted in *N* if *N* contains a retraction of *x* under the key of *x*. Revocations, detachments, and retractions cannot be retracted. Two facts follow that the proofs use. A record that is retracted in *N* is also retracted in every larger set. A record that is not retracted in *N* is not retracted in *N* ∪ *M* if no record of *M* has its key.
+
+*Space.* We fix a root definition *d* that names an IRI *s* and a set *R* of root admins. The definitions of the Space are *d* and the later definitions that refer to *d*. The Space is live in *N* if at least one of its definitions is in *N* and not retracted. The state of a Space that is not live is empty, and we assume below that the Space is live.
+
+*Admins.* An admin grant names *s* and an agent *b*, and an admin revocation names the same. An admin revocation counts if a root admin or the agent *b* named signs it. An admin grant *g* is live if no admin revocation for *b* that counts is later than *g*. For a set *X* of agents, let *F*(*X*) be the union of *R* and the set of all agents *b* for whom *N* contains an admin grant that is not retracted, that is live, and that an agent in *X* signs. The set *A* of admins is the smallest set *X* with *F*(*X*) ⊆ *X*.
+
+*Attached roles.* A role ρ is attached if *N* contains an attachment of ρ to the Space that is not retracted and that an admin signs, and no detachment of ρ that an admin signs is later than it.
+
+*Maintainers, members, observers.* A grant names the Space, an agent *b*, and a role ρ, and a revocation names the same. An agent *b* is a maintainer if *N* contains a grant of an attached role ρ of the maintainer tier to *b* that is not retracted and that an admin signs, and no revocation for *b* and ρ that an admin or *b* signs is later than this grant. The members are defined in the same way with roles of the member tier, where an admin or a maintainer signs the grant, and an admin, a maintainer, or *b* signs the revocation. The observers are defined in the same way with roles of the observer tier, where an admin, a maintainer, a member, or *b* signs the grant or the revocation.
+
+*Aliases and presets.* The resolver has two further rules, which Section 4.1 only summarizes. An IRI α is an alias of the Space if *N* contains a declaration of α that is not retracted and that an admin of the Space signs, and if no Space with the IRI α has an admin who is not an admin of this Space. A grant, revocation, attachment, or detachment of a role below the admin tier can name the Space by an alias. A preset is assigned to the Space if the latest assignment of this preset to the Space among those that admins sign is an activation and is not retracted. The roles that the latest version of an assigned preset lists are then attached, unless a later detachment by an admin applies. The latest version is taken over all versions that are not retracted, whoever signed them. We call the rules without these two the core rules.
+
+### S5.2 Theorem 1 (Well-defined state)
+
+*A set of records and a trust state give exactly one state for each Space. The order in which the records arrive or are processed makes no difference.*
+
+*Proof.* Whether a record is retracted depends only on *N*. Whether the Space is live therefore depends only on *N*, and *R* is read from *d*.
+
+We first show that the set *A* exists and is unique. Whether an admin revocation counts depends on *R*, on τ, and on the agent that the revocation names. Whether an admin grant is live therefore depends only on *N*, τ, and *R*, and not on *X*. The set *X* enters the definition of *F* only through the condition that an agent in *X* signs the grant, so *X* ⊆ *Y* implies *F*(*X*) ⊆ *F*(*Y*). Let *U* be the finite set of the agents in *R* and the agents that the admin grants in *N* name. *F* maps subsets of *U* to subsets of *U*. The sets *X*₀ = ∅ and *X*ₖ₊₁ = *F*(*X*ₖ) form an increasing chain by induction on *k*, because ∅ ⊆ *F*(∅) and *F* is monotone. The chain is constant from some *k* ≤ |*U*| on, and its limit *X*ₖ satisfies *F*(*X*ₖ) = *X*ₖ. If *F*(*X*) ⊆ *X* for some set *X*, then *X*ₖ ⊆ *X* for all *k* by induction, since *X*ₖ₊₁ = *F*(*X*ₖ) ⊆ *F*(*X*) ⊆ *X*. The limit is therefore the smallest set *X* with *F*(*X*) ⊆ *X*, and this set is unique.
+
+The definition of *A* for one root definition does not refer to any other Space, so the admins of all Spaces are determined at this point. The aliases of a Space are defined from *N*, τ, and the admins of this Space and of the Spaces with the IRI of the alias. The assigned presets and the attached roles are defined from *N*, τ, the admins, and the aliases. The maintainers are defined from these and from *N* and τ, the members from these and the maintainers, and the observers from these and the members. No definition refers to a set that is defined after it, so each of these sets is determined once the earlier ones are.
+
+The state is thus a function of the set *N* and of τ. A set has no order, so the order in which the records arrive or are processed makes no difference. □
+
+### S5.3 Theorem 2 (Bounded authority)
+
+*As long as the root definition of a Space is not retracted, agents cannot change, alone or together, who holds a role of a tier above their own. An agent without a role counts as an observer here.*
+
+We prove the following slightly more general form. Let *t* be the admin, maintainer, or member tier. Let *N* be a set of records, and let *M* be a finite set of further records, none of which is signed by an agent who holds a role of the tier *t* or above in the state of *N*. Assume that *M* contains no retraction of a definition of the Space. Then, under the core rules, every tier from *t* upwards has the same agents in the state of *N* ∪ *M* as in the state of *N*. An agent without a role counts as below the member tier here. The observer tier is left out because every agent can declare itself an observer.
+
+*Proof.* We call a key high if τ maps it to an agent who holds a role of the tier *t* or above in the state of *N*. No record of *M* has a high key. The Space is live in *N* ∪ *M* by the assumption on *M*. We write *A* and *F* for the admins and the function of Section S5.1 with the records *N*, and *A′* and *F′* for the same with the records *N* ∪ *M*.
+
+*Admins.* We show *A′* ⊆ *A* first. For this it suffices to show *F′*(*A*) ⊆ *A*, because *A′* is the smallest set that is closed under *F′*. Let *b* be in *F′*(*A*) and not in *R*. Then *N* ∪ *M* contains an admin grant *g* for *b* that is not retracted in *N* ∪ *M*, that is live in *N* ∪ *M*, and that an agent in *A* signs. The key of *g* is high, so *g* is in *N*. The grant is not retracted in *N*, because a record that is retracted in *N* is retracted in every larger set. The grant is also live in *N*, because an admin revocation in *N* that counts and is later than *g* would also be in *N* ∪ *M* and would count there. Hence *b* is in *F*(*A*) = *A*.
+
+We now show *A* ⊆ *A′*, for which it suffices to show *F*(*A′*) ⊆ *A′*. Let *b* be in *F*(*A′*) and not in *R*. Since *A′* ⊆ *A* and *F* is monotone, *b* is in *F*(*A*) = *A*, so *b* is an admin in the state of *N*. The set *N* contains an admin grant *g* for *b* that is not retracted in *N*, that is live in *N*, and that an agent in *A′* signs. This agent is in *A*, so the key of *g* is high, no record of *M* has this key, and *g* is not retracted in *N* ∪ *M*. Suppose that *g* is not live in *N* ∪ *M*. Then an admin revocation *v* for *b* counts and is later than *g*. It is not in *N*, because *g* is live in *N*, so it is in *M*. A root admin or *b* signs *v*, and both are admins in the state of *N*, so the key of *v* is high, which contradicts that *v* is in *M*. Hence *g* is live in *N* ∪ *M*, and *b* is in *F′*(*A′*) = *A′*.
+
+*Attached roles.* An attachment or a detachment has an effect only if an admin signs it. The admins are the same for both sets of records, their keys are high, and *M* contains no record with a high key. The attachments and detachments with an effect are therefore the same, no retraction in *M* applies to them, and the attached roles are the same.
+
+*Maintainers.* This part is needed if *t* is the maintainer or the member tier. An agent in the maintainer tier then has a high key. Let *b* be a maintainer in the state of *N* by a grant *g* of an attached role ρ. An admin signs *g*, so *g* is not retracted in *N* ∪ *M*. A revocation for *b* and ρ in *M* that is later than *g* would have to be signed by an admin or by *b*, and the keys of all of these are high. Hence *b* is a maintainer in the state of *N* ∪ *M*. For the other direction, let *b* be a maintainer in the state of *N* ∪ *M* by a grant *g*. An admin signs *g*, so *g* is in *N* and is not retracted there. A revocation in *N* that is later than *g* and that an admin or *b* signs would have the same effect in *N* ∪ *M*, because the admins are the same and a revocation cannot be retracted. Hence *b* is a maintainer in the state of *N*.
+
+*Members.* This part is needed if *t* is the member tier. The argument is the same as for the maintainers, with grants that an admin or a maintainer signs and revocations that an admin, a maintainer, or the agent named signs. The admins and maintainers are the same for both sets of records, and the keys of the agents in the three tiers are high. □
+
+The proof uses the rule that a revocation cannot be retracted. If it could, an agent who has given up a role could take it back by retracting the revocation, without a new grant.
+
+*Limits.* The result does not extend to all records. The signer of a definition can retract it, and a Space whose definitions are all retracted has no state. The signer of the root definition need not hold a role in the Space. The result also does not extend to aliases and presets as they are defined in Section S5.1. An alias is not accepted if a Space with the IRI of the alias has an admin who is not an admin of the Space, and any agent can publish a root definition for that IRI. The roles of a preset are taken from its latest version, and any agent can publish a version. In both cases, an agent without a role can make grants stop counting that name the Space by the alias or that concern a role of the preset. The result holds with aliases and presets if the aliases of the Space and the latest versions of its assigned presets are the same for *N* and for *N* ∪ *M*, by the argument given for the attached roles. We have derived these two limits from the rules and have not tested them on the implementation.
+
+### S5.4 Theorem 3 (Founder control)
+
+*As long as the root definition of a Space is not retracted, (a) every root admin remains an admin, and (b) every root admin can remove any agent who is not a root admin from all roles above the observer tier.*
+
+*Proof.* Let *N* be a set of records in which *d* is not retracted. The Space is then live in *N*.
+
+(a) The set *A* contains *F*(*A*), and *F*(*A*) contains *R* by definition. No rule removes an agent in *R*, because the revocations apply to grants only.
+
+(b) Let *r* be a root admin and *b* an agent who is not a root admin. Let *G* be the set of the grants in *N* that name *b* and the Space, by its IRI or an alias, with the admin role or a role of the maintainer or member tier. *G* is finite. Let *M* contain one revocation for each role that occurs in *G*. Each of them is signed by *r*, names *b*, this role, and the IRI *s*, and states a creation time that is not earlier than that of any grant in *G*. The root definition is not retracted in *N* ∪ *M*, so *r* is an admin in the state of *N* ∪ *M* by part (a).
+
+Every admin grant for *b* in *N* ∪ *M* is in *G*, because *M* contains no grant. The revocation of the admin role in *M* counts, because a root admin signs it, and it is later than each of these grants. No admin grant for *b* is live, so *b* is not in *F′*(*X*) for any set *X*, and *b* is not in *R*. Hence *b* is not an admin. Every grant of a role of the maintainer or member tier to *b* in *N* ∪ *M* is likewise in *G*. The revocation of this role in *M* is signed by an admin and is later than the grant, and a revocation that names the Space by its IRI also applies to grants that name it by an alias. Hence *b* is neither a maintainer nor a member. □
+
+The removal of *b* from the admins can remove further agents, namely those whose admin grants only *b* had signed. The four limits of this theorem are stated in Section 4.2.

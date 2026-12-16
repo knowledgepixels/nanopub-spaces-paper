@@ -4,7 +4,7 @@
     scripts/make-space-figure.py [--mask NAME ...] [--out media/images/space-page.png]
 
 Captures the page with scripts/capture-page.mjs, keeps the part from the top down to the
-first rows of the agenda, and draws numbered marks next to the parts that the paper
+first rows of the agenda (or to its end, if it is shorter), and draws numbered marks next to the parts that the paper
 refers to. Every occurrence of a name given with --mask is covered by a grey box,
 together with the picture in front of it. Such names are given on the command line and
 are not stored here.
@@ -20,7 +20,7 @@ import tempfile
 from PIL import Image, ImageDraw, ImageFont
 
 REPO = pathlib.Path(__file__).resolve().parent.parent
-URL = "https://nanodash.knowledgepixels.com/space?id=https://w3id.org/spaces/nanopub/nanosessions/session36"
+URL = "https://nanodash.knowledgepixels.com/space?id=https://w3id.org/spaces/nanopub/nanosessions/session34"
 WIDTH = 1300          # CSS pixels of the browser window
 SCALE = 2             # device pixels per CSS pixel
 ROWS = 2              # rows of the agenda to keep
@@ -30,11 +30,11 @@ FONT = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 
 # number, text of the element that the mark follows, its tag, and the distance from the text
 MARKS = [
-    (1, "#36", "span", 16),
+    (1, "#34", "span", 16),
     (2, "Info", "h4", 44),
     (3, "Admins:", "a", 16),
     (4, "Participants", "h4", 44),
-    (5, "Observers", "h4", 44),
+    (5, "Speakers", "h4", 44),
     (6, "Agenda", "h4", 44),
 ]
 
@@ -60,11 +60,15 @@ def main():
         boxes = json.load(open(meta, encoding="utf-8"))["boxes"]
 
     # The part to keep, as a range of y in CSS pixels.
-    top = find(boxes, "#36", "span")["y"] - 16
+    top = find(boxes, "#34", "span")["y"] - 16
     heading = find(boxes, "Agenda", "h4")
     rows = sorted(b["y"] for b in boxes
                   if b["tag"] == "a" and b["x"] < 40 and "text" in b and b["y"] > heading["y"] + 60)
-    bottom = rows[ROWS] - 8
+    bottom = rows[ROWS] - 8 if len(rows) > ROWS else page.height / SCALE
+    # An agenda with fewer rows ends before the heading of the next view.
+    later = [h["y"] for h in boxes if h["tag"] == "h4" and h["y"] > heading["y"] + 60]
+    if later:
+        bottom = min(bottom, min(later) - 45)
 
     draw = ImageDraw.Draw(page)
 
