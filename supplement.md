@@ -8,7 +8,7 @@ Table and section numbers without the prefix S refer to the paper. All numbers a
 
 ## S1 Views, governed definitions, and reuse (Section 6.2)
 
-Table 4 shows the records of each layer that the snapshot contains (R1), all of which are nanopublications in the same network. We count a record if no nanopublication with the same key retracts or supersedes it. Queries, views, and templates do not belong to a Space by themselves. A view is connected to a Space by a view display or a preset, and 288 of the 314 Spaces have at least one of these.
+Table 3 of the paper shows the records of each layer that the snapshot contains (R1), all of which are nanopublications in the same network. We count a record if no nanopublication with the same key retracts or supersedes it. Queries, views, and templates do not belong to a Space by themselves. A view is connected to a Space by a view display or a preset, and 288 of the 314 Spaces have at least one of these.
 
 The snapshot contains 581 view versions in effect. Most of them are tables (428), followed by lists (58) and figures that the query computes (22), and the rest belong to eight other types. About 43% of these views (250) offer at least one action. The views offer 425 actions in total, and 419 of these actions open a template. These actions lead to 199 template versions. In the whole network, 9,747 nanopublications name one of these versions as the template they were created from, and 21,138 name some version of the same templates. Both numbers are upper bounds for the content that was created through views, because users can also open a template directly.
 
@@ -20,6 +20,22 @@ Several results concern reuse across Spaces (R5). View displays show 383 differe
 
 *Definitions, revocations, and accounts.* The snapshot contains 554 definition records, 115 of which are later definitions for an existing Space. For 50 of the 354 IRIs, more than one root definition has been published. In 38 of these cases, all root definitions were signed with the same key, which indicates that the founder started again, and in the other 12 cases the keys differ. At the time of the snapshot, 11 IRIs have more than one root definition in effect, and all the resulting Spaces have role holders. Agents rarely remove a role from somebody else. The snapshot contains only one role revocation and six records that detach a role from a Space, whereas signers retracted or superseded 574 of the 4,882 nanopublications themselves. The state also lists 399 keys of 269 agents who have published an introduction but are not approved by the trust state. Such an agent can name itself as an observer and has no other effect, and four of these agents hold an observer role in this way.
 
+*Grants by outcome.* Table S1 lists the 4,635 grants of the snapshot by outcome, of which Section 6.3 names the largest groups. We list an unrecognized grant under the first reason that applies.
+
+**Table S1.** The grants in the snapshot by outcome.
+
+| Outcome | Grants |
+|---|---|
+| Recognized | 2,558 |
+| Retracted or superseded by the signer | 545 |
+| Names an IRI for which no Space is defined | 1,021 |
+| Names a Space that was withdrawn or has no recognized admin | 17 |
+| Names a role that is not attached to the Space | 37 |
+| Signed with a key that is not approved | 87 |
+| Repeats a role that the agent already holds | 22 |
+| Signed by an agent without the required role in the Space | 347 |
+| Revoked | 1 |
+
 ## S3 Replay experiment (Section 6.3)
 
 We also tested the implementation against the two theorems of Section 4.2 and the control of the root admins by replaying the real records under controlled conditions. One day before the snapshot, we exported everything that the resolver reads from one instance, namely 5,037 nanopublications with the extracted records, the trust state, and the introductions of agents. We then ran the resolver of Nanopub Query 1.31.2 on this export in a test harness with an in-memory triple store. A build from scratch in the harness gave a state of 44,247 triples, which is identical to the state of the instance at the time of the export and serves as the reference below. The reference contains 2,568 role entries in 327 Spaces with at least one admin, where each root definition counts as a separate Space.
@@ -28,9 +44,9 @@ We also tested the implementation against the two theorems of Section 4.2 and th
 
 The experiment revealed one defect in version 1.31.1, which the instances ran at the time of the export. An admin grant takes effect through a definition that names the signer as a root admin, or through a grant that makes the signer an admin. If the instance had loaded the admin grant before that definition or that grant, the update cycles never recognized it, and the resolver flagged no rebuild. On the records that take nothing away, each of the 101 orders lost role entries in this way, 40 of 584 on average, and no order gained an entry. The defect thus removed authority but never added any, and each rebuild repaired the loss. The defect is fixed in version 1.31.2.
 
-*Unauthorized and authorized records.* Theorem 2 and the control of the root admins say which records can change a Space. To test this, we generated records of 19 kinds, aimed each kind at all Spaces of the reference state at once, added the generated records to the real ones, and compared the resulting state with the reference (Table S1). The generated records were signed either by an agent with an approved key and no role in any Space, or by agents with a role that is too low for the record. None of the 11 kinds of unauthorized records changed a role holder, an attached role, an alias, or a maintained resource of any Space. The authorized records took effect wherever the rules give them effect. The only exceptions are two attached roles for which the resolver did not recognize a grant, because the declaration of one role is not among the records and the declaration of the other uses the predicate that is reserved for admins. We applied each kind in one update cycle and also in a build from scratch. The two states were identical for 17 kinds. The other two kinds, which remove roles, flagged a rebuild, and the two states were identical after the rebuild.
+*Unauthorized and authorized records.* Theorem 2 and the control of the root admins say which records can change a Space. To test this, we generated records of 19 kinds, aimed each kind at all Spaces of the reference state at once, added the generated records to the real ones, and compared the resulting state with the reference (Table S2). The generated records were signed either by an agent with an approved key and no role in any Space, or by agents with a role that is too low for the record. None of the 11 kinds of unauthorized records changed a role holder, an attached role, an alias, or a maintained resource of any Space. The authorized records took effect wherever the rules give them effect. The only exceptions are two attached roles for which the resolver did not recognize a grant, because the declaration of one role is not among the records and the declaration of the other uses the predicate that is reserved for admins. We applied each kind in one update cycle and also in a build from scratch. The two states were identical for 17 kinds. The other two kinds, which remove roles, flagged a rebuild, and the two states were identical after the rebuild.
 
-**Table S1.** Generated records that we added to the real records, and the effect on the Spaces of the reference state.
+**Table S2.** Generated records that we added to the real records, and the effect on the Spaces of the reference state.
 
 | Records | Signed by | Number | Effect |
 |---|---|---|---|
