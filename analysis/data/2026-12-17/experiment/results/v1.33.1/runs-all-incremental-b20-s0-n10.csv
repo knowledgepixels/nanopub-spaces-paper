@@ -1,0 +1,12 @@
+run,mode,batches,flag_at_end,flagged_cycles,rebuilds,triples_ref,triples_end,triples_missing,triples_extra,after_rebuild_missing,after_rebuild_extra,role_missing,role_extra,attachedRole_missing,attachedRole_extra,alias_missing,alias_extra,subSpace_missing,subSpace_extra,maintainedResource_missing,maintainedResource_extra,governingRef_missing,governingRef_extra,presetAssignment_missing,presetAssignment_extra,pendingAccount_missing,pendingAccount_extra,seconds
+historic,incremental,20,true,19,0,42588,42171,1770,1353,0,0,0,83,0,27,0,1,0,16,0,1,0,1,0,3,0,0,588.2
+seed0,incremental,20,true,16,0,42588,44872,1327,3611,0,0,0,248,0,60,0,1,0,95,0,80,0,80,0,2,0,0,446.4
+seed1,incremental,20,true,18,0,42588,43552,1623,2587,0,0,0,121,0,47,0,6,0,64,0,64,0,64,0,6,0,0,485.0
+seed2,incremental,20,true,19,0,42588,43912,1833,3157,0,0,0,189,0,62,0,6,0,48,0,61,0,61,0,5,0,0,450.0
+seed3,incremental,20,true,17,0,42588,43829,1603,2844,0,0,0,183,0,53,0,3,0,33,0,65,0,65,0,3,0,0,438.0
+seed4,incremental,20,true,18,0,42588,44421,1725,3558,0,0,0,194,0,53,0,8,0,90,0,98,0,98,0,1,0,0,471.1
+seed5,incremental,20,true,17,0,42588,45338,1788,4538,0,0,0,344,0,63,0,2,1,86,0,49,0,49,0,4,0,0,333.4
+seed6,incremental,20,true,18,0,42588,43833,1530,2775,0,0,0,150,0,49,0,3,0,102,0,55,0,55,0,2,0,0,337.2
+seed7,incremental,20,true,18,0,42588,44031,1593,3036,0,0,0,181,0,45,0,0,0,51,0,107,0,107,0,2,0,0,376.7
+seed8,incremental,20,true,19,0,42588,43258,1777,2447,0,0,0,120,0,36,0,6,0,40,0,87,0,87,0,1,0,0,338.8
+seed9,incremental,20,true,18,0,42588,43399,1866,2677,0,0,0,177,0,50,0,0,0,36,0,73,0,73,0,3,0,0,402.9

@@ -1,0 +1,356 @@
+space,label,types,in_effect,test,refs,first_defined,admins,maintainers,members,observers,parent,sub_spaces,maintained_resources
+https://w3id.org/fair/3pff,3PFF,Program,1,0,4,2026-05-13,2,0,0,0,https://w3id.org/spaces/gofair,5,0
+https://w3id.org/fair/3pff/FA.10.T.1,FA.10.T.1 | FAIR Awareness Training Session 1,3PFF-Training 3PFF-event Event FAIR-Awareness Virtual-Event,1,0,1,2026-06-02,3,0,0,7,,0,0
+https://w3id.org/fair/3pff/FA.10.T.2,FA.10.T.2 | FAIR Awareness Training Session 2,3PFF-Training 3PFF-event Event FAIR-Awareness Virtual-Event,1,0,1,2026-06-10,1,0,0,9,,0,0
+https://w3id.org/fair/3pff/FA.10.T.3,FA.10.T.3 | FAIR Awareness Training Session 3,3PFF-Training 3PFF-event Event FAIR-Awareness Virtual-Event,1,0,1,2026-06-17,1,0,0,8,,0,0
+https://w3id.org/fair/3pff/FA.10.T.4,FA.10.T.4 | FAIR Awareness Training Session 4,3PFF-Training 3PFF-event Event FAIR-Awareness Virtual-Event,1,0,1,2026-06-24,2,0,0,10,,0,0
+https://w3id.org/fair/3pff/FA.T.9.1,FA.9.T.1 | FAIR2Adapt FAIR Awareness session 1,Event,1,0,1,2025-09-22,2,0,0,4,https://w3id.org/fair/3pff,0,0
+https://w3id.org/fair/3pff/FIP.38.T.6,FIP.38.T.6 | FAIR Implementation Profile Training Session 6,Event,1,0,1,2026-05-05,2,0,0,10,https://w3id.org/fair/3pff,0,0
+https://w3id.org/fair/3pff/FIP.38.T.8,FIP.38.T.8 | FAIR Implementation Profile Training Session 8,3PFF-Training 3PFF-event Event FIP-Event Virtual-Event,1,0,1,2026-05-19,3,0,0,16,,0,0
+https://w3id.org/fair/3pff/FIP.40.T.1,FIP.40.T.1 | PARC FIP review and update Training Session,3PFF-Training 3PFF-event Event FIP-Event Virtual-Event,1,0,1,2026-10-16,2,0,0,16,https://w3id.org/fair/3pff,0,0
+https://w3id.org/fair/3pff/M4M.44.T.5,M4M.44.T.5 | FAIR2Adapt Vocabulary training session 5,Event,1,0,2,2025-10-16,2,0,0,10,https://w3id.org/fair/3pff,0,0
+https://w3id.org/fair/3pff/M4M.44.T.7,M4M.44.T.7 | FAIR2Adapt Vocabulary training session 7,Event,1,0,1,2025-10-29,2,0,0,8,https://w3id.org/fair/3pff,0,1
+https://w3id.org/fair/3pff/M4M.44.T.8,M4M.44.T.8 | FAIR2Adapt Vocabulary training session 7,Event,0,0,2,2025-11-13,0,0,0,0,,0,0
+https://w3id.org/fair/3pff/test,Test event,3PFF-Workshop 3PFF-event Event FAIR-Awareness Virtual-Event,0,0,1,2026-05-13,0,0,0,0,,0,0
+https://w3id.org/fair/3pff/test2,Test 2,3PFF-Training 3PFF-event Event FAIR-Awareness Hybrid-Event,0,0,1,2026-05-13,0,0,0,0,,0,0
+https://w3id.org/kpxl/custom/project/terms/nanopub-tutorial-eswc2025,Nanopublication Tutorial at ESWC 2025,Event,0,0,1,2025-09-15,0,0,0,0,,0,0
+https://w3id.org/spaces/AI-in-education,AI in Education,Community,1,0,1,2026-02-08,1,0,0,2,,0,1
+https://w3id.org/spaces/BeilsteinDialogues2026,"Beilstein Dialogues Symposium 2026 ""Representation and Reality: Rethinking Scientific Models""",Event,1,0,1,2026-06-23,1,0,0,1,,0,0
+https://w3id.org/spaces/BiblioCon2026,BiblioCon2026,Event,1,0,3,2026-05-11,1,0,0,6,,1,0
+https://w3id.org/spaces/BiblioCon2026/SeDOA-Innovation-Lab,Aus dem SeDOA Innovation Lab (SIL): Nanopublikationen als Werkzeug für kollaborative und transparente Datenpflege,Event,1,0,5,2026-05-19,3,0,0,5,https://w3id.org/spaces/BiblioCon2026,0,0
+https://w3id.org/spaces/Biolinguistics,Biolinguistics,Outlet,1,0,2,2026-05-12,2,0,0,0,,0,0
+https://w3id.org/spaces/DataSciNP,Data Science for Natural Product Drug Discovery Course,Group,1,0,1,2026-11-16,1,0,0,0,https://w3id.org/spaces/zdouclab,0,0
+https://w3id.org/spaces/FAIR-Implementation-Space,FAIR Implementation Space,Community,1,0,1,2026-09-08,5,0,52,0,,0,30
+https://w3id.org/spaces/FAIR2Adapt,FAIR2Adapt,Project,1,0,2,2025-12-29,4,0,0,0,,0,1
+https://w3id.org/spaces/FAQ,FAQ,Division,0,0,1,2026-01-10,0,0,0,0,,0,0
+https://w3id.org/spaces/GRADE-Edit-a-thon-2026,GRADE Edit-a-thon,Event,1,0,1,2026-08-14,3,0,0,6,,0,0
+https://w3id.org/spaces/I-ADOPT,I-ADOPT,Community,1,0,2,2026-03-16,5,0,0,1,,0,3
+https://w3id.org/spaces/ICMS2026,International Congress on Mathematical Software 2026,Event,1,0,1,2026-07-19,2,0,0,2,,0,0
+https://w3id.org/spaces/LEIbits,LEIbits | Leiden University Publication Bits,Program,1,0,1,2026-01-14,3,0,0,0,,0,0
+https://w3id.org/spaces/NFDIBB2026,Fourth NFDI Berlin-Brandenburg network meeting: Provenance and Reproducibility,Event,1,0,2,2026-05-07,3,0,0,14,,0,0
+https://w3id.org/spaces/Nanoquotes,Nanoquotes,Outlet,1,0,1,2026-10-14,2,0,0,0,https://w3id.org/spaces/nanopub,0,0
+https://w3id.org/spaces/PSE8,Perspectives on Scientific Error 2026,Event,1,0,3,2026-02-04,6,0,0,3,,1,0
+https://w3id.org/spaces/PSE8/Nanopublications-Hackathon,Nanopublications Hackathon,Event,1,0,5,2026-02-04,6,0,0,12,https://w3id.org/spaces/PSE8,0,0
+https://w3id.org/spaces/ReproNanopub,How Nanopublications enable Reproducible Research,Event,1,0,2,2026-01-09,4,0,0,8,,0,0
+https://w3id.org/spaces/Snakemake_Community,Snakemake Community,Group,1,0,1,2026-03-22,1,0,0,2,,0,1
+https://w3id.org/spaces/TDWG,TDWG,Alliance,1,0,1,2026-08-26,1,0,0,0,,1,0
+https://w3id.org/spaces/TDWG2026,TDWG 2026,Event,1,0,1,2026-08-26,1,0,0,2,https://w3id.org/spaces/TDWG,0,0
+https://w3id.org/spaces/TheNanoPub,The Nano Pub,Community,1,0,1,2026-05-06,2,0,0,7,,0,0
+https://w3id.org/spaces/TidBits,TidBits | Research Publication Bits,Group,1,0,1,2026-09-25,3,0,0,0,,0,0
+https://w3id.org/spaces/WorldBiodiversityForum2026,World Biodiversity Forum 2026,Event,1,0,1,2026-06-12,2,0,0,2,,0,0
+https://w3id.org/spaces/aaa-group,AAA example group,Group,0,0,1,2026-03-23,0,0,0,0,,0,0
+https://w3id.org/spaces/aaa-group/test,test sub-group,Group,0,0,1,2026-03-23,0,0,0,0,,0,0
+https://w3id.org/spaces/aaa-group/test-group2,test group 2,Group,0,0,1,2026-03-23,0,0,0,0,,0,0
+https://w3id.org/spaces/aaa-test-group,AAA test group,Group,0,0,1,2026-03-23,0,0,0,0,,0,0
+https://w3id.org/spaces/another-test-group,a group for testing...,Group,0,0,1,2026-03-23,0,0,0,0,,0,0
+https://w3id.org/spaces/beetles,Beetles,Community,0,0,1,2026-02-12,0,0,0,0,,0,0
+https://w3id.org/spaces/biochementity,Biochementity,Community,0,0,1,2026-06-10,0,0,0,0,,0,0
+https://w3id.org/spaces/biodiversity,Biodiversity,Community,1,0,1,2026-05-27,6,3,0,0,,0,14
+https://w3id.org/spaces/biohackathon-europe/2026,BioHackathon Europe 2026,Event,1,0,1,2026-03-23,2,0,0,5,,1,0
+https://w3id.org/spaces/biohackathon-europe/2026/project3,BioHackathon Europe 2026: Project 3 - Developing Open Standards for a Semantic Framework in Plant Specialized Metabolism,Project,1,0,1,2026-06-03,3,0,0,4,https://w3id.org/spaces/biohackathon-europe/2026,0,0
+https://w3id.org/spaces/carabid-beetles,Carabid Beetles,Community,1,0,1,2026-02-23,3,0,0,4,,0,1
+https://w3id.org/spaces/cdl/2025,Connected Data London 2025,Event,1,0,2,2026-04-08,1,0,0,1,,0,0
+https://w3id.org/spaces/cdl/2026,Connected Data London 2026,Event,1,0,3,2026-04-17,1,0,0,2,,0,0
+https://w3id.org/spaces/chemical-exposome-indicator,Chemical Exposome Indicator,Community,1,0,1,2026-08-17,3,0,1,0,https://w3id.org/spaces/peh-vocs,0,1
+https://w3id.org/spaces/chemical-exposome-matrix,Chemical Exposome Matrix community,Community,1,0,1,2026-07-01,4,0,1,0,https://w3id.org/spaces/peh-vocs,0,1
+https://w3id.org/spaces/citex/2026,CiteX 2026: Workshop on Citation Extraction and Parsing,Event,1,0,1,2026-04-24,2,0,0,2,,0,0
+https://w3id.org/spaces/climatechangeadapt,Climate Change Adaptation,Community,1,0,1,2026-07-01,2,0,0,1,,0,0
+https://w3id.org/spaces/cnl/2012,CNL 2012 - Third Workshop on Controlled Natural Language,Event,1,0,1,2026-08-28,1,0,1,0,,0,0
+https://w3id.org/spaces/cnl/2014,CNL 2014 - Fourth Workshop on Controlled Natural Language,Event,1,0,1,2026-08-28,1,0,1,0,,0,0
+https://w3id.org/spaces/colonialcollections,Colonial Collections Consortium,Alliance,1,0,1,2026-05-20,1,0,0,0,,0,0
+https://w3id.org/spaces/commons-lab,COMMONS Lab,Group,1,0,1,2026-12-07,1,0,3,0,https://w3id.org/spaces/nps4nps,0,0
+https://w3id.org/spaces/consilience,The Consilience,Organization,1,0,1,2026-11-20,2,0,1,0,,0,12
+https://w3id.org/spaces/cra-vocs,Chemical Risk Assessment Vocabularies Group,Group,1,0,1,2026-11-18,4,0,0,0,,1,2
+https://w3id.org/spaces/cui/digital-innovators,Digital Innovators,Event,1,0,1,2026-08-26,1,0,0,0,,0,0
+https://w3id.org/spaces/dbgi,Digital Botanical Gardens Initiative,Program,1,0,1,2026-12-07,1,0,0,3,https://w3id.org/spaces/emi,0,0
+https://w3id.org/spaces/delphi,Project Delphi,Group,1,0,1,2026-10-23,3,0,0,0,,0,10
+https://w3id.org/spaces/demotest,Demotest,Community,0,0,1,2026-02-27,0,0,0,0,,0,0
+https://w3id.org/spaces/desemweb/2017,DeSemWeb 2017 - First Workshop on Decentralizing the Semantic Web,Event,1,0,1,2026-08-28,1,0,1,0,,0,0
+https://w3id.org/spaces/desemweb/2018,DeSemWeb 2018 - Second Workshop on Decentralizing the Semantic Web,Event,1,0,1,2026-08-28,1,0,1,0,,0,0
+https://w3id.org/spaces/discoursegraphs,The Discourse Graph project,Group,1,0,2,2025-12-11,1,0,0,0,,0,0
+https://w3id.org/spaces/disgenet,DisGeNET,Group,1,0,1,2026-12-09,1,0,0,0,,0,6
+https://w3id.org/spaces/dissco,DiSSCo - Distributed System of Scientific Collections,Organization,1,0,1,2026-09-03,4,0,0,0,,0,2
+https://w3id.org/spaces/eccb/2026/communities-day/fair,From FAIR principles to data pipelines,Event,1,0,1,2026-09-04,2,0,0,2,,0,0
+https://w3id.org/spaces/ekaw/2026,EKAW 2026: The 25th International Conference on Knowledge Engineering and Knowledge Management,Event,1,0,1,2026-09-18,1,0,0,2,,5,1
+https://w3id.org/spaces/ekaw/2026/km4law,KM4LAW: Knowledge Management and Process Mining for Law,Event conference-ontology.owl#Workshop,1,0,1,2026-09-18,1,0,4,0,https://w3id.org/spaces/ekaw/2026,0,0
+https://w3id.org/spaces/ekaw/2026/neural-networks-meet-explicit-knowledge-representation,Neural Networks meet Explicit Knowledge Representation: Towards Mechanistic Interpretability and Neuro-symbolic Modeling by-design,Event conference-ontology.owl#Tutorial,1,0,1,2026-09-18,1,0,0,0,https://w3id.org/spaces/ekaw/2026,0,0
+https://w3id.org/spaces/ekaw/2026/pwm3,PwM3: Playing with Meanings workshop,Event conference-ontology.owl#Workshop,1,0,1,2026-09-18,1,0,3,0,https://w3id.org/spaces/ekaw/2026,0,0
+https://w3id.org/spaces/ekaw/2026/ula-swet,ULA-SWeT: Unlocking Legal Automation with Semantic Web Technology,Event conference-ontology.owl#Tutorial,1,0,1,2026-09-18,1,0,0,0,https://w3id.org/spaces/ekaw/2026,0,0
+https://w3id.org/spaces/ekaw/2026/x-tail,X-TAIL: Extraction and exploitation of long-TAIL Knowledge with LLMs and KGs,Event conference-ontology.owl#Workshop,1,0,1,2026-09-18,1,0,0,0,https://w3id.org/spaces/ekaw/2026,0,0
+https://w3id.org/spaces/emi,Earth Metabolome Initiative,Organization,1,0,1,2026-12-07,1,0,0,3,,1,0
+https://w3id.org/spaces/endorse/2025,The European Data Conference on Reference Data and Semantics (ENDORSE),Event,1,0,1,2026-04-08,1,0,0,1,,0,0
+https://w3id.org/spaces/eswc/2025,22nd European Semantic Web Conference (ESWC),Event,1,0,1,2026-09-16,2,0,0,1,,0,0
+https://w3id.org/spaces/eswc/2026,23rd European Semantic Web Conference (ESWC),Event,1,0,1,2026-03-23,1,0,0,2,,0,0
+https://w3id.org/spaces/eswc/2027,24th European Semantic Web Conference (ESWC),Event,1,0,1,2026-09-18,1,0,0,1,,0,0
+https://w3id.org/spaces/example/bar,Foo bar example conference,Event,1,1,1,2026-08-13,3,0,1,1,,0,0
+https://w3id.org/spaces/example/foo,Foo example conference,Event,1,1,1,2026-08-13,2,0,0,1,,0,0
+https://w3id.org/spaces/exploring-provenance-nanopublications,Exploring Nanopublications for Provenance Research Data,Community,1,0,1,2026-05-05,1,0,0,0,,0,0
+https://w3id.org/spaces/fair,FAIR,Community,1,0,1,2025-12-10,4,0,0,0,,0,1
+https://w3id.org/spaces/fair2adapt-cs4,FAIR2Adapt Case Study 4: Portugal Climate Adaptation,Community,1,0,1,2025-12-22,2,0,0,0,,0,0
+https://w3id.org/spaces/fairclimatematchmaker,FAIR Climate MatchMaker,Community,1,0,1,2026-10-29,3,0,0,0,,0,0
+https://w3id.org/spaces/fairconnect,FAIR Connect,Outlet,0,0,1,2025-09-22,0,0,0,0,,0,0
+https://w3id.org/spaces/fairff-group,FAIR Funding Framework group,Group,1,0,1,2025-11-20,4,0,0,0,,0,1
+https://w3id.org/spaces/fairplus,FAIRplus,Community,1,0,1,2026-09-04,1,0,1,0,,0,7
+https://w3id.org/spaces/fdo-conference-2026,3rd FAIR Digital Objects Conference,Event,1,0,1,2026-03-13,3,0,0,30,,1,0
+https://w3id.org/spaces/fdo-conference-2026/training-day,Training Day of FDO Conference 2026,Event,1,0,1,2026-03-22,1,0,0,13,https://w3id.org/spaces/fdo-conference-2026,0,0
+https://w3id.org/spaces/fdo-connect,FDO Connect,Project,1,0,1,2025-10-03,3,0,0,5,,0,1
+https://w3id.org/spaces/fenac,Fearless Early Nanopub Adopter Club,Community,1,0,2,2025-12-05,4,0,0,23,,0,0
+https://w3id.org/spaces/fff,FAIRification Framework group,Group,1,0,2,2026-01-12,7,0,0,0,,0,3
+https://w3id.org/spaces/fip-group,FAIR Implementation Profile (FIP) group,Group,0,0,2,2025-11-20,0,0,0,0,,0,0
+https://w3id.org/spaces/fois/2026,FOIS 2026: 16th International Conference on Formal Ontology in Information Systems,Event,1,0,1,2026-09-18,1,0,0,1,,0,0
+https://w3id.org/spaces/genaikg,GenAI with Knowledge Graphs,Community,1,0,1,2026-01-13,4,0,0,0,,0,1
+https://w3id.org/spaces/gofair,GO FAIR Foundation,Organization,1,0,1,2026-05-06,2,0,0,0,,1,1
+https://w3id.org/spaces/gofair/3pff,3PFF: the Three Point FAIRification Framework,Program,0,0,3,2026-05-06,0,0,0,0,,0,0
+https://w3id.org/spaces/impresso,Impresso (pilot),Group,1,0,1,2026-12-15,2,0,0,0,,0,4
+https://w3id.org/spaces/incubator/project2,nanopublication-Enhanced Open Science Communication (nEOSC),Project,0,0,1,2025-09-15,0,0,0,0,,0,0
+https://w3id.org/spaces/ios/ds,Data Science,Outlet,1,0,2,2025-09-15,2,0,0,0,,0,0
+https://w3id.org/spaces/iosp/2026,IOSP 2026: Institute of Open Science Practices,Event,1,0,1,2026-10-09,3,0,2,17,,0,0
+https://w3id.org/spaces/iswc/2026,25th International Semantic Web Conference (ISWC) 2026,Event,1,0,3,2026-03-19,2,0,68,8,,40,1
+https://w3id.org/spaces/iswc/2026/aiaa4ke,AIAA4KE: 1st Workshop on AI-assisted Approaches to Knowledge Engineering,Event conference-ontology.owl#Workshop,1,0,1,2026-10-09,2,0,12,0,https://w3id.org/spaces/iswc/2026,0,0
+https://w3id.org/spaces/iswc/2026/argo,ARGO: Agentic Retrieval and Graph Orchestration for Document Knowledge Systems,Event conference-ontology.owl#Tutorial,1,0,1,2026-10-09,2,0,2,0,https://w3id.org/spaces/iswc/2026,0,0
+https://w3id.org/spaces/iswc/2026/charged,Computational cHallenges fRom hiGhly divErse Data (CHARGED),Event conference-ontology.owl#Session,1,0,1,2026-10-09,2,0,4,0,https://w3id.org/spaces/iswc/2026,0,0
+https://w3id.org/spaces/iswc/2026/ckge,"Continual Knowledge Graph Embedding: Foundations, Methods, and Open Challenges",Event conference-ontology.owl#Tutorial,1,0,1,2026-10-09,2,0,2,0,https://w3id.org/spaces/iswc/2026,0,0
+https://w3id.org/spaces/iswc/2026/dds,"Data-Driven Storytelling: Bridging Knowledge Graphs, GenAI, and Narrative (DDS 2026)",Event conference-ontology.owl#Workshop,1,0,1,2026-10-09,2,0,0,0,https://w3id.org/spaces/iswc/2026,0,0
+https://w3id.org/spaces/iswc/2026/dmkg,2nd International Workshop on Data Management for Knowledge Graphs (DMKG 2026),Event conference-ontology.owl#Workshop,1,0,1,2026-10-09,3,0,26,1,https://w3id.org/spaces/iswc/2026,0,0
+https://w3id.org/spaces/iswc/2026/doctoral-consortium,Doctoral Consortium,Event conference-ontology.owl#Session,1,0,1,2026-10-09,2,0,0,0,https://w3id.org/spaces/iswc/2026,0,0
+https://w3id.org/spaces/iswc/2026/elmke,ELMKE 2026: The 4th Workshop on Evaluation of Language Models in Knowledge Engineering,Event conference-ontology.owl#Workshop,1,0,1,2026-10-09,2,0,13,0,https://w3id.org/spaces/iswc/2026,0,0
+https://w3id.org/spaces/iswc/2026/facade-x,Façade-X Tutorial: Querying Any Format as a Knowledge Graph (FX),Event conference-ontology.owl#Tutorial,1,0,1,2026-10-09,3,0,1,0,https://w3id.org/spaces/iswc/2026,0,0
+https://w3id.org/spaces/iswc/2026/glow,Graph-Enhanced LLMs for Trustworthy Web Data Management,Event conference-ontology.owl#Workshop,1,0,1,2026-10-09,2,0,25,0,https://w3id.org/spaces/iswc/2026,0,0
+https://w3id.org/spaces/iswc/2026/good,GOOD: GOod Ontologies and how to Develop them,Event conference-ontology.owl#Tutorial,1,0,1,2026-10-09,2,0,0,0,https://w3id.org/spaces/iswc/2026,0,0
+https://w3id.org/spaces/iswc/2026/kg-nesy,KG-NeSy: The Third Workshop on Knowledge Graphs and Neurosymbolic AI,Event conference-ontology.owl#Workshop,1,0,1,2026-10-09,2,0,22,1,https://w3id.org/spaces/iswc/2026,0,0
+https://w3id.org/spaces/iswc/2026/kg4di,Knowledge Graphs for Data Interoperability with Chimera (KG4DI),Event conference-ontology.owl#Tutorial,1,0,1,2026-10-09,2,0,2,0,https://w3id.org/spaces/iswc/2026,0,0
+https://w3id.org/spaces/iswc/2026/kgmdse,Workshop on Knowledge Graphs and Model-driven Systems Engineering (KGMDSE),Event conference-ontology.owl#Workshop,1,0,1,2026-10-09,2,0,19,0,https://w3id.org/spaces/iswc/2026,0,0
+https://w3id.org/spaces/iswc/2026/llms4ol,LLMs4OL 2026: Large Language Models for Ontology Learning,Event conference-ontology.owl#Workshop,1,0,1,2026-10-09,2,0,3,0,https://w3id.org/spaces/iswc/2026,0,0
+https://w3id.org/spaces/iswc/2026/mechanistic-interpretability,Neural Networks meet Explicit Knowledge Representation: Towards Mechanistic Interpretability and Neuro-symbolic Modeling by-design,Event conference-ontology.owl#Tutorial,1,0,1,2026-10-09,2,0,3,0,https://w3id.org/spaces/iswc/2026,0,0
+https://w3id.org/spaces/iswc/2026/mkg,Multi-dimensional Knowledge Graphs (MKG),Event conference-ontology.owl#Session,1,0,1,2026-10-09,2,0,5,0,https://w3id.org/spaces/iswc/2026,0,0
+https://w3id.org/spaces/iswc/2026/nlp4kgc,NLP4KGC 2026: 5th International Workshop on Natural Language Processing for Knowledge Graph Construction,Event conference-ontology.owl#Workshop,1,0,1,2026-10-09,2,0,18,0,https://w3id.org/spaces/iswc/2026,0,0
+https://w3id.org/spaces/iswc/2026/om,21st International Workshop on Ontology Matching (OM-2026),Event conference-ontology.owl#Workshop,1,0,1,2026-10-09,2,0,31,0,https://w3id.org/spaces/iswc/2026,0,0
+https://w3id.org/spaces/iswc/2026/ontolm,"OntoLM: Ontology Embedding, Reasoning and Construction with Language Models",Event conference-ontology.owl#Tutorial,1,0,1,2026-10-09,2,0,0,0,https://w3id.org/spaces/iswc/2026,0,0
+https://w3id.org/spaces/iswc/2026/owl-reasoning-protege,Intro to OWL Reasoning with Protégé,Event conference-ontology.owl#Tutorial,1,0,1,2026-10-09,2,0,0,0,https://w3id.org/spaces/iswc/2026,0,0
+https://w3id.org/spaces/iswc/2026/personal-kgs,Personal Knowledge Graphs for LLM-Powered Decentralized Recommendations,Event conference-ontology.owl#Tutorial,1,0,1,2026-10-09,2,0,2,0,https://w3id.org/spaces/iswc/2026,0,0
+https://w3id.org/spaces/iswc/2026/property-graph-partitioning,Semantic-Aware Partitioning of Property Graphs,Event conference-ontology.owl#Tutorial,1,0,1,2026-10-09,2,0,4,0,https://w3id.org/spaces/iswc/2026,0,0
+https://w3id.org/spaces/iswc/2026/rage-kg,3rd International Workshop on Retrieval-Augmented Generation Enabled by Knowledge Graphs (RAGE-KG 2026),Event conference-ontology.owl#Workshop,1,0,1,2026-10-09,2,0,3,0,https://w3id.org/spaces/iswc/2026,0,0
+https://w3id.org/spaces/iswc/2026/redq,ReDQ: Rethinking Data Quality for Generative AI and Knowledge Graphs,Event conference-ontology.owl#Session,1,0,1,2026-10-09,2,0,3,0,https://w3id.org/spaces/iswc/2026,0,0
+https://w3id.org/spaces/iswc/2026/sawa,"SAWA: Semantic Affordances for the Web of Agents: Bridging Multi-Agent Systems, Semantic Web Services, and Agentic AI",Event conference-ontology.owl#Session,1,0,1,2026-10-09,2,0,0,0,https://w3id.org/spaces/iswc/2026,0,0
+https://w3id.org/spaces/iswc/2026/sci-k,"6th International Workshop on Scientific Knowledge Representation, Discovery, and Assessment (Sci-K 2026)",Event conference-ontology.owl#Workshop,1,0,1,2026-10-09,3,0,45,5,https://w3id.org/spaces/iswc/2026,0,0
+https://w3id.org/spaces/iswc/2026/scope,SCOPE - Using SHACL and OWL in Combination for Practical Knowledge Graph Editing,Event conference-ontology.owl#Tutorial,1,0,1,2026-10-09,2,0,0,0,https://w3id.org/spaces/iswc/2026,0,0
+https://w3id.org/spaces/iswc/2026/semats,SeMatS 2026 Third International Workshop on Semantic Materials Science: Harnessing the Power of Semantic Web Technologies in Materials Science,Event conference-ontology.owl#Workshop,1,0,1,2026-10-09,3,0,26,0,https://w3id.org/spaces/iswc/2026,0,0
+https://w3id.org/spaces/iswc/2026/semiim,Fourth International Workshop on Semantic Industrial Information Modelling (SemIIM),Event conference-ontology.owl#Workshop,1,0,1,2026-10-09,2,0,12,0,https://w3id.org/spaces/iswc/2026,0,0
+https://w3id.org/spaces/iswc/2026/shapes-for-kgs,Shapes for Knowledge Graphs,Event conference-ontology.owl#Tutorial,1,0,1,2026-10-09,2,0,1,0,https://w3id.org/spaces/iswc/2026,0,0
+https://w3id.org/spaces/iswc/2026/spark,SPARK 2026 - First International Workshop on Spatial Intelligence and Reasoning Enabled by Knowledge Graphs and Foundation Models,Event conference-ontology.owl#Workshop,1,0,1,2026-10-09,2,0,14,0,https://w3id.org/spaces/iswc/2026,0,0
+https://w3id.org/spaces/iswc/2026/swodch,"6th International Workshop on Semantic Web and Ontology Design for Cultural Heritage, SWODCH 2026",Event conference-ontology.owl#Workshop,1,0,1,2026-10-09,2,0,26,0,https://w3id.org/spaces/iswc/2026,0,0
+https://w3id.org/spaces/iswc/2026/taapaai,TAAPAAI: Towards Agendas for Advancing Personal Agentic Artificial Intelligence,Event conference-ontology.owl#Session,1,0,1,2026-10-09,2,0,4,0,https://w3id.org/spaces/iswc/2026,0,0
+https://w3id.org/spaces/iswc/2026/ula-swet,Unlocking Legal Automation with Semantic Web Technology (ULA-SWeT),Event conference-ontology.owl#Tutorial,1,0,1,2026-10-09,2,0,0,0,https://w3id.org/spaces/iswc/2026,0,0
+https://w3id.org/spaces/iswc/2026/vocbench,VocBench & Co.: Encompassing the Full Data Lifecycle,Event conference-ontology.owl#Tutorial,1,0,1,2026-10-09,2,0,0,0,https://w3id.org/spaces/iswc/2026,0,0
+https://w3id.org/spaces/iswc/2026/wikidata,6th Wikidata Workshop,Event conference-ontology.owl#Workshop,1,0,1,2026-10-09,2,0,19,0,https://w3id.org/spaces/iswc/2026,0,0
+https://w3id.org/spaces/iswc/2026/wikikgqa,WikiKGQA: Wiki-Based Knowledge Graph Question Answering Challenge,Event conference-ontology.owl#Workshop,1,0,1,2026-10-09,3,0,6,0,https://w3id.org/spaces/iswc/2026,0,0
+https://w3id.org/spaces/iswc/2026/wop,17th Workshop on Ontology Design and Patterns (WOP) 2026,Event conference-ontology.owl#Workshop,1,0,1,2026-10-09,2,0,15,0,https://w3id.org/spaces/iswc/2026,0,0
+https://w3id.org/spaces/iswc/2026/xai-kg,International Workshop on Explainable AI and Knowledge Graphs (XAI+KG),Event conference-ontology.owl#Workshop,1,0,1,2026-10-09,2,0,19,0,https://w3id.org/spaces/iswc/2026,0,0
+https://w3id.org/spaces/isws/2025,ISWS25 International Semantic Web Research Summer School,Event,1,0,1,2026-09-16,1,0,2,1,,0,0
+https://w3id.org/spaces/italian-tech-forum/2026,Italian Tech Forum 2026,Event,1,0,1,2026-04-08,1,0,0,1,,0,0
+https://w3id.org/spaces/kgc/2024,The Knowledge Graph Conference 2024,Event,1,0,1,2026-08-26,1,0,0,1,,0,0
+https://w3id.org/spaces/kgc/2026,The Knowledge Graph Conference 2026,Event,1,0,2,2026-04-08,2,0,0,2,,0,0
+https://w3id.org/spaces/kgc/2027,The Knowledge Graph Conference 2027,Event,1,0,1,2026-09-16,1,0,0,1,,0,0
+https://w3id.org/spaces/kmworld/europe/2026,KMWorld Europe 2026,Event,1,0,1,2026-09-16,1,0,0,0,,0,0
+https://w3id.org/spaces/knowledge-graph-forum/2022,Knowledge Graph Forum 2022,Event,1,0,1,2026-08-26,1,0,0,1,,0,0
+https://w3id.org/spaces/knowledge-graph-forum/2024,Knowledge Graph Forum 2024,Event,1,0,1,2026-09-01,1,0,0,1,,0,0
+https://w3id.org/spaces/knowledgepixels,Knowledge Pixels,Group Organization,1,0,5,2025-09-10,4,0,4,0,,6,45
+https://w3id.org/spaces/knowledgepixels-incubator,Knowledge Pixels Incubator,Program,0,0,1,2025-09-10,0,0,0,0,,0,0
+https://w3id.org/spaces/knowledgepixels/fairagro-talk-20260601,"Nanopublications: Small Package, Big FAIR Impact",Event,1,0,2,2026-06-01,1,0,0,9,https://w3id.org/spaces/knowledgepixels,0,0
+https://w3id.org/spaces/knowledgepixels/incubator,Knowledge Pixels Incubator,Program,1,0,2,2025-09-11,3,0,0,6,https://w3id.org/spaces/knowledgepixels,8,1
+https://w3id.org/spaces/knowledgepixels/incubator/officehours,Knowledge Pixels Incubator Office Hours,Program,1,0,1,2026-05-20,3,0,0,0,https://w3id.org/spaces/knowledgepixels/incubator,30,0
+https://w3id.org/spaces/knowledgepixels/incubator/officehours/20260520,Knowledge Pixels Incubator Office Hour 20 May 2026,Event,1,0,2,2026-05-20,3,0,0,5,https://w3id.org/spaces/knowledgepixels/incubator/officehours,0,0
+https://w3id.org/spaces/knowledgepixels/incubator/officehours/20260527,Knowledge Pixels Incubator Office Hour 27 May 2026,Event,1,0,2,2026-05-27,3,0,0,4,https://w3id.org/spaces/knowledgepixels/incubator/officehours,0,0
+https://w3id.org/spaces/knowledgepixels/incubator/officehours/20260603,Knowledge Pixels Incubator Office Hour 3 June 2026,Event,1,0,1,2026-06-03,3,0,0,5,https://w3id.org/spaces/knowledgepixels/incubator/officehours,0,0
+https://w3id.org/spaces/knowledgepixels/incubator/officehours/20260610,Knowledge Pixels Incubator Office Hour 3 June 2026,Event,1,0,1,2026-06-10,3,0,0,4,https://w3id.org/spaces/knowledgepixels/incubator/officehours,0,0
+https://w3id.org/spaces/knowledgepixels/incubator/officehours/20260617,Knowledge Pixels Incubator Office Hour 17 June 2026,Event,1,0,1,2026-06-17,3,0,0,5,https://w3id.org/spaces/knowledgepixels/incubator/officehours,0,0
+https://w3id.org/spaces/knowledgepixels/incubator/officehours/20260624,Knowledge Pixels Incubator Office Hour 24 June 2026,Event,1,0,1,2026-06-24,3,0,0,5,https://w3id.org/spaces/knowledgepixels/incubator/officehours,0,0
+https://w3id.org/spaces/knowledgepixels/incubator/officehours/20260701,Office Hour 1 Juli 2026,Event,1,0,1,2026-06-26,3,0,0,4,https://w3id.org/spaces/knowledgepixels/incubator/officehours,0,0
+https://w3id.org/spaces/knowledgepixels/incubator/officehours/20260708,Office Hour 8 July 2026,Event,1,0,1,2026-07-07,3,0,0,3,https://w3id.org/spaces/knowledgepixels/incubator/officehours,0,0
+https://w3id.org/spaces/knowledgepixels/incubator/officehours/20260715,Office Hour 15 July 2026,Event,1,0,1,2026-07-15,3,0,0,6,https://w3id.org/spaces/knowledgepixels/incubator/officehours,0,0
+https://w3id.org/spaces/knowledgepixels/incubator/officehours/20260729,Office Hour 29 July 2026,Event,1,0,1,2026-07-29,3,0,0,3,https://w3id.org/spaces/knowledgepixels/incubator/officehours,0,0
+https://w3id.org/spaces/knowledgepixels/incubator/officehours/20260805,Office Hour 5 August 2026,Event,1,0,1,2026-08-05,3,0,0,4,https://w3id.org/spaces/knowledgepixels/incubator/officehours,0,0
+https://w3id.org/spaces/knowledgepixels/incubator/officehours/20260812,Office Hour 12 August 2026,Event,1,0,1,2026-08-12,3,0,0,4,https://w3id.org/spaces/knowledgepixels/incubator/officehours,0,0
+https://w3id.org/spaces/knowledgepixels/incubator/officehours/20260819,Office Hour 19 August 2026,Event,1,0,3,2026-08-14,3,0,0,6,https://w3id.org/spaces/knowledgepixels/incubator/officehours,0,0
+https://w3id.org/spaces/knowledgepixels/incubator/officehours/20260826,Office Hour 26 August 2026,Event,1,0,1,2026-08-19,3,0,0,3,https://w3id.org/spaces/knowledgepixels/incubator/officehours,0,0
+https://w3id.org/spaces/knowledgepixels/incubator/officehours/20260902,Office Hour 2 September 2026,Event,1,0,1,2026-08-26,3,0,0,5,https://w3id.org/spaces/knowledgepixels/incubator/officehours,0,0
+https://w3id.org/spaces/knowledgepixels/incubator/officehours/20260907,Office Hour 7 September 2026,Event,0,0,1,2026-10-07,0,0,0,0,,0,0
+https://w3id.org/spaces/knowledgepixels/incubator/officehours/20260909,Office Hour 9 September 2026,Event,1,0,1,2026-09-02,3,0,0,6,https://w3id.org/spaces/knowledgepixels/incubator/officehours,0,0
+https://w3id.org/spaces/knowledgepixels/incubator/officehours/20260916,Office Hour 16 September 2026,Event,1,0,1,2026-09-09,3,0,0,2,https://w3id.org/spaces/knowledgepixels/incubator/officehours,0,0
+https://w3id.org/spaces/knowledgepixels/incubator/officehours/20260923,Office Hour 23 September 2026,Event,1,0,1,2026-09-23,3,0,0,2,https://w3id.org/spaces/knowledgepixels/incubator/officehours,0,0
+https://w3id.org/spaces/knowledgepixels/incubator/officehours/20260930,Office Hour 30 September 2026,Event,1,0,1,2026-09-23,3,0,0,3,https://w3id.org/spaces/knowledgepixels/incubator/officehours,0,0
+https://w3id.org/spaces/knowledgepixels/incubator/officehours/20261007,Office Hour 7 October 2026,Event,1,0,1,2026-10-07,3,0,0,6,https://w3id.org/spaces/knowledgepixels/incubator/officehours,0,0
+https://w3id.org/spaces/knowledgepixels/incubator/officehours/20261014,Office Hour 14 October 2026,Event,1,0,1,2026-10-13,4,0,0,3,https://w3id.org/spaces/knowledgepixels/incubator/officehours,0,0
+https://w3id.org/spaces/knowledgepixels/incubator/officehours/20261021,Office Hour 21 October 2026,Event,1,0,1,2026-10-14,3,0,0,3,https://w3id.org/spaces/knowledgepixels/incubator/officehours,0,0
+https://w3id.org/spaces/knowledgepixels/incubator/officehours/20261028,Office Hour 28 October 2026,Event,1,0,1,2026-10-24,3,0,0,5,https://w3id.org/spaces/knowledgepixels/incubator/officehours,0,0
+https://w3id.org/spaces/knowledgepixels/incubator/officehours/20261104,Office Hour 04 November 2026,Event,1,0,1,2026-11-03,4,0,0,5,https://w3id.org/spaces/knowledgepixels/incubator/officehours,0,0
+https://w3id.org/spaces/knowledgepixels/incubator/officehours/20261111,Office Hour 11 November 2026,Event,1,0,1,2026-11-10,3,0,0,3,https://w3id.org/spaces/knowledgepixels/incubator/officehours,0,0
+https://w3id.org/spaces/knowledgepixels/incubator/officehours/20261118,Office Hour 18 November 2026,Event,1,0,1,2026-11-11,3,0,0,5,https://w3id.org/spaces/knowledgepixels/incubator/officehours,0,0
+https://w3id.org/spaces/knowledgepixels/incubator/officehours/20261125,Office Hour 25 November 2026,Event,1,0,1,2026-11-18,3,0,0,4,https://w3id.org/spaces/knowledgepixels/incubator/officehours,0,0
+https://w3id.org/spaces/knowledgepixels/incubator/officehours/20261202,Office Hour 2 December 2026,Event,1,0,1,2026-11-25,3,0,0,4,https://w3id.org/spaces/knowledgepixels/incubator/officehours,0,0
+https://w3id.org/spaces/knowledgepixels/incubator/officehours/20261209,Office Hour 9 December 2026,Event,1,0,1,2026-12-02,3,0,0,3,https://w3id.org/spaces/knowledgepixels/incubator/officehours,0,0
+https://w3id.org/spaces/knowledgepixels/incubator/officehours/20261221,Office Hour 21 December 2026,Event,1,0,1,2026-12-14,3,0,0,3,https://w3id.org/spaces/knowledgepixels/incubator/officehours,0,0
+https://w3id.org/spaces/knowledgepixels/incubator/project1,FAIR Vocabularies for Chemical Risk Assessment,Project,1,0,4,2025-09-15,2,1,0,3,https://w3id.org/spaces/knowledgepixels/incubator,0,1
+https://w3id.org/spaces/knowledgepixels/incubator/project2,nanopublication-Enhanced Open Science Communication (nEOSC),Project,1,0,4,2025-09-15,2,1,0,2,https://w3id.org/spaces/knowledgepixels/incubator,0,0
+https://w3id.org/spaces/knowledgepixels/incubator/project3,Integrating DCAT-compliant nanopublications and EHDS-metadata,Project,1,0,4,2025-09-15,2,1,0,3,https://w3id.org/spaces/knowledgepixels/incubator,0,0
+https://w3id.org/spaces/knowledgepixels/incubator/project4,FAIRification of mass spectrometry workflows using FDOs,Project,1,0,5,2025-10-16,2,1,0,3,https://w3id.org/spaces/knowledgepixels/incubator,0,0
+https://w3id.org/spaces/knowledgepixels/incubator/project5,KPI #5: A community-driven linked knowledge base for plant specialized metabolism,Project,1,0,2,2026-03-31,2,1,0,3,https://w3id.org/spaces/knowledgepixels/incubator,0,0
+https://w3id.org/spaces/knowledgepixels/incubator/project6,Knowledge Pixels Incubator #6: Nanopublications in Natural Product Drug Discovery,Project,1,0,1,2026-07-01,2,1,0,0,https://w3id.org/spaces/knowledgepixels/incubator,0,0
+https://w3id.org/spaces/knowledgepixels/incubator/project7,Knowledge Pixels Incubator #7: Nanopublication-Based Capture of Microbial Genetic/Epigenetic Variants and Phenotypes,Project,1,0,1,2026-11-10,2,1,0,1,https://w3id.org/spaces/knowledgepixels/incubator,0,0
+https://w3id.org/spaces/knowledgepixels/ko2025guestlecture,Knowledge Modeling,Event,0,0,1,2025-09-30,0,0,0,0,,0,0
+https://w3id.org/spaces/knowledgepixels/ko2025lecture9,Lecture 9 of Knowledge Organization: Knowledge Modeling,Event,1,0,1,2025-09-30,2,0,0,5,https://w3id.org/spaces/knowledgepixels,0,0
+https://w3id.org/spaces/knowledgepixels/nanoarguments,Nanoarguments,Project,1,0,2,2026-04-21,4,0,0,2,https://w3id.org/spaces/knowledgepixels,1,13
+https://w3id.org/spaces/knowledgepixels/nanoarguments/pilot,Nanoarguments community pilot,Campaign,1,0,1,2026-11-18,3,0,0,2,https://w3id.org/spaces/knowledgepixels/nanoarguments,0,0
+https://w3id.org/spaces/knowledgepixels/nanodash,Nanodash,Group,1,0,1,2026-04-13,4,0,0,0,https://w3id.org/spaces/knowledgepixels,0,22
+https://w3id.org/spaces/knowledgepixels/news,Knowledge Pixels News,Outlet,0,0,1,2025-10-30,0,0,0,0,,0,0
+https://w3id.org/spaces/knowledgepixels/sdsc-demo-20260528,Demo session for Swiss Data Science Center,Event,1,1,1,2026-05-28,1,0,0,4,https://w3id.org/spaces/knowledgepixels,0,0
+https://w3id.org/spaces/liddi,LIDDI,Group,1,0,1,2026-12-08,1,0,0,0,,0,9
+https://w3id.org/spaces/mac,MAC | Metabolomics and Analytics Center,Group,1,0,1,2025-11-05,4,0,0,0,,0,3
+https://w3id.org/spaces/marine-biodiversity,Marine Biodiversity,Community,1,0,1,2026-03-31,4,0,0,0,,0,1
+https://w3id.org/spaces/metabolomics,Metabolomics,Community,1,0,1,2025-11-05,4,0,0,0,,0,1
+https://w3id.org/spaces/mira,MIRA,Community,1,0,1,2026-10-01,4,0,1,0,,0,20
+https://w3id.org/spaces/mvikg,Microbial Variants Insights Knowledge Graph,Group,1,0,1,2026-11-02,2,0,0,0,,0,26
+https://w3id.org/spaces/nanopub,Nanopub Community,Community,1,0,3,2025-09-11,12,0,1,1,,3,22
+https://w3id.org/spaces/nanopub-community,Nanopub Community,Community,0,0,1,2025-09-10,0,0,0,0,,0,0
+https://w3id.org/spaces/nanopub-ecosystem-paper,Nanopub ecosystem paper project,Project,1,0,1,2026-08-18,1,0,7,0,,0,0
+https://w3id.org/spaces/nanopub/nanosessions,Nano Sessions,Program,1,0,2,2025-09-11,2,0,0,0,https://w3id.org/spaces/nanopub,14,0
+https://w3id.org/spaces/nanopub/nanosessions/session24,Nano Session #24,Event,1,0,1,2025-09-15,2,0,0,4,https://w3id.org/spaces/nanopub/nanosessions,0,0
+https://w3id.org/spaces/nanopub/nanosessions/session25,Nano Session #25,Event,1,0,1,2025-11-03,3,0,0,4,https://w3id.org/spaces/nanopub/nanosessions,0,0
+https://w3id.org/spaces/nanopub/nanosessions/session26,Nano Session #26,Event,1,0,1,2025-11-19,2,0,0,7,https://w3id.org/spaces/nanopub/nanosessions,0,0
+https://w3id.org/spaces/nanopub/nanosessions/session27,Nano Session #27,Event,1,0,1,2025-12-15,2,0,0,8,https://w3id.org/spaces/nanopub/nanosessions,0,0
+https://w3id.org/spaces/nanopub/nanosessions/session28,Nano Session #28,Event,1,0,1,2026-02-04,4,0,0,13,https://w3id.org/spaces/nanopub/nanosessions,0,0
+https://w3id.org/spaces/nanopub/nanosessions/session29,Nano Session #29,Event,1,0,5,2026-03-13,3,0,0,11,https://w3id.org/spaces/nanopub/nanosessions,0,0
+https://w3id.org/spaces/nanopub/nanosessions/session30,Nano Session #30,Event,1,0,2,2026-04-08,3,0,0,12,https://w3id.org/spaces/nanopub/nanosessions,0,0
+https://w3id.org/spaces/nanopub/nanosessions/session31,Nano Session #31,Event,1,0,4,2026-04-21,3,0,0,11,https://w3id.org/spaces/nanopub/nanosessions,1,0
+https://w3id.org/spaces/nanopub/nanosessions/session31/kgc-segment,Nano Session #31 KGC segment,Event,1,0,2,2026-05-04,2,0,0,2,https://w3id.org/spaces/nanopub/nanosessions/session31,0,0
+https://w3id.org/spaces/nanopub/nanosessions/session32,Nano Session #32,Event,1,0,1,2026-05-22,3,0,0,10,https://w3id.org/spaces/nanopub/nanosessions,0,0
+https://w3id.org/spaces/nanopub/nanosessions/session33,Nano Session #33,Event,1,0,1,2026-06-29,3,0,0,10,https://w3id.org/spaces/nanopub/nanosessions,0,0
+https://w3id.org/spaces/nanopub/nanosessions/session34,Nano Session #34,Event,1,0,1,2026-09-01,4,0,2,10,https://w3id.org/spaces/nanopub/nanosessions,0,0
+https://w3id.org/spaces/nanopub/nanosessions/session35,Nano Session #35,Event,1,0,1,2026-10-09,4,0,0,7,https://w3id.org/spaces/nanopub/nanosessions,0,0
+https://w3id.org/spaces/nanopub/nanosessions/session36,Nano Session #36,Event,1,0,1,2026-10-29,5,0,0,8,https://w3id.org/spaces/nanopub/nanosessions,0,0
+https://w3id.org/spaces/nanopub/nanosessions/session37,Nano Session #,Event,1,0,1,2026-12-07,4,0,0,9,https://w3id.org/spaces/nanopub/nanosessions,0,0
+https://w3id.org/spaces/nanopub/tutorial-eswc2025,Nanopublication Tutorial at ESWC 2025,Event,1,0,2,2025-09-15,4,0,0,8,https://w3id.org/spaces/nanopub,0,0
+https://w3id.org/spaces/nanoreatch,Nanoreatch,Group,1,0,1,2026-05-29,2,0,0,0,,0,1
+https://w3id.org/spaces/nanosessions,Nano Sessions,Program,0,0,1,2025-09-10,0,0,0,0,,0,0
+https://w3id.org/spaces/nanosuggestions,Nanosuggestions,Group,1,0,2,2026-01-09,2,0,0,2,,0,10
+https://w3id.org/spaces/natural-products,Natural Products,Community,1,0,1,2025-11-24,2,0,0,0,,0,0
+https://w3id.org/spaces/novatest,NovaTest,Group,1,0,1,2026-01-27,3,0,0,0,,0,0
+https://w3id.org/spaces/nps4nps,NPs4NPs: Nanopublications for Natural Products,Alliance,1,0,1,2026-12-08,6,0,0,0,,1,6
+https://w3id.org/spaces/openaire,OpenAIRE,Group,1,0,1,2026-07-28,2,0,0,0,,0,0
+https://w3id.org/spaces/openalex-paris2026,OpenAlex User Meeting Paris 2026,Event,1,0,1,2026-10-20,2,0,0,3,,0,0
+https://w3id.org/spaces/orkg-dump,ORKG dump,Group,1,0,1,2026-12-11,1,0,0,0,,0,4
+https://w3id.org/spaces/parc,PARC: Partnership for the Assessment of Risks from Chemicals,Community Project,1,0,2,2026-10-12,4,0,1,0,,3,0
+https://w3id.org/spaces/parc/env,PARC Environmental Monitoring,Community,1,0,1,2026-10-12,3,0,0,0,https://w3id.org/spaces/parc,0,0
+https://w3id.org/spaces/parc/hbm,PARC HBM,Community,1,0,1,2026-10-12,3,0,0,0,https://w3id.org/spaces/parc,0,0
+https://w3id.org/spaces/parc/toxicology,PARC Toxicology,Community,1,0,1,2026-10-12,4,0,0,0,https://w3id.org/spaces/parc,0,0
+https://w3id.org/spaces/peh-vocs,Personal Exposure Health Vocabularies group,Group,1,0,1,2026-06-05,6,0,4,0,https://w3id.org/spaces/cra-vocs,2,3
+https://w3id.org/spaces/peh-vocs/indicators,Indicator,Community,0,0,1,2026-08-12,0,0,0,0,,0,0
+https://w3id.org/spaces/pensoft,Pensoft,Organization,1,0,1,2026-08-21,4,0,0,0,,5,14
+https://w3id.org/spaces/pensoft/bdj,Biodiversity Data Journal,Outlet,1,0,1,2025-09-15,4,0,0,0,https://w3id.org/spaces/pensoft,0,0
+https://w3id.org/spaces/pensoft/rio,RIO Journal,Outlet,1,0,1,2025-09-15,4,0,0,0,https://w3id.org/spaces/pensoft,0,0
+https://w3id.org/spaces/pensoft/test/aifaircompendia/bicikl,Biodiversity Community Integrated Knowledge Library (BiCIKL),Project,1,1,1,2026-08-21,2,0,1,0,https://w3id.org/spaces/pensoft,0,0
+https://w3id.org/spaces/pensoft/test/aifaircompendia/zookeys.1289.190703,zookeys.1289.190703 test,Project,1,1,1,2026-08-21,2,0,1,0,https://w3id.org/spaces/pensoft,0,0
+https://w3id.org/spaces/pensoft/test/aifaircompendia/zookeys.150.2213,XML schemas and mark-up practices of taxonomic literature,Project,1,1,1,2026-08-21,2,0,1,0,https://w3id.org/spaces/pensoft,0,0
+https://w3id.org/spaces/plantmetwiki,PlantMetWiki,Community,1,0,4,2026-03-23,3,0,0,0,,0,0
+https://w3id.org/spaces/preset-test,Preset test group,Group,1,1,1,2026-06-03,1,0,0,0,,2,1
+https://w3id.org/spaces/preset-test/project,Preset test project,Project,1,1,1,2026-06-09,1,0,0,0,https://w3id.org/spaces/preset-test,0,0
+https://w3id.org/spaces/preset-test/sub,Preset test sub-group,Group,1,1,1,2026-06-09,1,0,0,0,https://w3id.org/spaces/preset-test,0,0
+https://w3id.org/spaces/probknow,ProbKnow,Group,0,0,1,2026-10-01,0,0,0,0,,0,0
+https://w3id.org/spaces/provenance-research-data-sandbox,Provenance Research Data Sandbox,Project,1,1,1,2026-05-06,1,0,0,0,,0,0
+https://w3id.org/spaces/rd-alliance,Research Data Alliance,Alliance,1,0,1,2026-08-21,1,0,0,0,,1,0
+https://w3id.org/spaces/rd-alliance/p27,27th Plenary Meeting (P27),Event,1,0,1,2026-08-21,2,0,0,2,https://w3id.org/spaces/rd-alliance,0,0
+https://w3id.org/spaces/rda/vp26,RDA 26th Plenary Meeting (VP26),Event,1,0,1,2026-03-16,2,0,0,1,,0,0
+https://w3id.org/spaces/rdflinked-data-unige,RDF/Linked Data Group,Group,1,0,1,2026-10-02,2,0,0,0,,15,0
+https://w3id.org/spaces/rdflinked-data-unige/2018-11-20,"RDF/Linked Data Group meeting, 20 November 2018",Event,1,0,1,2026-10-02,1,0,0,0,https://w3id.org/spaces/rdflinked-data-unige,0,0
+https://w3id.org/spaces/rdflinked-data-unige/2019-02-15,"RDF/Linked Data Group meeting, 15 February 2019",Event,1,0,1,2026-10-02,1,0,0,0,https://w3id.org/spaces/rdflinked-data-unige,0,0
+https://w3id.org/spaces/rdflinked-data-unige/2021-04-23,"RDF/Linked Data Group meeting, 23 April 2021",Event,1,0,1,2026-10-02,1,0,0,0,https://w3id.org/spaces/rdflinked-data-unige,0,0
+https://w3id.org/spaces/rdflinked-data-unige/2021-12-07,"RDF/Linked Data Group meeting, 7 December 2021",Event,1,0,1,2026-10-02,1,0,0,0,https://w3id.org/spaces/rdflinked-data-unige,0,0
+https://w3id.org/spaces/rdflinked-data-unige/2022-10-04,"RDF/Linked Data Group meeting, 4 October 2022",Event,1,0,1,2026-10-02,1,0,0,1,https://w3id.org/spaces/rdflinked-data-unige,0,0
+https://w3id.org/spaces/rdflinked-data-unige/2022-12-06,"RDF/Linked Data Group meeting, 6 December 2022",Event,1,0,1,2026-10-02,1,0,0,0,https://w3id.org/spaces/rdflinked-data-unige,0,0
+https://w3id.org/spaces/rdflinked-data-unige/2023-02-07,"RDF/Linked Data Group meeting, 7 February 2023",Event,1,0,1,2026-10-02,1,0,0,0,https://w3id.org/spaces/rdflinked-data-unige,0,0
+https://w3id.org/spaces/rdflinked-data-unige/2023-04-04,"RDF/Linked Data Group meeting, 4 April 2023",Event,1,0,1,2026-10-02,1,0,0,0,https://w3id.org/spaces/rdflinked-data-unige,0,0
+https://w3id.org/spaces/rdflinked-data-unige/2023-11-07,"RDF/Linked Data Group meeting, 7 November 2023",Event,1,0,1,2026-10-02,1,0,0,0,https://w3id.org/spaces/rdflinked-data-unige,0,0
+https://w3id.org/spaces/rdflinked-data-unige/2023-12-05,"RDF/Linked Data Group meeting, 5 December 2023",Event,1,0,1,2026-10-02,1,0,0,0,https://w3id.org/spaces/rdflinked-data-unige,0,0
+https://w3id.org/spaces/rdflinked-data-unige/2024-02-06,"RDF/Linked Data Group meeting, 6 February 2024",Event,1,0,1,2026-10-02,1,0,0,0,https://w3id.org/spaces/rdflinked-data-unige,0,0
+https://w3id.org/spaces/rdflinked-data-unige/2024-09-20,"RDF/Linked Data Group meeting, 20 September 2024",Event,1,0,1,2026-10-02,1,0,0,0,https://w3id.org/spaces/rdflinked-data-unige,0,0
+https://w3id.org/spaces/rdflinked-data-unige/2024-11-26,"RDF/Linked Data Group meeting, 26 November 2024",Event,1,0,1,2026-10-02,1,0,0,0,https://w3id.org/spaces/rdflinked-data-unige,0,0
+https://w3id.org/spaces/rdflinked-data-unige/2025-04-09,"RDF/Linked Data Group meeting, 9 April 2025",Event,1,0,1,2026-10-02,1,0,0,0,https://w3id.org/spaces/rdflinked-data-unige,0,0
+https://w3id.org/spaces/rdflinked-data-unige/2026-09-29,"RDF/Linked Data Group meeting, 29 September 2026",Event,1,0,1,2026-10-02,1,0,0,1,https://w3id.org/spaces/rdflinked-data-unige,0,0
+https://w3id.org/spaces/ro-crate,RO-Crate,Community,1,0,1,2025-11-19,2,0,0,0,,0,0
+https://w3id.org/spaces/rohub,ROHub,Community,1,0,1,2026-12-03,2,0,0,0,,0,0
+https://w3id.org/spaces/root-def-space-test,Root def space test,Group,0,0,1,2026-04-15,0,0,0,0,,0,0
+https://w3id.org/spaces/root-def-space-test2,Root def space test 2,Group,0,0,1,2026-04-15,0,0,0,0,,0,0
+https://w3id.org/spaces/root-def-space-test3,Root def space test 3,Group,1,1,1,2026-04-15,1,0,0,0,,0,0
+https://w3id.org/spaces/scao/2026,SCAO 2026: The First Swiss Colloquium on Applied Ontology,Event,1,0,1,2026-04-08,1,0,0,1,,0,0
+https://w3id.org/spaces/scao/2027,SCAO 2027: SCOR’s Second Flagship Colloquium,Event,1,0,1,2026-09-16,1,0,0,1,,0,0
+https://w3id.org/spaces/sciencelive,Science Live,Project,1,0,1,2025-10-03,2,0,0,1,,3,1
+https://w3id.org/spaces/sciencelive/dggs4eo,Discrete Global Grid Systems for Earth Observation,Project,1,0,2,2026-01-25,2,0,0,0,https://w3id.org/spaces/sciencelive,0,0
+https://w3id.org/spaces/sciencelive/pangeo,"Pangeo community for open, reproducible, scalable geoscience.",Initiative,1,0,1,2026-01-26,1,0,0,0,https://w3id.org/spaces/sciencelive,0,0
+https://w3id.org/spaces/sciencelive/quantum-biodiversity-review,Quantum Computing for Biodiversity,Project,1,0,1,2025-12-29,2,0,0,0,https://w3id.org/spaces/sciencelive,0,1
+https://w3id.org/spaces/sciencelive/testreview2,Test review 2,Project,0,0,1,2025-11-19,0,0,0,0,,0,0
+https://w3id.org/spaces/semantic-data-europe/2026,Semantic Data Europe 2026,Event,1,0,1,2026-09-16,1,0,0,0,,0,0
+https://w3id.org/spaces/semantic-data-ny/2026,Semantic Data New York 2026,Event,1,0,1,2026-09-16,2,0,0,2,,0,0
+https://w3id.org/spaces/semantic-layer-symposium/2026,Semantic Layer Symposium 2026,Event,1,0,1,2026-09-16,1,0,0,1,,0,0
+https://w3id.org/spaces/semantics/2026-eu,SEMANTiCS 2026,Event,1,0,1,2026-03-31,3,0,96,11,,13,1
+https://w3id.org/spaces/semantics/2026-eu/enterprise-semantic-layer,Enterprise Semantic Layer for SOP Automation and Agentic AI,Event conference-ontology.owl#Tutorial,1,0,1,2026-08-31,3,0,1,0,https://w3id.org/spaces/semantics/2026-eu,0,0
+https://w3id.org/spaces/semantics/2026-eu/kg-stack,"(En-)Coding The Knowledge Graph Stack: RDF, RDFS, SPARQL, SHACL, (YARR)RML",Event conference-ontology.owl#Tutorial,1,0,1,2026-08-31,4,0,2,0,https://w3id.org/spaces/semantics/2026-eu,0,0
+https://w3id.org/spaces/semantics/2026-eu/law-and-ai,Bridging Law and AI: Semantic Precision without Compromising Trust,Event conference-ontology.owl#Tutorial,1,0,1,2026-08-31,3,0,2,0,https://w3id.org/spaces/semantics/2026-eu,0,0
+https://w3id.org/spaces/semantics/2026-eu/llm-ontology-engineering,"Using LLMs as Ontology Engineers: Methods, Workflows, and Pitfalls",Event conference-ontology.owl#Tutorial,1,0,1,2026-08-31,3,0,1,0,https://w3id.org/spaces/semantics/2026-eu,0,0
+https://w3id.org/spaces/semantics/2026-eu/nanopub-tutorial,"Hands-On Nanopublications: Creating, Publishing, and Querying Structured Knowledge on a Decentralized Semantic Web Network",Event conference-ontology.owl#Tutorial,1,0,1,2026-08-14,3,0,2,11,https://w3id.org/spaces/semantics/2026-eu,0,0
+https://w3id.org/spaces/semantics/2026-eu/nxdg,NeXt-generation Data Governance 2026 (NXDG 2026),Event conference-ontology.owl#Workshop,1,0,1,2026-08-31,4,0,14,0,https://w3id.org/spaces/semantics/2026-eu,0,0
+https://w3id.org/spaces/semantics/2026-eu/sage,SAGE 2026: Semantic Architectures for Governance and Explainability,Event conference-ontology.owl#Workshop,1,0,1,2026-08-31,6,0,8,0,https://w3id.org/spaces/semantics/2026-eu,0,0
+https://w3id.org/spaces/semantics/2026-eu/sem4tra,Semantics for Transport and Logistics - Sem4tra,Event conference-ontology.owl#Workshop,1,0,1,2026-08-31,4,0,6,1,https://w3id.org/spaces/semantics/2026-eu,0,0
+https://w3id.org/spaces/semantics/2026-eu/semdev,Developers Workshop,Event conference-ontology.owl#Workshop,1,0,1,2026-08-31,5,0,2,5,https://w3id.org/spaces/semantics/2026-eu,0,0
+https://w3id.org/spaces/semantics/2026-eu/show-and-tell,Show and Tell from Practitioners,Event conference-ontology.owl#Session,1,0,1,2026-09-17,3,0,0,0,https://w3id.org/spaces/semantics/2026-eu,0,0
+https://w3id.org/spaces/semantics/2026-eu/skgi,Scaling Knowledge Graph for Industry (SKGi),Event conference-ontology.owl#Workshop,1,0,1,2026-08-31,6,0,6,0,https://w3id.org/spaces/semantics/2026-eu,0,0
+https://w3id.org/spaces/semantics/2026-eu/symgenai4sci,SymGenAI4Sci 2026: 2nd International Workshop on Symbolic and Generative AI for Science,Event conference-ontology.owl#Workshop,1,0,1,2026-08-31,7,0,10,0,https://w3id.org/spaces/semantics/2026-eu,0,0
+https://w3id.org/spaces/semantics/2026-eu/ukg,Second International Workshop on Users and Knowledge Graphs (UKG),Event conference-ontology.owl#Workshop,1,0,1,2026-08-31,6,0,14,0,https://w3id.org/spaces/semantics/2026-eu,0,0
+https://w3id.org/spaces/semic,SEMIC Conference,Alliance,1,0,1,2026-09-17,1,0,0,0,,2,0
+https://w3id.org/spaces/semic/2025,SEMIC 2025,Event,1,0,2,2026-04-08,1,0,0,1,https://w3id.org/spaces/semic,1,0
+https://w3id.org/spaces/semic/2025/ldes-workshop,Building sustainable interoperability strategies with the SEMIC LDES team,Event conference-ontology.owl#Workshop,1,0,1,2026-09-17,1,0,0,0,https://w3id.org/spaces/semic/2025,0,0
+https://w3id.org/spaces/semic/2026,SEMIC 2026,Event,1,0,1,2026-09-17,1,0,0,1,https://w3id.org/spaces/semic,0,0
+https://w3id.org/spaces/semsci/2017,SemSci 2017 - First International Workshop on Enabling Open Semantic Science,Event,1,0,1,2026-08-28,1,0,1,0,,0,0
+https://w3id.org/spaces/semsci/2018,SemSci 2018 - Second International Workshop on Enabling Open Semantic Science,Event,1,0,1,2026-08-28,1,0,1,0,,0,0
+https://w3id.org/spaces/session35,Nano Session 35,Event,0,0,1,2026-10-07,0,0,0,0,,0,0
+https://w3id.org/spaces/sisa/2026,Swiss Italian Startup Award 2026,Event,1,0,1,2026-10-21,1,0,0,1,,0,0
+https://w3id.org/spaces/smart-beehive-beekeeping-research,Smart Beehive and Beekeeping Research Community,Community,0,0,1,2026-05-05,0,0,0,0,,0,0
+https://w3id.org/spaces/sportshci/2026,SportsHCI 2026: Second Annual Conference on Human-Computer Interaction and Sports,Event,1,0,1,2026-09-22,1,0,0,1,,0,0
+https://w3id.org/spaces/srdsn,Swiss Research Data Support Network (SRDSN),Community,1,0,1,2026-08-25,1,0,0,0,,0,0
+https://w3id.org/spaces/srdsn/conference/2026,Research Data Conference (RDC) 2026,Event,1,0,1,2026-08-25,1,0,0,1,,0,0
+https://w3id.org/spaces/swat4hcls/2026,17th International SWAT4HCLS Conference,Event,1,0,1,2026-03-16,1,0,0,5,,0,0
+https://w3id.org/spaces/swib/2026,2026 Semantic Web in Libraries Conference (SWIB),Event,1,0,1,2026-08-25,3,0,0,4,,1,0
+https://w3id.org/spaces/swib/2026/getting-started-with-nanopublications,"Getting Started with Nanopublications: Creating, Publishing, and Querying Structured Knowledge on a Decentralized Network",Event conference-ontology.owl#Tutorial,1,0,1,2026-09-28,3,0,3,12,https://w3id.org/spaces/swib/2026,0,1
+https://w3id.org/spaces/tdcc-lsh-ffp,TDCC-LSH FAIR Fellowship Programme,Program,1,0,1,2026-06-08,4,0,0,0,,3,0
+https://w3id.org/spaces/tdcc-lsh-ffp/jul2training,July 2 FAIR Training,Event,1,0,2,2026-07-01,3,0,0,7,https://w3id.org/spaces/tdcc-lsh-ffp,0,0
+https://w3id.org/spaces/tdcc-lsh-ffp/jun9training,June 9 FAIR Training,Event,1,0,1,2026-06-08,2,0,0,20,https://w3id.org/spaces/tdcc-lsh-ffp,0,0
+https://w3id.org/spaces/tdcc-lsh-ffp/oct6training,October 6 FIP Training,Event,1,0,1,2026-10-05,3,0,0,3,https://w3id.org/spaces/tdcc-lsh-ffp,0,0
+https://w3id.org/spaces/test-group-2,Another test group,Group,0,0,1,2025-12-11,0,0,0,0,,0,0
+https://w3id.org/spaces/test-initiative,test initiative,Initiative,0,0,1,2026-01-14,0,0,0,0,,0,0
+https://w3id.org/spaces/test/group,Test Group,Group,1,1,3,2025-09-26,1,0,0,2,,0,9
+https://w3id.org/spaces/test/group/division,Test division,Division,0,0,1,2025-11-14,0,0,0,0,,0,0
+https://w3id.org/spaces/test/group/division2,Test division 2,Division,0,0,1,2025-11-14,0,0,0,0,,0,0
+https://w3id.org/spaces/test/group/division3,test division 3,Division,0,0,1,2025-11-14,0,0,0,0,,0,0
+https://w3id.org/spaces/test/group/test,a subgroup for testin,Group,0,0,1,2026-03-23,0,0,0,0,,0,0
+https://w3id.org/spaces/test/group2,Test Group 2,Group,0,0,1,2025-10-07,0,0,0,0,,0,0
+https://w3id.org/spaces/test/group2/eventA,Test event,Event,0,0,1,2025-10-07,0,0,0,0,,0,0
+https://w3id.org/spaces/test/john-doe-test-group,John Doe's test group,Group,1,1,3,2025-10-28,2,0,0,0,,0,0
+https://w3id.org/spaces/test/news,Test News,Outlet,1,1,1,2025-11-03,3,0,0,1,,0,1
+https://w3id.org/spaces/test/skos,SKOS testing group,Group,0,0,1,2025-10-29,0,0,0,0,,0,0
+https://w3id.org/spaces/unige-open-reproducible-science-day/2026,Open and Reproducible Science Day 2026,Event,1,0,1,2026-10-21,1,0,0,2,,0,0
+https://w3id.org/spaces/universiteitleiden/lacdr/mac,MAC | Metabolomics and Analytics Center,Group,0,0,1,2025-10-30,0,0,0,0,,0,0
+https://w3id.org/spaces/urbanbiodiv,Urban Biodiversity,Community,1,0,1,2026-02-09,4,0,0,0,,0,0
+https://w3id.org/spaces/vdhooftcompmet,Van der Hooft Computational Metabolomics Group,Group,1,0,1,2025-11-12,2,0,0,0,,0,0
+https://w3id.org/spaces/vu/ucds,User-Centric Data Science,Group,1,0,1,2026-04-27,4,0,6,0,,0,0
+https://w3id.org/spaces/wearablesummerschool2025,international summer school on wearable sensors,Event,1,0,2,2025-10-03,2,0,0,0,,0,0
+https://w3id.org/spaces/wikinewsie,Wikinewsie,Outlet,1,0,1,2026-08-26,3,0,0,0,,0,3
+https://w3id.org/spaces/zdouclab,ZdoucLab,Group,1,0,1,2026-07-07,4,0,6,0,,1,1
+https://w3id.org/spaces/zonmw,ZonMw,Organization,1,0,1,2026-06-30,2,0,1,0,,1,0
+https://w3id.org/spaces/zonmw/antibiotica-resistentie-abr,Antibiotica Resistentie (ABR),Initiative,1,0,1,2026-06-30,2,0,1,0,https://w3id.org/spaces/zonmw,8,0
+https://w3id.org/spaces/zonmw/antibiotica-resistentie-abr/541003001,Quantifying the complex drivers of antibiotic resistance transfer by reusing (meta-)genomic databases,Project,1,0,1,2026-07-03,2,1,2,0,https://w3id.org/spaces/zonmw/antibiotica-resistentie-abr,0,0
+https://w3id.org/spaces/zonmw/antibiotica-resistentie-abr/541003002,EStABLiSH – Effects of decreasing antibiotic use in animals on antibiotic resistance in human infections,Project,1,0,1,2026-07-03,2,1,2,0,https://w3id.org/spaces/zonmw/antibiotica-resistentie-abr,0,0
+https://w3id.org/spaces/zonmw/antibiotica-resistentie-abr/541003003,Tackling antibiotic resistance by scanning antibiotic prescription patterns in primary care and identifying targets for improvement,Project,1,0,1,2026-06-30,2,1,9,0,https://w3id.org/spaces/zonmw/antibiotica-resistentie-abr,0,0
+https://w3id.org/spaces/zonmw/antibiotica-resistentie-abr/541003004,SUMMERFAIR – Summarizing antimicrobial transmission data to enable data reanalysis and predictions by FAIR data use,Project,1,0,1,2026-07-03,2,1,2,0,https://w3id.org/spaces/zonmw/antibiotica-resistentie-abr,0,0
+https://w3id.org/spaces/zonmw/antibiotica-resistentie-abr/541003005,"VRE-crossword, horizontal or vertical? Transmission of vancomycin-resistant Enterococcus faecium in Dutch hospitals",Project,1,0,1,2026-07-03,2,1,11,0,https://w3id.org/spaces/zonmw/antibiotica-resistentie-abr,0,0
+https://w3id.org/spaces/zonmw/antibiotica-resistentie-abr/541003006,AMR and Plasmids: One Health undercover transmission,Project,1,0,1,2026-07-03,2,1,7,0,https://w3id.org/spaces/zonmw/antibiotica-resistentie-abr,0,0
+https://w3id.org/spaces/zonmw/antibiotica-resistentie-abr/541003007,Monitoring of Antibiotic Resistance in Veterinary Pathogens by re-use of data? Validation of existing databases,Project,1,0,1,2026-07-03,2,1,11,0,https://w3id.org/spaces/zonmw/antibiotica-resistentie-abr,0,0
+https://w3id.org/spaces/zonmw/antibiotica-resistentie-abr/541003008,SiMiLAR study: Design of a Sustainable workflow to Monitor and control health care related transmission of LA-MRSA,Project,1,0,1,2026-07-03,2,1,5,0,https://w3id.org/spaces/zonmw/antibiotica-resistentie-abr,0,0

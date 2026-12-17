@@ -1,0 +1,183 @@
+{
+  "time": "2026-12-17T15:51:03+00:00",
+  "instances": {
+    "query.knowledgepixels.com": {
+      "before": {
+        "nanopub-query-version": "1.33.1",
+        "nanopub-query-status": "READY",
+        "nanopub-query-registry-url": "http://nanopub-registry:9292/",
+        "nanopub-query-registry-setup-id": "8388501221016535936",
+        "nanopub-query-load-counter": "119671",
+        "nanopub-query-registry-coverage-types": "all",
+        "nanopub-query-registry-coverage-agents": "viaSetting",
+        "nanopub-query-registry-test-instance": "false",
+        "nanopub-query-registry-nanopub-count": "119671",
+        "nanopub-query-loaded-nanopub-count": "119671",
+        "nanopub-query-loaded-nanopub-checksum": "3B2TxUzlrHq5v2ZK1eXlA-DS7ZWeJGwxz5S20-rRH4Y",
+        "nanopub-query-loader-last-success-age-seconds": "4"
+      },
+      "state_graph": "http://purl.org/nanopub/admin/spacestate/ca3c03cbebf92b69bb9ab0435b3fe32509442ae5240efea2d06873aa977ef7a2_5065",
+      "trust_state": "http://purl.org/nanopub/admin/truststate/ca3c03cbebf92b69bb9ab0435b3fe32509442ae5240efea2d06873aa977ef7a2",
+      "after": {
+        "nanopub-query-version": "1.33.1",
+        "nanopub-query-status": "READY",
+        "nanopub-query-registry-url": "http://nanopub-registry:9292/",
+        "nanopub-query-registry-setup-id": "8388501221016535936",
+        "nanopub-query-load-counter": "119671",
+        "nanopub-query-registry-coverage-types": "all",
+        "nanopub-query-registry-coverage-agents": "viaSetting",
+        "nanopub-query-registry-test-instance": "false",
+        "nanopub-query-registry-nanopub-count": "119671",
+        "nanopub-query-loaded-nanopub-count": "119671",
+        "nanopub-query-loaded-nanopub-checksum": "3B2TxUzlrHq5v2ZK1eXlA-DS7ZWeJGwxz5S20-rRH4Y",
+        "nanopub-query-loader-last-success-age-seconds": "11"
+      },
+      "raw_triples": 42591,
+      "triples": 42588,
+      "sha256": "ae49efa1d5b3460f5a85db64734978393e472d143a6963b35f6c1df8e5fb69a4"
+    },
+    "query.petapico.org": {
+      "before": {
+        "nanopub-query-version": "1.33.1",
+        "nanopub-query-status": "READY",
+        "nanopub-query-registry-url": "https://registry.petapico.org/",
+        "nanopub-query-registry-setup-id": "3583880559731305712",
+        "nanopub-query-load-counter": "119671",
+        "nanopub-query-registry-coverage-types": "all",
+        "nanopub-query-registry-coverage-agents": "viaSetting",
+        "nanopub-query-registry-test-instance": "false",
+        "nanopub-query-registry-nanopub-count": "119671",
+        "nanopub-query-loaded-nanopub-count": "119671",
+        "nanopub-query-loaded-nanopub-checksum": "3B2TxUzlrHq5v2ZK1eXlA-DS7ZWeJGwxz5S20-rRH4Y",
+        "nanopub-query-loader-last-success-age-seconds": "5"
+      },
+      "state_graph": "http://purl.org/nanopub/admin/spacestate/ca3c03cbebf92b69bb9ab0435b3fe32509442ae5240efea2d06873aa977ef7a2_5065",
+      "trust_state": "http://purl.org/nanopub/admin/truststate/ca3c03cbebf92b69bb9ab0435b3fe32509442ae5240efea2d06873aa977ef7a2",
+      "after": {
+        "nanopub-query-version": "1.33.1",
+        "nanopub-query-status": "READY",
+        "nanopub-query-registry-url": "https://registry.petapico.org/",
+        "nanopub-query-registry-setup-id": "3583880559731305712",
+        "nanopub-query-load-counter": "119671",
+        "nanopub-query-registry-coverage-types": "all",
+        "nanopub-query-registry-coverage-agents": "viaSetting",
+        "nanopub-query-registry-test-instance": "false",
+        "nanopub-query-registry-nanopub-count": "119671",
+        "nanopub-query-loaded-nanopub-count": "119671",
+        "nanopub-query-loaded-nanopub-checksum": "3B2TxUzlrHq5v2ZK1eXlA-DS7ZWeJGwxz5S20-rRH4Y",
+        "nanopub-query-loader-last-success-age-seconds": "7"
+      },
+      "raw_triples": 42591,
+      "triples": 42588,
+      "sha256": "cc87c6d9a099a03cb528585ffcdd7e37ab3cf08277b0365b032977568a645059"
+    },
+    "query.nanodash.net": {
+      "before": {
+        "nanopub-query-version": "1.33.1",
+        "nanopub-query-status": "READY",
+        "nanopub-query-registry-url": "http://registry.nanodash.net/",
+        "nanopub-query-registry-setup-id": "4671713146985565611",
+        "nanopub-query-load-counter": "119671",
+        "nanopub-query-registry-coverage-types": "all",
+        "nanopub-query-registry-coverage-agents": "viaSetting",
+        "nanopub-query-registry-test-instance": "false",
+        "nanopub-query-registry-nanopub-count": "119671",
+        "nanopub-query-loaded-nanopub-count": "119671",
+        "nanopub-query-loaded-nanopub-checksum": "3B2TxUzlrHq5v2ZK1eXlA-DS7ZWeJGwxz5S20-rRH4Y",
+        "nanopub-query-loader-last-success-age-seconds": "22"
+      },
+      "state_graph": "http://purl.org/nanopub/admin/spacestate/ca3c03cbebf92b69bb9ab0435b3fe32509442ae5240efea2d06873aa977ef7a2_5065",
+      "trust_state": "http://purl.org/nanopub/admin/truststate/ca3c03cbebf92b69bb9ab0435b3fe32509442ae5240efea2d06873aa977ef7a2",
+      "after": {
+        "nanopub-query-version": "1.33.1",
+        "nanopub-query-status": "READY",
+        "nanopub-query-registry-url": "http://registry.nanodash.net/",
+        "nanopub-query-registry-setup-id": "4671713146985565611",
+        "nanopub-query-load-counter": "119671",
+        "nanopub-query-registry-coverage-types": "all",
+        "nanopub-query-registry-coverage-agents": "viaSetting",
+        "nanopub-query-registry-test-instance": "false",
+        "nanopub-query-registry-nanopub-count": "119671",
+        "nanopub-query-loaded-nanopub-count": "119671",
+        "nanopub-query-loaded-nanopub-checksum": "3B2TxUzlrHq5v2ZK1eXlA-DS7ZWeJGwxz5S20-rRH4Y",
+        "nanopub-query-loader-last-success-age-seconds": "22"
+      },
+      "raw_triples": 42591,
+      "triples": 42588,
+      "sha256": "750e40ac7ad49f5499b9476f1d4aebc929a9cb383a8d8e532e8926be9669a82f"
+    },
+    "query.nanopub.univie.ac.at": {
+      "before": {
+        "nanopub-query-version": "1.32.0",
+        "nanopub-query-status": "READY",
+        "nanopub-query-registry-url": "https://registry.nanopub.univie.ac.at/",
+        "nanopub-query-registry-setup-id": "808336597568088478",
+        "nanopub-query-load-counter": "119671",
+        "nanopub-query-registry-coverage-types": "all",
+        "nanopub-query-registry-coverage-agents": "viaSetting",
+        "nanopub-query-registry-test-instance": "false",
+        "nanopub-query-registry-nanopub-count": "119671",
+        "nanopub-query-loaded-nanopub-count": "119671",
+        "nanopub-query-loaded-nanopub-checksum": "3B2TxUzlrHq5v2ZK1eXlA-DS7ZWeJGwxz5S20-rRH4Y",
+        "nanopub-query-loader-last-success-age-seconds": "11"
+      },
+      "state_graph": "http://purl.org/nanopub/admin/spacestate/4e119cced086f028e4201680050e7a36187dce5d196095048ad0579f39eb69fb_5065",
+      "trust_state": "http://purl.org/nanopub/admin/truststate/4e119cced086f028e4201680050e7a36187dce5d196095048ad0579f39eb69fb",
+      "after": {
+        "nanopub-query-version": "1.32.0",
+        "nanopub-query-status": "READY",
+        "nanopub-query-registry-url": "https://registry.nanopub.univie.ac.at/",
+        "nanopub-query-registry-setup-id": "808336597568088478",
+        "nanopub-query-load-counter": "119671",
+        "nanopub-query-registry-coverage-types": "all",
+        "nanopub-query-registry-coverage-agents": "viaSetting",
+        "nanopub-query-registry-test-instance": "false",
+        "nanopub-query-registry-nanopub-count": "119671",
+        "nanopub-query-loaded-nanopub-count": "119671",
+        "nanopub-query-loaded-nanopub-checksum": "3B2TxUzlrHq5v2ZK1eXlA-DS7ZWeJGwxz5S20-rRH4Y",
+        "nanopub-query-loader-last-success-age-seconds": "12"
+      },
+      "raw_triples": 44177,
+      "triples": 44174,
+      "sha256": "38f9ea3c1e4462df28d967847d587d79bb20d19c8772f2baa1bd27501322e3cc"
+    }
+  },
+  "pairs": [
+    {
+      "a": "query.knowledgepixels.com",
+      "b": "query.petapico.org",
+      "only_a": 12,
+      "only_b": 12
+    },
+    {
+      "a": "query.knowledgepixels.com",
+      "b": "query.nanodash.net",
+      "only_a": 11,
+      "only_b": 11
+    },
+    {
+      "a": "query.knowledgepixels.com",
+      "b": "query.nanopub.univie.ac.at",
+      "only_a": 11,
+      "only_b": 1597
+    },
+    {
+      "a": "query.petapico.org",
+      "b": "query.nanodash.net",
+      "only_a": 3,
+      "only_b": 3
+    },
+    {
+      "a": "query.petapico.org",
+      "b": "query.nanopub.univie.ac.at",
+      "only_a": 5,
+      "only_b": 1591
+    },
+    {
+      "a": "query.nanodash.net",
+      "b": "query.nanopub.univie.ac.at",
+      "only_a": 4,
+      "only_b": 1590
+    }
+  ]
+}

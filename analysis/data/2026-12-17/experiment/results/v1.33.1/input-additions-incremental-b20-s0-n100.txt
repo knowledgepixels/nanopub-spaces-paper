@@ -1,0 +1,16 @@
+subset	additions
+nanopubs	3921
+nanopubs_with_extraction_rows	3921
+dropped_extraction_rows	0
+other_admin_subjects	2
+trust_state	ca3c03cbebf92b69bb9ab0435b3fe32509442ae5240efea2d06873aa977ef7a2
+reference_triples	16307
+reference_role	591
+reference_attachedRole	244
+reference_alias	154
+reference_subSpace	79
+reference_maintainedResource	285
+reference_governingRef	355
+reference_presetAssignment	74
+reference_pendingAccount	402
+reference_build_seconds	19.3

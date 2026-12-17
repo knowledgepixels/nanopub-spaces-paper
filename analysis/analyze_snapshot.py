@@ -112,10 +112,6 @@ def main():
             if key_of_np.get(target) is None or key_of_np.get(target) == key_of_np.get(np):
                 invalidated.add(target)
 
-    # A root definition stays in effect while one definition for it is neither retracted nor superseded.
-    refs_in_effect = {one(po, NPA + "forSpaceRef") for po in defs.values() if one(po, NPA + "viaNanopub") not in invalidated} & set(refs)
-    live = {ref_iri[r] for r in refs_in_effect}   # the Spaces (IRIs) in effect; iris also holds the withdrawn ones
-
     grants_ex = of_type(ex, GEN + "RoleInstantiation")
     grants_st = of_type(st, GEN + "RoleInstantiation")
     accounts = of_type(st, NPA + "AccountState")
@@ -123,6 +119,24 @@ def main():
     approved_keys = {one(po, NPA + "pubkey") for po in accounts.values()}
     agent_of_key = {one(po, NPA + "pubkey"): one(po, NPA + "agent") for po in accounts.values()}
     pending_keys = {one(po, NPA + "pubkey") for po in pending.values()}
+
+    # A root definition counts only if its key is approved for an agent, who is then a root admin
+    # together with the agents that the definition names. It stays in effect while one definition
+    # for it is neither retracted nor superseded and is signed with its key or by a root admin.
+    root_key, named_admins = {}, {}
+    for po in defs.values():
+        ref = one(po, NPA + "forSpaceRef")
+        if ref in refs and one(po, NPA + "viaNanopub") == ref_root[ref]:
+            root_key[ref] = one(po, NPA + "pubkeyHash")
+            named_admins[ref] = set(po.get(NPA + "hasRootAdmin", []))
+    refs_in_effect = set()
+    for po in defs.values():
+        ref, key = one(po, NPA + "forSpaceRef"), one(po, NPA + "pubkeyHash")
+        if ref not in refs or one(po, NPA + "viaNanopub") in invalidated or root_key.get(ref) not in agent_of_key:
+            continue
+        if key == root_key[ref] or agent_of_key.get(key) in named_admins[ref] | {agent_of_key[root_key[ref]]}:
+            refs_in_effect.add(ref)
+    live = {ref_iri[r] for r in refs_in_effect}   # the Spaces (IRIs) in effect; iris also holds the withdrawn ones
 
     # Units (Section 6.1)
     R["units"] = {
@@ -164,11 +178,16 @@ def main():
             for a in agents:
                 if (space, a) not in best or RANK[tier] < RANK[best[(space, a)]]:
                     best[(space, a)] = tier
+    # The signer of a root definition is a root admin even if the definition does not name them.
+    # Such a row of the state has no grant behind it.
+    found = {(one(po, NPA + "viaNanopub"), a, pred_of(po)) for po in grants_ex.values() for a in po[NPA + "forAgent"]}
+    found_np_agent = {(np, a) for np, a, _ in found}
     R["state"] = {
         "grant_records_recognized": len({one(po, NPA + "viaNanopub") for po in grants_st.values()}),
         "role_rows": len(grants_st),
-        "grants_recognized": len(recognized),
-        "grants_recognized_per_space": len(set(recognized_rows)),
+        "grants_recognized": len(recognized & found),
+        "grants_recognized_per_space": len({r for r in recognized_rows if (r[0], r[2]) in found_np_agent}),
+        "admin_entries_of_root_definition_signers_without_a_grant": len(recognized - found),
         "role_entries": len({(s, a, t) for _, s, a, t in recognized_rows}),
         "agents_with_a_role": len({a for _, _, a, _ in recognized_rows}),
         "spaces_with_a_role_holder": len(holders),
@@ -197,6 +216,16 @@ def main():
         ref = one(po, NPA + "forSpaceRef")
         if ref in ref_iri and one(po, NPA + "viaNanopub") == ref_root[ref]:
             root_admins[ref_iri[ref]].update(po.get(NPA + "hasRootAdmin", []))
+            if one(po, NPA + "pubkeyHash") in agent_of_key:   # the signer is a root admin as well
+                root_admins[ref_iri[ref]].add(agent_of_key[one(po, NPA + "pubkeyHash")])
+    # Table 3 counts a role that is attached under an alias for the Space itself.
+    attached_in_effect = {(ref_iri[r], one(po, GEN + "hasRole")) for po in of_type(st, GEN + "RoleAssignment").values()
+                          for r in po.get(NPA + "forSpaceRef", []) if r in refs_in_effect}
+    R["attached_roles"] = {
+        "attached_roles_in_spaces_in_effect": len(attached_in_effect),
+        "distinct_roles": len({r for _, r in attached_in_effect}),
+        "spaces_with_one": len({sp for sp, _ in attached_in_effect}),
+    }
     revocations = of_type(ex, NPA + "RoleRevocation")
     revoked = {(one(po, NPA + "forSpace"), a) for po in revocations.values() for a in po.get(NPA + "forAgent", [])}
 
@@ -267,6 +296,8 @@ def main():
         signer_of_np[one(po, NPA + "viaNanopub")] = (agent_of_key.get(key) or one(po, SIGNED_BY), key)
     signed = collections.defaultdict(collections.Counter)
     for np, space, agent, tier in sorted(set(recognized_rows)):
+        if (np, agent) not in found_np_agent:
+            continue                         # a root admin by signing the root definition, not by a grant
         signer, key = signer_of_np.get(np, (None, None))
         s_tier = best.get((space, signer))
         is_root = signer in root_admins.get(space, ()) or any(

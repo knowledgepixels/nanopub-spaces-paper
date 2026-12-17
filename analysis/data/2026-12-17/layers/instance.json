@@ -1,0 +1,44 @@
+{
+ "host": "https://query.knowledgepixels.com",
+ "fetched": "2026-12-17T15:51:44+00:00",
+ "before": {
+  "Nanopub-Query-Version": "1.33.1",
+  "Nanopub-Query-Status": "READY",
+  "Nanopub-Query-Registry-Url": "http://nanopub-registry:9292/",
+  "Nanopub-Query-Registry-Setup-Id": "8388501221016535936",
+  "Nanopub-Query-Load-Counter": "119671",
+  "Nanopub-Query-Registry-Coverage-Types": "all",
+  "Nanopub-Query-Registry-Coverage-Agents": "viaSetting",
+  "Nanopub-Query-Registry-Test-Instance": "false",
+  "Nanopub-Query-Registry-Nanopub-Count": "119671",
+  "Nanopub-Query-Loaded-Nanopub-Count": "119671",
+  "Nanopub-Query-Loaded-Nanopub-Checksum": "3B2TxUzlrHq5v2ZK1eXlA-DS7ZWeJGwxz5S20-rRH4Y",
+  "Nanopub-Query-Loader-Last-Success-Age-Seconds": "14"
+ },
+ "rows": {
+  "views": 1865,
+  "view_types": 1859,
+  "view_scopes": 2295,
+  "view_actions": 1563,
+  "displays": 2240,
+  "templates": 3583,
+  "queries": 2130,
+  "template_use": 1437,
+  "invalidations": 20275,
+  "totals": 1
+ },
+ "after": {
+  "Nanopub-Query-Version": "1.33.1",
+  "Nanopub-Query-Status": "READY",
+  "Nanopub-Query-Registry-Url": "http://nanopub-registry:9292/",
+  "Nanopub-Query-Registry-Setup-Id": "8388501221016535936",
+  "Nanopub-Query-Load-Counter": "119671",
+  "Nanopub-Query-Registry-Coverage-Types": "all",
+  "Nanopub-Query-Registry-Coverage-Agents": "viaSetting",
+  "Nanopub-Query-Registry-Test-Instance": "false",
+  "Nanopub-Query-Registry-Nanopub-Count": "119671",
+  "Nanopub-Query-Loaded-Nanopub-Count": "119671",
+  "Nanopub-Query-Loaded-Nanopub-Checksum": "3B2TxUzlrHq5v2ZK1eXlA-DS7ZWeJGwxz5S20-rRH4Y",
+  "Nanopub-Query-Loader-Last-Success-Age-Seconds": "28"
+ }
+}
