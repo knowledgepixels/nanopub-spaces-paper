@@ -234,16 +234,20 @@ def main():
     R["governed_definitions"]["of_these_defined_spaces"] = len(gov_spaces & iris)
 
     # ------------------------------------------------------------------ reuse (R5)
-    shown_in = collections.defaultdict(set)
+    # The page of a maintained resource belongs to every Space that maintains the resource.
+    pages = collections.defaultdict(set)
     for r in shown:
-        owner = r["resource"] if r["resource"] in iris else next(iter(maintainer_space.get(r["resource"], {r["resource"]})))
-        shown_in[identity.get(r["view"], r["view"])].add(owner)
+        owners = {r["resource"]} if r["resource"] in iris else maintainer_space.get(r["resource"], {r["resource"]})
+        pages[identity.get(r["view"], r["view"])].add(frozenset(owners))
+    shown_in = {v: set().union(*p) for v, p in pages.items()}
+    # A view is shown in more than one Space if no single Space has all the pages that show it.
+    in_several_spaces = sum(1 for p in pages.values() if len(p) > 1 and not frozenset.intersection(*p))
     view_signer = {identity[r["view"]]: r["key"] for r in views}
     foreign = sum(1 for v, owners in shown_in.items()
                   if any(not is_member(view_signer.get(v, ""), s) for s in owners))
     R["reuse"] = {
         "views_shown_through_displays": len(shown_in),
-        "of_these_shown_in_more_than_one_space": sum(1 for v in shown_in.values() if len(v) > 1),
+        "of_these_shown_in_more_than_one_space": in_several_spaces,
         "of_these_shown_in_a_space_where_their_author_holds_no_role": foreign,
         "max_spaces_showing_one_view": max((len(v) for v in shown_in.values()), default=0),
         "queries_used_by_more_than_one_view": R["queries"]["used_by_more_than_one_view"],
