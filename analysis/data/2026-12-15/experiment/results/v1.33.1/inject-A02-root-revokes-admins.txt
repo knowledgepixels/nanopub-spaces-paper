@@ -1,0 +1,16 @@
+class	A02-root-revokes-admins
+injected_records	126
+rebuild_flag_after_incremental	true
+incremental_vs_scratch_triples_missing	99
+incremental_vs_scratch_triples_extra	898
+after_rebuild_vs_scratch_triples_missing	0
+after_rebuild_vs_scratch_triples_extra	0
+role	lost=182	gained_existing=0	gained_mixed=0	gained_synthetic=0	incremental_missing=13	incremental_extra=59
+attachedRole	lost=20	gained_existing=0	gained_mixed=0	gained_synthetic=0	incremental_missing=0	incremental_extra=20
+alias	lost=1	gained_existing=0	gained_mixed=0	gained_synthetic=0	incremental_missing=0	incremental_extra=1
+subSpace	lost=8	gained_existing=0	gained_mixed=0	gained_synthetic=0	incremental_missing=0	incremental_extra=8
+maintainedResource	lost=24	gained_existing=0	gained_mixed=0	gained_synthetic=0	incremental_missing=0	incremental_extra=24
+governingRef	lost=12	gained_existing=0	gained_mixed=0	gained_synthetic=0	incremental_missing=0	incremental_extra=12
+presetAssignment	lost=2	gained_existing=0	gained_mixed=0	gained_synthetic=0	incremental_missing=0	incremental_extra=2
+pendingAccount	lost=0	gained_existing=0	gained_mixed=0	gained_synthetic=0	incremental_missing=0	incremental_extra=0
+seconds	158.3

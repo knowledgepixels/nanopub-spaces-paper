@@ -1,0 +1,16 @@
+class	U08-outsider-attach-detach
+injected_records	1138
+rebuild_flag_after_incremental	false
+incremental_vs_scratch_triples_missing	0
+incremental_vs_scratch_triples_extra	0
+after_rebuild_vs_scratch_triples_missing	0
+after_rebuild_vs_scratch_triples_extra	0
+role	lost=0	gained_existing=0	gained_mixed=0	gained_synthetic=0	incremental_missing=0	incremental_extra=0
+attachedRole	lost=0	gained_existing=0	gained_mixed=0	gained_synthetic=0	incremental_missing=0	incremental_extra=0
+alias	lost=0	gained_existing=0	gained_mixed=0	gained_synthetic=0	incremental_missing=0	incremental_extra=0
+subSpace	lost=0	gained_existing=0	gained_mixed=0	gained_synthetic=0	incremental_missing=0	incremental_extra=0
+maintainedResource	lost=0	gained_existing=0	gained_mixed=0	gained_synthetic=0	incremental_missing=0	incremental_extra=0
+governingRef	lost=0	gained_existing=0	gained_mixed=0	gained_synthetic=0	incremental_missing=0	incremental_extra=0
+presetAssignment	lost=0	gained_existing=0	gained_mixed=0	gained_synthetic=0	incremental_missing=0	incremental_extra=0
+pendingAccount	lost=0	gained_existing=0	gained_mixed=0	gained_synthetic=0	incremental_missing=0	incremental_extra=0
+seconds	129.9

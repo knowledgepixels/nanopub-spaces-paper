@@ -1,0 +1,3 @@
+run,mode,batches,flag_at_end,flagged_cycles,rebuilds,triples_ref,triples_end,triples_missing,triples_extra,after_rebuild_missing,after_rebuild_extra,role_missing,role_extra,attachedRole_missing,attachedRole_extra,alias_missing,alias_extra,subSpace_missing,subSpace_extra,maintainedResource_missing,maintainedResource_extra,governingRef_missing,governingRef_extra,presetAssignment_missing,presetAssignment_extra,pendingAccount_missing,pendingAccount_extra,seconds
+historic,incremental,20,true,19,0,41595,40812,1799,1016,0,0,0,82,0,27,0,0,0,15,0,1,0,1,0,3,0,0,783.5
+seed0,incremental,20,true,18,0,41595,43405,1500,3310,0,0,0,242,0,56,0,3,0,51,0,111,0,111,0,3,0,0,712.7
