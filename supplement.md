@@ -75,7 +75,7 @@ The 834 agents with a role are spread unevenly over the Spaces. The median Space
 
 ## S5 Proofs of the theorems (Section 4.2)
 
-This section states the rules of Section 4.1 as definitions and gives the proofs of Section 4.2 with all steps. The definitions follow the resolver of Nanopub Query 1.33.1.
+This section states the rules of Section 4.1 as definitions and gives the proofs of Section 4.2 with all steps. It also covers later definitions of a Space, which the paper leaves aside by assuming that the root definition is not retracted. The definitions follow the resolver of Nanopub Query 1.33.1.
 
 ### S5.1 Definitions
 
