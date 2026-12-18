@@ -126,6 +126,11 @@ html = re.sub(r'<caption\b[^>]*>', label_table, html)
 
 # dokieli's editor payload and the editing timestamp are not part of the paper.
 html = re.sub(r'<script\b.*?</script>', '', html, flags=re.S)
+# pandoc does not read the CSS, so the draft marks are taken out here when the
+# body carries the class hide-drafts.
+if re.search(r'<body[^>]*class="[^"]*\bhide-drafts\b', html):
+    html = re.sub(r'<ul class="todo-list">.*?</ul>', '', html, flags=re.S)
+    html = re.sub(r'<mark class="(?:todo|note)">.*?</mark>', '', html, flags=re.S)
 html = re.sub(r'<dl id="document-modified".*?</dl>', '', html, flags=re.S)
 # Drop <title>: pandoc would render it as a heading above the h1, duplicating
 # the title (and dragging the "[DRAFT]" suffix in with it).
